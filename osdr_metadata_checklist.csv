@@ -1,0 +1,32 @@
+ISA_File,Field_Group,OSDR_Metadata_Field,Protocol_Step_Captured,Controlled_Vocabulary_or_Format,Example_Value_Plant_RPM_Omics
+i_investigation.txt,Investigation,Investigation Identifier,Before you begin (Step 0),Unique alphanumeric ID,GLDS-XXX / OSD-XXX
+i_investigation.txt,Investigation,Investigation Title,Before you begin (Step 0),Free text,Kinetic phototropism and transcriptomic response of Arabidopsis thaliana to CoSE SciSpinner MAX simulated microgravity
+i_investigation.txt,Investigation,Investigation Description,Before you begin (Step 0),Free text,"Dual-axis clinorotation (SciSpinner MAX) with in-core RGBW/850nm IR halo, 12 MP time-lapse, 9-axis IMU verification, and RNA-seq"
+i_investigation.txt,Investigation,Investigation Person (PI / Submitter / Role / Email / Affiliation),Before you begin (Step 0),ORCID + Name + Institutional Email,Richard J. Barker (ORCID: 0000-0001-5681-9857)
+i_investigation.txt,Investigation,Investigation Publication(s),Post-experiment / Submission,DOI / PMID,10.1016/j.xpro.2026.XXXXXX
+i_investigation.txt,Investigation,Investigation Protocol Name / Type / Description,Step-by-step method details (Steps 1-4),ISA-Tab Protocol Types (growth / imaging / sample collection / nucleic acid extraction / sequencing),CoSE SciSpinner MAX Tropism & Omics Protocol
+s_study.txt,Study Design,Study Identifier & Title,Before you begin (Step 0),Unique Study ID,OSD-XXX_Arabidopsis_Tropism_RPM
+s_study.txt,Study Design,Study Design Descriptors,Before you begin (Step 0),OBI / EFO ontology,parallel group design; simulated microgravity vs 1g control; time-series imaging
+s_study.txt,Study Factors,Factor Value: Spaceflight / Gravity Condition,Step 2 & Step 3,PECO / EFO (Simulated Microgravity vs. 1g Ground Control),Simulated Microgravity (0g RPM); 1g Static Control
+s_study.txt,Study Factors,Factor Value: Light Wavelength / Spectrum (nm),Step 3,RGBW channel + peak nm,Dark (850nm IR pulse only); Blue (450nm); Red (660nm); White
+s_study.txt,Study Factors,Factor Value: Fluence Rate (at plate plane),Step 3,PAR (umol m-2 s-1) measured inside core,0 umol m-2 s-1 (IR dark); 1 or 10 umol m-2 s-1
+s_study.txt,Study Factors,Factor Value: Light Directionality & Optical Baffling,Step 2 & Step 3,Halo geometry + baffle configuration,Top-down in-core; Lateral in-core; Root-zone baffled
+s_study.txt,Study Factors,Factor Value: Exposure Duration / Harvest Timepoint,Step 3 & Step 4,Hours or Minutes (ISO 8601 / numeric + unit),2 h (inflection); 6 h; 48 h (endpoint)
+s_study.txt,Characteristics,Organism,Before you begin (Step 0),NCBI Taxonomy ID,Arabidopsis thaliana (NCBITaxon:3702)
+s_study.txt,Characteristics,Strain / Ecotype / Genotype,Step 2,TAIR / NASC / ATCC identifier,Col-0 (wild type); d14-1 htl-3; phot1 phot2
+s_study.txt,Characteristics,Developmental Stage / Age,Step 2 & Step 4,PO (Plant Ontology) / hours post-germination,4-day-old seedling (PO:0007033)
+s_study.txt,Characteristics,Growth Medium & Plate Format,Before you begin (Step 0) & Step 2,Recipe + container type (incl. split-agar gradient),NH4+-free 1% agar + 0.5% sucrose; 10x10 cm square Petri dish
+s_study.txt,Sample Collection,Material Type / Anatomical Part,Step 4,PO / Uberon ontology,Root tip / Whole seedling (PO:0000025 / PO:0009005)
+s_study.txt,Hardware & Environment,Hardware / Simulator Model & Axes,Step 1 & Step 3,Instrument model + serial/firmware,CoSE SciSpinner MAX (dual-axis deterministic clinostat)
+s_study.txt,Hardware & Environment,Rotational Parameters (Inner / Outer RPM),Step 3,scispinner-config.json (rpm to 0.001 precision),Inner: 1.370 rpm; Outer: 0.830 rpm (asynchronous)
+s_study.txt,Hardware & Environment,Core Camera & IR Sync,Step 3,Resolution + IR wavelength + interval,12 MP core camera; 850 nm IR pulse; 10 min interval
+s_study.txt,Hardware & Environment,Time-Averaged Residual Gravity (<g>),Step 1 & Step 3,9-axis IMU log (g),<= 1e-3 g (verified via IMU CSV log)
+s_study.txt,Hardware & Environment,Temperature & Relative Humidity,Step 3,1 Hz CoSE environmental log (deg C / % RH),22.0 +/- 0.5 deg C; 60 +/- 5 % RH
+s_study.txt,Sample Collection,Preservation / Fixation & Storage,Step 4,Method + Temp + Time-to-freeze,Snap-frozen in liquid N2 within <2 min of RPM stop; stored at -80 C
+a_assay.txt,Assay Metadata,Measurement Type,Step 4,EFO / OBI,transcription profiling (RNA-seq); root morphometrics (ALSDA)
+a_assay.txt,Assay Metadata,Technology Type,Step 4,EFO / OBI,RNA sequencing; time-lapse brightfield/IR imaging
+a_assay.txt,Assay Metadata,Platform Name,Step 4,Instrument model,Illumina NovaSeq 6000 / NextSeq 550; CoSE 12 MP Core Camera
+a_assay.txt,Extract & QC,Extract Name & Nucleic Acid QC,Step 4,Concentration (ng/uL) + RIN / Bioanalyzer,RIN >= 7.0; 100 ng input
+a_assay.txt,Library & Sequencing,Library Prep Kit / Strandedness / Read Type,Step 4,Kit catalog + paired-end/single-end + bp,TruSeq Stranded / Illumina 2x150 bp paired-end
+a_assay.txt,Data Files,Raw Data File Names,Step 4 & Submission,FASTQ filenames + raw 12 MP TIFF/PNG stack + MD5,Sample01_R1.fastq.gz; Sample01_R2.fastq.gz; timelapse_stack.zip
+a_assay.txt,Data Files,Derived / Processed & Kinetic Phenomic Files,Step 4 & Submission,Count matrix / IMU CSV / Kinetic morphometrics CSV,counts_matrix.tsv; imu_log.csv; kinetic_curvature_theta_t.csv

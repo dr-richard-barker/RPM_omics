@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or reanalyzed dataset, please cite it using the metadata below."
+title: "RPM_omics: OSDR-Harmonized Plant Simulated Microgravity Multi-Omics Pipeline"
+version: "0.2.0"
+date-released: "2026-12-14"
+license: "MIT"
+authors:
+  - family-names: "RPM_omics Contributors"
+    given-names: "Plant Space Biology"
+keywords:
+  - "simulated microgravity"
+  - "clinostat"
+  - "random positioning machine"
+  - "RNA-seq"
+  - "scRNA-seq"
+  - "Oryza sativa"
+  - "Arabidopsis thaliana"
+  - "NASA OSDR"
+references:
+  - type: article
+    title: "Transcriptome profiles of rice roots under simulated microgravity conditions and following gravistimulation"
+    authors:
+      - family-names: "Kuya"
+        given-names: "Noriyuki"
+    doi: "10.3389/fpls.2023.1193042"
+    year: 2023

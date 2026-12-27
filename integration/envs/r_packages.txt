@@ -1,0 +1,18 @@
+# Pinned R packages for bulk DESeq2 reanalysis, ortholog mapping, meta-analysis, and scRNA-seq scoring
+# Install via BiocManager::install(...) / install.packages(...)
+tidyverse
+data.table
+DESeq2
+tximport
+apeglm
+ashr
+biomaRt
+AnnotationDbi
+clusterProfiler
+org.At.tair.db
+Seurat
+AUCell
+GSEABase
+pheatmap
+ggrepel
+patchwork

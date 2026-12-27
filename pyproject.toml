@@ -1,0 +1,19 @@
+[project]
+name = "rpm-omics"
+version = "0.2.0"
+description = "OSDR-harmonized plant simulated microgravity (clinostat/RPM) scRNA-seq, bulk RNA-seq, and cross-species integration pipeline"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "requests>=2.31.0",
+    "pyyaml>=6.0.1",
+    "scipy>=1.12.0",
+    "openpyxl>=3.1.2",
+    "cutadapt>=4.6",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,58 @@
+{
+  "hits": 1,
+  "input": "45",
+  "page_number": 1,
+  "page_size": 25,
+  "page_total": 1,
+  "studies": {
+    "OSD-45": {
+      "file_count": 3,
+      "study_files": [
+        {
+          "category": "Study Metadata Files",
+          "date_created": 1724473481.563,
+          "date_updated": 1724473481.563,
+          "file_name": "OSD-45_metadata_OSD-45-ISA.zip",
+          "file_size": 39684,
+          "organization": "OSD",
+          "remote_url": "/geode-py/ws/studies/OSD-45/download?source=datamanager&file=OSD-45_metadata_OSD-45-ISA.zip",
+          "restricted": false,
+          "subcategory": "",
+          "subdirectory": "",
+          "visible": true
+        },
+        {
+          "category": "Microarray Data Files",
+          "date_created": 1506033837.3,
+          "date_updated": "",
+          "file_name": "GLDS-45_microarray_A-GEOD-9553.adf.txt",
+          "file_size": 8106452,
+          "organization": "genelab",
+          "remote_url": "/geode-py/ws/studies/OSD-45/download?source=datamanager&file=GLDS-45_microarray_A-GEOD-9553.adf.txt",
+          "restricted": false,
+          "subcategory": "",
+          "subdirectory": "",
+          "visible": true
+        },
+        {
+          "category": "Microarray Data Files",
+          "date_created": 1506033837.3,
+          "date_updated": "",
+          "file_name": "GLDS-45_microarray_E-GEOD-39631.raw.1.zip",
+          "file_size": 37907822,
+          "organization": "genelab",
+          "remote_url": "/geode-py/ws/studies/OSD-45/download?source=datamanager&file=GLDS-45_microarray_E-GEOD-39631.raw.1.zip",
+          "restricted": false,
+          "subcategory": "",
+          "subdirectory": "",
+          "visible": true
+        }
+      ]
+    }
+  },
+  "success": true,
+  "total_hits": 1,
+  "valid_input": [
+    "45"
+  ]
+}

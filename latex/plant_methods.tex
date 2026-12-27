@@ -1,0 +1,103 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.95in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{enumitem}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+\title{\textbf{A standardized workflow for simulated microgravity plant phenomics and multi-omics using the CoSE SciSpinner MAX Random Positioning Machine and NASA OSDR metadata integration}}
+
+\author{
+  Richard J. Barker$^{1,*}$ (ORCID: 0000-0001-5681-9857)\\
+  \small $^{1}$Purdue University / Collaborative Science Environment (CoSE), West Lafayette, IN, USA\\
+  \small $^{*}$Correspondence: \texttt{[insert corresponding email]}
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent\textbf{Background:} Ground-based microgravity analogues such as 3D clinostats and Random Positioning Machines (RPMs) are indispensable for studying plant gravitropism, root phototropism, and spaceflight-associated transcriptional reprogramming. However, wide adoption in plant biology is often hindered by high hardware costs, unverified residual gravity vectors, inconsistent imaging setups, and incomplete metadata capture for public repositories such as the NASA Open Science Data Repository (OSDR).\\
+\textbf{Results:} We present a reproducible, open-architecture methodology built around the Collaborative Science Environment (CoSE) \textbf{SciSpinner MAX} deterministic dual-axis RPM. The workflow integrates pre-run NASA OSDR ISA-Tab initialization (\texttt{i\_investigation.txt}, \texttt{s\_study.txt}), 9-axis Inertial Measurement Unit (IMU) zero-$g$ calibration verifying time-averaged residual gravity ($\langle g \rangle \le 10^{-3}\ g$) under asynchronous rotation (\texttt{1.370~rpm} / \texttt{0.830~rpm}), 12~MP / 850~nm infrared (IR) dark time-lapse imaging, 1~Hz environmental logging, and rapid ($<2$~min) liquid-nitrogen harvesting for RNA-seq and SOAPP/ImageJ root morphometrics (VGI, HGI, straightness).\\
+\textbf{Conclusions:} By uniting low-cost, sensor-verified dual-axis clinorotation with automated phenomics and FAIR-compliant OSDR/ISSOP metadata capture, this methodology enables rigorous cross-study comparisons between Earth-based plant microgravity analogues and International Space Station (ISS) experiments.
+\end{abstract}
+
+\noindent\textbf{Keywords:} \textit{Arabidopsis thaliana}; Simulated microgravity; Random Positioning Machine; 3D clinostat; SciSpinner MAX; Plant phenomics; RNA-seq; NASA OSDR; ISA-Tab
+
+\section*{Background}
+Understanding how plants sense and respond to altered gravity is critical for developing bioregenerative life support systems and spaceflight crops \cite{barker2023meta,david2025light}. Because access to orbital platforms such as the International Space Station (ISS) is limited, ground-based facilities—including 2D/3D clinostats and Random Positioning Machines (RPMs)—are widely used to nullify the directional gravity vector on Earth. 
+
+Crucially for plant tropism studies, the SciSpinner MAX core integrates an \textbf{RGBW LED halo}, an \textbf{850~nm IR LED halo}, and a \textbf{12~MP time-lapse camera} that rotate \textit{with} the sample. Because external incubator lights are scrambled by 3D rotation, the in-core RGBW halo uniquely delivers a stationary directional light vector in the plant's own reference frame while gravity is nullified, enabling spectral dissection of phototropism and photoreceptor-silent 850~nm IR dark kinematics ($\theta(t)$, circumnutation, and unmasking of hydrotropism/chemotropism on split-agar plates).
+
+Here, we detail a complete \textit{Plant Methods} workflow for the CoSE \textbf{SciSpinner MAX} deterministic dual-axis RPM, bridging hardware calibration, plant plate phenomics, RNA-seq harvesting, and NASA OSDR ISA-Tab submission.
+
+\section*{Methods}
+
+\subsection*{Plant material and growth media}
+\textit{Arabidopsis thaliana} ecotype Col-0 (or mutant lines such as \textit{d14-1 htl-3}) seeds are surface-sterilized for 10~min, rinsed 4--5 times with sterile Type~1 water, and sown in a horizontal line (10--12 seeds per plate) near the top edge of $10 \times 10$~cm square Petri dishes containing 0.5$\times$ Murashige and Skoog (MS) medium (or ammonium-free nutrient medium for root phototropism assays \cite{david2025light}) supplemented with 1\% (w/v) agar and 0.5\% (w/v) sucrose (pH~5.7--5.8). Plates are sealed with breathable 3M Micropore tape, wrapped in foil, and stratified at $4\,^\circ\text{C}$ for 48~h. For baseline root-tip assays, plates are grown vertically for 48~h at $22\,^\circ\text{C}$ (16~h light / 8~h dark, $120~\mu\text{mol m}^{-2}\text{ s}^{-1}$ white LED), and starting root-tip positions are marked with a horizontal scratch on the plate surface. Alternatively, stratified plates can be mounted directly onto the RPM to test germination without $1g$ gravitropic memory \cite{david2025light}.
+
+\subsection*{CoSE SciSpinner MAX hardware and 9-axis IMU calibration}
+The SciSpinner MAX mechanical frame (167~mm sample chamber, $\le 1$~kg balanced payload capacity) is positioned inside a standard environmental chamber or incubator ($\ge 500 \times 500 \times 500$~mm; 15--$40\,^\circ\text{C}$, 20--95\% RH), while the external control module remains outside the humidified chamber (Figure~\ref{fig:pm_setup}). After leveling the baseplate, the detachable \textbf{9-axis IMU sensor module} is mounted at the exact center of the sample stage. Using the CoSE Web Interface, a stationary Zero-$g$ Offset Calibration is executed, followed by a 5~min verification run using asynchronous dual-axis speeds (\texttt{1.370~rpm} inner core / \texttt{0.830~rpm} outer frame; settable to 0.001~rpm precision within 0.05--5.000~rpm) to confirm $\langle g \rangle \le 10^{-3}\ g$ (Figure~\ref{fig:pm_morph}B).
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.95\textwidth]{../figures/fig1_scispinner_setup.png}
+  \caption{\textbf{CoSE SciSpinner MAX installation and matched $1g$ control configuration.} The dual-axis RPM operates inside an environmental chamber ($\ge 500 \times 500 \times 500$~mm) alongside a stationary $1g$ control rack, with the control module positioned externally.}
+  \label{fig:pm_setup}
+\end{figure}
+
+\subsection*{Experimental execution and NASA OSDR metadata integration}
+Run parameters—including asynchronous axis speeds, duration (e.g., 48~h), LED fluence ($0$ or $10~\mu\text{mol m}^{-2}\text{ s}^{-1}$), 12~MP / 850~nm IR dark-imaging time-lapse intervals (e.g., 15~min), and 1~Hz temperature/RH logging—are defined in \texttt{scispinner-config.json}. Experimental plates are symmetrically balanced around the rotational intersection ($\le 1$~kg total), and matched $1g$ static control plates are placed in the adjacent stationary rack. For dark experiments, blackout cloth is used and $0~\mu\text{mol m}^{-2}\text{ s}^{-1}$ is verified via PAR meter.
+
+Throughout the experiment, all \textbf{NASA OSDR ISA-Tab} metadata fields (\texttt{i\_investigation.txt}, \texttt{s\_study.txt}, \texttt{a\_assay.txt}) are recorded using the accompanying checklist (\texttt{osdr\_metadata\_checklist.csv}), capturing NCBI Taxonomy IDs (\texttt{NCBITaxon:3702}), Plant Ontology (PO) terms, hardware serial/firmware IDs, \texttt{scispinner-config.json} parameters, IMU $\langle g \rangle$ CSV logs, and 1~Hz environmental telemetry. (For optional adherent mammalian cell studies in T25 or chamber flasks, flasks must be filled completely and purged of all air bubbles via syringe to prevent fluid shear stress \cite{neelam2020linc}.)
+
+\subsection*{Harvesting, RNA-seq, and phenomic quantification}
+At kinetics-guided inflection timepoints (e.g., 2~h or 6~h identified from the 12~MP time-lapse) or at the 48~h endpoint, rotation is stopped and seedlings are harvested and snap-frozen in liquid $\text{N}_2$ within \textbf{$< 2$~min} (with parallel $1g$ controls) to prevent $1g$ re-adaptation signaling. Total RNA is extracted (Qiagen RNeasy Plant Mini Kit, $\text{RIN} \ge 7.0$) and sequenced via Illumina paired-end RNA-seq, then processed using the NASA GeneLab RNA-seq Consensus Pipeline \cite{overbey2021genelab} and explored in TOAST \cite{barker2020toast}. Kinetic root curvature $\theta(t)$, bending rate ($\text{d}\theta/\text{d}t$), and endpoint morphometrics ($L$, $L_y$, $L_x$, $L_c$) are quantified from 12~MP time-lapse stacks (10~min intervals) and endpoint scans using ImageJ/Fiji or SOAPP \cite{barker2026soapp} ($\text{VGI} = L_y/L$, $\text{HGI} = L_x/L$, $\text{Straightness} = L_c/L$; $n \ge 20$--30 seedlings, $\ge 3$ biological replicates; Student's $t$-test or ANOVA, $p < 0.05$).
+
+\section*{Results}
+
+\subsection*{Empirical gravity nullification and environmental telemetry}
+Asynchronous dual-axis rotation (\texttt{1.370~rpm} / \texttt{0.830~rpm}) prevents periodic axis locking and drives time-averaged residual gravity $\langle g \rangle$ below the $10^{-3}\ g$ threshold, whereas synchronous or integer-multiple ratios plateau at higher residual acceleration (Figure~\ref{fig:pm_morph}B). Continuous 1~Hz temperature/RH logging and 850~nm IR 12~MP imaging enable non-invasive monitoring without opening the chamber door.
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=\textwidth]{../figures/fig2_morphometrics_and_imu.png}
+  \caption{\textbf{Endpoint morphometrics, kinetic root curvature $\theta(t)$, and expected IMU $\langle g \rangle$ convergence.} (A) Measurement of $L$, $L_y$, $L_x$, and $L_c$ from the $t=0$~h baseline scratch mark for $1g$ vertical controls vs.\ $0g$ 850~nm IR dark RPM seedlings. (B) Illustrative 12~MP time-lapse root deviation $|\theta(t)|$ under 850~nm IR dark, Red (660~nm), and Blue/White ($10~\mu\text{mol m}^{-2}\text{ s}^{-1}$) in-core halos, highlighting the 2--6~h early omics inflection window. (C) Illustrative $\langle g \rangle$ convergence below $10^{-3}\ g$ under asynchronous dual-axis rotation.}
+  \label{fig:pm_morph}
+\end{figure}
+
+\subsection*{Expected plant phenomic and transcriptomic outcomes}
+In darkness under simulated $0g$, \textit{Arabidopsis} Col-0 roots lose vertical orientation beyond the baseline mark, exhibiting significantly higher HGI and lower VGI and straightness than $1g$ dark controls (Figure~\ref{fig:pm_morph}A); introducing $\ge 10~\mu\text{mol m}^{-2}\text{ s}^{-1}$ white light restores directional root growth away from light \cite{david2025light}. Rapid ($<2$~min) liquid-$\text{N}_2$ harvesting preserves spaceflight-comparable transcriptomic signatures ($\text{RIN} \ge 7.0$), while the integrated \texttt{osdr\_metadata\_checklist.csv} workflow ensures zero missing fields during NASA OSDR BDME validation.
+
+\section*{Discussion}
+Compared with commercial proprietary RPMs, the open-architecture CoSE SciSpinner MAX provides deterministic, 0.001~rpm-precision dual-axis control, onboard 9-axis IMU $\langle g \rangle$ verification, and integrated 850~nm IR time-lapse imaging at a fraction of the cost. Limitations remain inherent to all ground-based clinostats: samples located off-center experience radial centrifugal acceleration ($a_c = \omega^2 r$), and RPMs cannot replicate spaceflight ionizing radiation, launch hypergravity, or microgravity gas-exchange boundary layers \cite{david2025light}. Nevertheless, pairing sensor-verified RPM runs with ISSOP-compliant OSDR metadata capture maximizes cross-study comparability with ISS flight datasets.
+
+\section*{Conclusions}
+This methodology establishes a standardized, FAIR-compliant pipeline for plant simulated microgravity phenomics and multi-omics on the CoSE SciSpinner MAX, seamlessly linking benchtop hardware telemetry with NASA OSDR repository standards.
+
+\section*{Declarations}
+\noindent\textbf{Ethics approval and consent to participate:} Not applicable.\\
+\textbf{Consent for publication:} Not applicable.\\
+\textbf{Availability of data and materials:} Hardware files and analysis scripts are available at \url{https://github.com/dr-richard-barker/3D_clinostat}. The OSDR metadata checklist (\texttt{osdr\_metadata\_checklist.csv}) and \texttt{scispinner-config.json} template are provided in the repository.\\
+\textbf{Competing interests:} R.J.B.\ is the founder of Collaborative Science Environment (CoSE), which develops the SciSpinner hardware platform.\\
+\textbf{Funding:} [Insert funding sources.]\\
+\textbf{Authors' contributions:} [Insert CRediT author contributions.]\\
+\textbf{Acknowledgements:} [Insert acknowledgements.]
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\end{document}

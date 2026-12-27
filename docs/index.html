@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>RPM_omics: Arabidopsis Root-Tip Spaceflight &amp; Clinostat scRNA-seq Atlas</title>
+  <meta name="description" content="NASA OSDR GL-DPPD-7111 single-cell reanalysis of CRA032965 integrated with CARA (OSD-120), OSD-193, OSD-208, OSD-565, CRA028515, and Plant PhysioSpace stress autodecoding.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="#top">RPM_omics</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#findings">Key Findings</a>
+        <a href="#figures">Figures</a>
+        <a href="#physiospace">PhysioSpace Explorer</a>
+        <a href="#concordance">OSDR Concordance</a>
+        <a href="#reproduce">Reproduce</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <span class="hero-eyebrow">NASA OSDR GL-DPPD-7111 &bull; Single-Cell &amp; Cross-Platform Space Biology</span>
+      <h1><em>Arabidopsis</em> Root-Tip Single-Cell Reanalysis, CARA (<code>OSD-120</code>) Deconvolution &amp; Plant PhysioSpace Stress Autodecoding</h1>
+      <p>
+        Open-source reprocessing of <strong>688.3 million paired-end reads</strong> from <code>CRA032965</code> (Xu et al., 2026)
+        integrated with <strong>CARA (<code>OSD-120</code>)</strong>, <strong><code>OSD-193</code></strong>, <strong><code>OSD-208</code></strong>,
+        <strong><code>OSD-565</code></strong>, <strong><code>OSD-251</code></strong>, and <strong><code>CRA028515</code>/<code>CRA028542</code></strong>.
+      </p>
+      <p style="font-size:0.9rem;">
+        Richard J. Barker (ORCID: 0000-0001-5681-9857) &mdash; Purdue University / Collaborative Science Environment (CoSE)
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="assets/main.pdf" target="_blank" rel="noopener">Read Draft Manuscript (PDF)</a>
+        <a class="btn" href="https://github.com/dr-richard-barker/RPM_omics" target="_blank" rel="noopener">GitHub Repository</a>
+        <a class="btn" href="#physiospace">Explore PhysioSpace Scores</a>
+      </div>
+      <div class="kpi-grid" id="kpi-grid">
+        <div class="kpi-card"><div class="kpi-value">27,653</div><div class="kpi-label">QC-Filtered Root Cells (9 Lineages)</div></div>
+        <div class="kpi-card"><div class="kpi-value">&lt;0.2%</div><div class="kpi-label">STARsolo vs. Cell Ranger Deviation</div></div>
+        <div class="kpi-card"><div class="kpi-value">36</div><div class="kpi-label">CARA (OSD-120) Samples Deconvolved</div></div>
+        <div class="kpi-card"><div class="kpi-value">20</div><div class="kpi-label">Plant PhysioSpace Stress Axes</div></div>
+      </div>
+    </section>
+
+    <section id="findings">
+      <h2>Key Scientific Findings</h2>
+      <p class="section-intro">Anchoring protoplasted single-cell clinostat atlases to intact snap-frozen ISS spaceflight roots separates genuine microgravity biology from enzymatic digestion artifacts.</p>
+      <div class="findings-grid">
+        <article class="card">
+          <h3>1. OSDR <code>GL-DPPD-7111</code> Parity</h3>
+          <p>Native Apple Silicon <code>STARsolo 2.7.11b</code> matched proprietary Cell Ranger v7.1.0 on both <code>Col_CK</code> (14,880 vs. 14,873 cells) and <code>Col_3D</code> (15,350 vs. 15,374 cells), reproducing LRC (19.72% &rarr; 32.78%) and Columella (3.03% &rarr; 7.57%) expansion.</p>
+        </article>
+        <article class="card">
+          <h3>2. <em>HSP17</em> &amp; Hypoxia Polarity Audit</h3>
+          <p>Resolves a sign contradiction in Xu et al. (2026): <em>HSP17</em> chaperones and core hypoxia genes (<em>ADH1</em>, <em>PDC1</em>, <em>SUS1</em>) are strongly <strong>downregulated</strong> in <code>Col_3D</code> protoplasts (&minus;1.87 to &minus;2.50 log<sub>2</sub>FC), opposite to intact snap-frozen CARA spaceflight root tips (Shahbazi et al., 2024; GLARE).</p>
+        </article>
+        <article class="card">
+          <h3>3. Light Drives CARA Proportions</h3>
+          <p>NNLS deconvolution (validated on <code>OSD-208</code>: Zone I distal tip 10.5% vs. Zone II 0.0%) across 36 CARA root-tip samples shows light strongly shifts Pericycle (<em>p</em> = 9.5 &times; 10<sup>&minus;7</sup>) and Atrichoblast (<em>p</em> = 3.2 &times; 10<sup>&minus;3</sup>), while ISS flight raises Trichoblast (<em>p</em><sub>adj</sub> = 0.015).</p>
+        </article>
+        <article class="card">
+          <h3>4. PhysioSpace Stress Autodecoder</h3>
+          <p><code>AT_Stress_Space</code> decoding separates negative <em>Wounding</em>/<em>Osmotic</em>/<em>Hypoxia</em> signatures in protoplasted lineages from positive CARA stress decoding, while 2D-clinostat roots align most with LRC (&rho; = 0.75) and ISS 4d roots with Endodermis (&rho; = 0.62).</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="figures">
+      <h2>Manuscript Figures</h2>
+      <p class="section-intro">Click any figure to open a full-resolution zoomable view (press Esc or click outside to close).</p>
+      <div class="figure-grid" id="figure-grid"></div>
+    </section>
+
+    <section id="physiospace">
+      <h2>Interactive Plant PhysioSpace Explorer</h2>
+      <p class="section-intro">Filter decoded stress scores across the 9 <code>CRA032965</code> scRNA-seq root lineages and 11 intact bulk altered-gravity contrasts (IEEE-754 underflow capped at &plusmn;308).</p>
+      <div class="controls-bar">
+        <label for="ps-platform-filter">Platform:</label>
+        <select id="ps-platform-filter">
+          <option value="all">All Contexts (20)</option>
+          <option value="scRNA-seq (CRA032965)">scRNA-seq Root Lineages (9)</option>
+          <option value="Intact Bulk">Intact Bulk Studies (11)</option>
+        </select>
+        <label for="ps-sort">Sort by:</label>
+        <select id="ps-sort">
+          <option value="context">Context Name</option>
+          <option value="hypoxia_score">Hypoxia Score</option>
+          <option value="heat_score">Heat Score</option>
+          <option value="osmotic_score">Osmotic Score</option>
+          <option value="wounding_score">Wounding Score</option>
+        </select>
+      </div>
+      <div tabindex="0" role="region" aria-labelledby="ps-caption" class="table-wrapper">
+        <table id="ps-table">
+          <caption id="ps-caption">Plant PhysioSpace (<code>AT_Stress_Space</code>) summary scores across scRNA-seq lineages and bulk studies</caption>
+          <thead>
+            <tr>
+              <th>Context</th>
+              <th>Platform</th>
+              <th>Top Positive Axis</th>
+              <th>Top Negative Axis</th>
+              <th>Hypoxia</th>
+              <th>Heat</th>
+              <th>Osmotic</th>
+              <th>Wounding</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="concordance">
+      <h2>Cross-Modal OSDR Concordance &amp; Variance Partitioning</h2>
+      <p class="section-intro">Global Spearman correlations between bulk altered-gravity contrasts and <code>CRA032965</code> scRNA-seq, plus counterfactual compositional-only vs. cell-intrinsic pseudobulk contributions.</p>
+      <div tabindex="0" role="region" aria-labelledby="conc-caption" class="table-wrapper">
+        <table id="conc-table">
+          <caption id="conc-caption">Cross-study Spearman LFC concordance and counterfactual variance partitioning</caption>
+          <thead>
+            <tr>
+              <th>Bulk Study / Contrast</th>
+              <th>Shared Genes</th>
+              <th>Global &rho;</th>
+              <th>Same-Dir. (%)</th>
+              <th>Comp. &rho;</th>
+              <th>Intrinsic &rho;</th>
+              <th>Comp.-Driven DEGs (%)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="reproduce">
+      <h2>Reproducibility Quick Start</h2>
+      <p class="section-intro">All primary processing, Seurat integration, CARA deconvolution, PhysioSpace decoding, and LaTeX build steps are scripted end-to-end.</p>
+      <pre class="code-block"><code># 1. OSDR GL-DPPD-7111 scRNA-seq pipeline (STARsolo + Seurat 6 + Slingshot)
+bash scripts/00_setup_env_and_ref.sh
+bash scripts/03_build_star_index.sh
+bash scripts/02_qc_raw.sh Col_CK &amp;&amp; bash scripts/04_run_starsolo.sh Col_CK
+bash scripts/02_qc_raw.sh Col_3D &amp;&amp; bash scripts/04_run_starsolo.sh Col_3D
+bash scripts/05_qc_align.sh
+Rscript scripts/06_downstream_seurat.R
+Rscript scripts/07_enrichment_and_pseudotime.R
+
+# 2. NASA OSDR CARA (OSD-120) integration &amp; Plant PhysioSpace autodecoder
+uv run python studies/osdr_bulk/01_fetch_osdr_datasets.py --studies OSD-120 OSD-193 OSD-208 --download-processed
+Rscript integration/00_standardize_contrasts.R
+Rscript integration/02_bulk_meta_analysis.R
+Rscript integration/03_scrnaseq_celltype_scoring.R
+Rscript integration/04_cara_osdr_deconvolution.R
+Rscript integration/05_physiospace_autodecoder.R
+
+# 3. Compile manuscript PDF
+make -C latex_scrnaseq</code></pre>
+    </section>
+  </main>
+
+  <dialog id="fig-dialog" closedby="any" aria-labelledby="fig-dialog-title">
+    <div class="dialog-header">
+      <strong id="fig-dialog-title">Figure Preview</strong>
+      <form method="dialog">
+        <button class="btn" type="submit">Close</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <img id="fig-dialog-img" src="" alt="">
+    </div>
+    <div class="dialog-caption" id="fig-dialog-caption"></div>
+  </dialog>
+
+  <footer>
+    <p>RPM_omics &bull; Open-source NASA OSDR-harmonized plant microgravity multi-omics &bull; MIT License</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

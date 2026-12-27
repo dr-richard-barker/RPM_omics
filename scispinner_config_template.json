@@ -1,0 +1,31 @@
+{
+  "_comment": "Template scispinner-config.json for CoSE SciSpinner MAX tropism & multi-omics runs. Verify exact RGBW/IR key names against your CoSE Web Interface User Guide.",
+  "experiment_id": "OSD-XXX_Arabidopsis_Tropism_RPM",
+  "duration_hours": 48,
+  "axes": {
+    "inner_core_rpm": 1.370,
+    "outer_frame_rpm": 0.830,
+    "mode": "deterministic_dual_axis"
+  },
+  "lighting": {
+    "regime": "in_core_rgbw_or_ir_dark",
+    "halo_orientation": "top_down_in_core",
+    "target_fluence_umol_m2_s": 10.0,
+    "rgbw_channels": {
+      "red_660nm_pwm": 0,
+      "green_525nm_pwm": 0,
+      "blue_450nm_pwm": 0,
+      "white_pwm": 0
+    },
+    "ir_850nm_sync_with_camera": true
+  },
+  "camera": {
+    "enabled": true,
+    "resolution": "12MP",
+    "timelapse_interval_minutes": 10
+  },
+  "telemetry": {
+    "imu_9axis_logging_enabled": true,
+    "env_temp_rh_hz": 1
+  }
+}

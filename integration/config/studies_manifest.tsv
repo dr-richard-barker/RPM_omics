@@ -1,0 +1,13 @@
+study_id	repository	accession	species	tissue	gravity_platform	assay_type	reference_genome	status	citation_doi
+DRA013338	DDBJ/ENA	DRA013338	Oryza sativa	root_tip	3D_clinostat_plus_fGS	bulk_RNAseq	IRGSP-1.0	pipeline_ready_25_runs	10.3389/fpls.2023.1193042
+CRA028515	NGDC_GSA	CRA028515	Arabidopsis thaliana	seedling_root	3D_clinostat	bulk_RNAseq	TAIR10	harmonized_author_supplement	10.1038/s42003-026-09991-3
+CRA028542	NGDC_GSA	CRA028542	Arabidopsis thaliana	seedling_root	3D_clinostat	Ribo_seq	TAIR10	harmonized_author_supplement	10.1038/s42003-026-09991-3
+CRA032965	NGDC_GSA	CRA032965	Arabidopsis thaliana	root_tip	3D_clinostat	scRNAseq	TAIR10	completed_integrated_rds	10.1016/j.xplc.2026.00000
+OSD-45	NASA_OSDR	OSD-45	Arabidopsis thaliana	root	clinostat_horizontal_vs_vertical	microarray	TAIR10	metadata_indexed_microarray	https://osdr.nasa.gov/bio/repo/data/studies/OSD-45
+OSD-144	NASA_OSDR	OSD-144	Arabidopsis thaliana	cell_culture	RPM	microarray	TAIR10	metadata_indexed_microarray	https://osdr.nasa.gov/bio/repo/data/studies/OSD-144
+OSD-251	NASA_OSDR	OSD-251	Arabidopsis thaliana	seedling	ISS_spaceflight_fractional_g	bulk_RNAseq	TAIR10	harmonized_osdr_processed	https://osdr.nasa.gov/bio/repo/data/studies/OSD-251
+OSD-480	NASA_OSDR	OSD-480	Arabidopsis thaliana	seedling_root	spaceflight_gravity_perception	bulk_RNAseq	TAIR10	metadata_indexed_raw_only	https://osdr.nasa.gov/bio/repo/data/studies/OSD-480
+OSD-565	NASA_OSDR	OSD-565	Arabidopsis thaliana	root_and_leaf	2D_clinostat_suborbital_sim	bulk_RNAseq	TAIR10	harmonized_osdr_processed	https://osdr.nasa.gov/bio/repo/data/studies/OSD-565
+OSD-120	NASA_OSDR	OSD-120	Arabidopsis thaliana	root_tip	ISS_spaceflight_CARA_light_dark	bulk_RNAseq	TAIR10	harmonized_osdr_processed	10.1371/journal.pone.0180186
+OSD-193	NASA_OSDR	OSD-193	Arabidopsis thaliana	seedling_root	ISS_spaceflight_APEX03_4d_8d	bulk_RNAseq	TAIR10	harmonized_osdr_processed	https://osdr.nasa.gov/bio/repo/data/studies/OSD-193
+OSD-208	NASA_OSDR	OSD-208	Arabidopsis thaliana	root_apex_zones	1g_spatial_zoneI_0.5mm_vs_zoneII_1.5mm	bulk_RNAseq	TAIR10	spatial_benchmark_osdr_processed	10.1002/aps3.1197

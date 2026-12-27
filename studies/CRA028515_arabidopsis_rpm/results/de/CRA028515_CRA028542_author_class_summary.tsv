@@ -1,0 +1,10 @@
+author_class	author_class_desc	n_genes
+Class A	RNA up / Ribo down	158
+Class B	RNA up / Ribo unchanged	960
+Class C	RNA up / Ribo up	667
+Class D	RNA unchanged / Ribo up	802
+Class E	RNA unchanged / Ribo unchanged	22957
+Class F	RNA unchanged / Ribo down	1204
+Class G	RNA down / Ribo up	166
+Class H	RNA down / Ribo unchanged	536
+Class I	RNA down / Ribo down	178

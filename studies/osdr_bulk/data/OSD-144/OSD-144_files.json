@@ -1,0 +1,71 @@
+{
+  "hits": 1,
+  "input": "144",
+  "page_number": 1,
+  "page_size": 25,
+  "page_total": 1,
+  "studies": {
+    "OSD-144": {
+      "file_count": 4,
+      "study_files": [
+        {
+          "category": "Study Metadata Files",
+          "date_created": 1742863321.746,
+          "date_updated": 1742863321.746,
+          "file_name": "OSD-144_metadata_OSD-144-ISA.zip",
+          "file_size": 32692,
+          "organization": "OSD",
+          "remote_url": "/geode-py/ws/studies/OSD-144/download?source=datamanager&file=OSD-144_metadata_OSD-144-ISA.zip",
+          "restricted": false,
+          "subcategory": "",
+          "subdirectory": "",
+          "visible": true
+        },
+        {
+          "category": "Microarray Data Files",
+          "date_created": 1507938604.084,
+          "date_updated": "",
+          "file_name": "GLDS-144_microarray_E-GEOD-60473.raw.1.zip",
+          "file_size": 89682284,
+          "organization": "genelab",
+          "remote_url": "/geode-py/ws/studies/OSD-144/download?source=datamanager&file=GLDS-144_microarray_E-GEOD-60473.raw.1.zip",
+          "restricted": false,
+          "subcategory": "",
+          "subdirectory": "",
+          "visible": true
+        },
+        {
+          "category": "Microarray Data Files",
+          "date_created": 1507938610.931,
+          "date_updated": "",
+          "file_name": "GLDS-144_microarray_E-GEOD-60473.raw.2.zip",
+          "file_size": 8143882,
+          "organization": "genelab",
+          "remote_url": "/geode-py/ws/studies/OSD-144/download?source=datamanager&file=GLDS-144_microarray_E-GEOD-60473.raw.2.zip",
+          "restricted": false,
+          "subcategory": "",
+          "subdirectory": "",
+          "visible": true
+        },
+        {
+          "category": "Microarray Data Files",
+          "date_created": 1507938617.679,
+          "date_updated": "",
+          "file_name": "GLDS-144_microarray_E-GEOD-60473.processed.1.zip",
+          "file_size": 10336045,
+          "organization": "genelab",
+          "remote_url": "/geode-py/ws/studies/OSD-144/download?source=datamanager&file=GLDS-144_microarray_E-GEOD-60473.processed.1.zip",
+          "restricted": false,
+          "subcategory": "",
+          "subdirectory": "",
+          "visible": true
+        }
+      ]
+    }
+  },
+  "success": true,
+  "total_hits": 1,
+  "valid_input": [
+    "144"
+  ]
+}

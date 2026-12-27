@@ -1,0 +1,53 @@
+\section{Results: Cross-Modal Integration with CARA (\texttt{OSD-120}) and OSDR Root Studies}
+
+\subsection{Cross-Platform Polarity Audit Separates Protoplasting Stress from Spaceflight Hypoxia}
+Comparing \texttt{CRA032965} cell-type $\log_2\text{FC}$ profiles against intact, snap-frozen bulk roots from \texttt{CRA028515} (3D clinostat), \texttt{OSD-565} (2D clinostat), \texttt{OSD-120} (ISS CARA Col-0 Light and Dark), and \texttt{OSD-193} (ISS APEX-03-2 8-day roots) resolved the biological origin of the \textit{HSP17} and hypoxia signals (Figure~\ref{fig:audit}). While \textit{HSP17} chaperones are deeply repressed in \texttt{Col\_3D} protoplasts ($\log_2\text{FC} = -1.8$ to $-3.8$ across all nine cell types), they are neutral or induced in intact clinostat and CARA spaceflight roots (e.g., \textit{HSP17.4A} in CARA Col-0 Light; \textit{HSP17.6A} in CARA Col-0 Dark; \textit{HSP17.6II} in \texttt{OSD-565} Root). Similarly, core hypoxia markers (\textit{ADH1}, \textit{PDC1}, \textit{SUS1}, \textit{HB1/GLB1}, \textit{PCO1}) are robustly \textbf{upregulated} in ISS CARA root tips under both Light and Dark conditions (confirming \cite{shahbazi2024roottip,seo2024glare}), but exhibit negative $\log_2\text{FC}$ in \texttt{Col\_3D} vs.\ \texttt{Col\_CK} protoplasts—consistent with $1g$ control roots experiencing heightened warm liquid enzymatic hypoxia/heat shock during the 1.5--3~h protoplasting digestion at $28\,^\circ\text{C}$ \cite{xu2026arabidopsis}. Conversely, \textit{YUC} auxin-biosynthesis genes and cell-wall/root-cap remodeling genes (\textit{SMB}, \textit{XTH18}, \textit{XTH22}) show concordant positive induction across both protoplasted scRNA-seq and intact CARA spaceflight root tips (Figure~\ref{fig:audit}).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{figures/fig3_hsp17_yuc_protoplasting_audit.pdf}
+  \caption{\textbf{Cross-platform polarity audit contrasting protoplasted \texttt{CRA032965} scRNA-seq with intact bulk altered-gravity roots.} \textit{HSP17} chaperones and core hypoxia genes reverse polarity relative to intact CARA (\texttt{OSD-120}) spaceflight root tips, whereas \textit{YUC} auxin-biosynthesis and \textit{XTH} cell-wall genes align across platforms.}
+  \label{fig:audit}
+\end{figure}
+
+\subsection{Anatomically Validated NNLS Deconvolution of All 36 CARA (\texttt{OSD-120}) Root-Tip Samples}
+To test whether true orbital spaceflight alters root-tip cell composition, we trained a 450-marker NNLS deconvolution model on $1g$ \texttt{Col\_CK} cells and validated it on \texttt{OSD-208} (microdissected \textit{Arabidopsis} root apex Zone~I [0.5~mm] vs.\ Zone~II [1.5~mm]) \cite{krishnamurthy2018zones}. As expected anatomically, inferred distal tip fractions (\texttt{LRC} + \texttt{Columella} + \texttt{QC}) averaged \textbf{10.5\%} in Zone~I (0.5~mm) versus \textbf{0.0\%} in Zone~II (1.5~mm) (Figure~\ref{fig:cara_deconv}A). Applying this validated model to all 36 \texttt{OSD-120} CARA root-tip profiles (\texttt{Col-0}, \texttt{Col-0 phyD}, \texttt{Ws} $\times$ \texttt{FLT}/\texttt{GC} $\times$ \texttt{Light}/\texttt{Dark}) revealed two major patterns (Figure~\ref{fig:cara_deconv}B):
+\begin{enumerate}
+  \item \textbf{Light dominates vascular-cylinder vs.\ epidermal signatures:} Across all CARA samples, light strongly increased \textbf{Pericycle} fractions (24.1\% in GC Light vs.\ 7.6\% in GC Dark; $p = 9.48 \times 10^{-7}$) and decreased \textbf{Atrichoblast} fractions (44.8\% in GC Light vs.\ 59.5\% in GC Dark; $p = 3.20 \times 10^{-3}$).
+  \item \textbf{ISS spaceflight (\texttt{FLT} vs.\ \texttt{GC}) modestly shifts Columella, QC, and Trichoblast without clinostat-scale LRC inflation:} Spaceflight significantly increased inferred \textbf{Trichoblast} fractions (0.20\% $\rightarrow$ 2.17\%, $p = 1.93 \times 10^{-3}$, BH $p_{\text{adj}} = 0.0154$) and produced upward trends in \textbf{Columella} (8.45\% $\rightarrow$ 10.39\%) and \textbf{QC} (0.28\% $\rightarrow$ 1.94\%), but did not replicate the massive 3D-clinostat LRC expansion ($19.72\% \rightarrow 32.78\%$).
+\end{enumerate}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{figures/fig4_osd208_and_cara_osd120_deconvolution.pdf}
+  \caption{\textbf{Anatomically validated NNLS deconvolution of \texttt{OSD-208} and 36 CARA (\texttt{OSD-120}) spaceflight root tips.} (A) \texttt{OSD-208} spatial benchmark confirming distal tip (\texttt{LRC+Columella+QC}) recovery exclusively in 0.5~mm Zone~I. (B) Estimated cell fractions in CARA across \texttt{GC} vs.\ ISS \texttt{FLT}, \texttt{Light} vs.\ \texttt{Dark}, and three genotypes.}
+  \label{fig:cara_deconv}
+\end{figure}
+
+\subsection{Compositional vs.\ Cell-Intrinsic Variance Partitioning and \texttt{fgsea} Localization}
+Global Spearman concordance between \texttt{CRA032965} scRNA-seq and bulk studies (Table~\ref{tab:osdr_concordance}) was highest for \textbf{ISS 8-day Col-0 roots (\texttt{OSD-193})} ($\rho = +0.347, p = 4.36 \times 10^{-148}$, 75.0\% same-direction DEGs), \textbf{3D-clinostat roots (\texttt{CRA028515})} ($\rho = +0.316, p = 6.39 \times 10^{-121}$, 73.6\% concordance), and \textbf{2D-clinostat roots (\texttt{OSD-565} Root)} ($\rho = +0.316, p = 2.26 \times 10^{-121}$, 88.9\% concordance), while the negative tissue control (\texttt{OSD-565} Leaf) was near zero ($\rho = -0.044$). By contrast, \texttt{OSD-120} CARA Col-0 Light was weakly positive ($\rho = +0.010$) and CARA Col-0 Dark was negatively correlated ($\rho = -0.235, p = 2.18 \times 10^{-66}$), reflecting the protoplasting-hypoxia polarity reversal in dark-grown root tips.
+
+Counterfactual decomposition of synthetic pseudobulks (Figure~\ref{fig:var_fgsea}A; Table~\ref{tab:osdr_concordance}) revealed that purely compositional shifts ($\text{LFC}_{\text{comp}}$) correlate positively with \texttt{OSD-565} Root ($\rho = 0.279$), \texttt{OSD-193} ($\rho = 0.236$), and \texttt{CRA028515} ($\rho = 0.193$), accounting for \textbf{16.7\%--25.0\%} of concordant bulk DEGs across root studies (472/2,703 in \texttt{CRA028515}; 75/300 in \texttt{OSD-193}; 24/99 in CARA Col-0 Light). Finally, \texttt{fgsea} enrichment of genotype-consolidated CARA Light (150 up / 168 down) and Dark (311 up / 67 down) signatures (mirroring \cite{shahbazi2024roottip}) alongside \texttt{GO:0071456} (hypoxia) and \texttt{GO:0071554} (cell wall) across all nine root lineages (Figure~\ref{fig:var_fgsea}B) showed that \texttt{OSD-565} Root Up and \texttt{CARA Col-0 Light Up} positively enrich in \textbf{QC} and \textbf{Pericycle} ($p_{\text{adj}} < 0.05$), whereas \texttt{GO:0071456 Hypoxia} and \texttt{CARA Consol.\ Dark Up} map with strong negative NES across \textbf{LRC}, \textbf{Columella}, \textbf{Atrichoblast}, and \textbf{Endodermis} ($p_{\text{adj}} < 10^{-9}$).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{figures/fig5_compositional_vs_intrinsic_and_fgsea_heatmap.pdf}
+  \caption{\textbf{Compositional-vs.-intrinsic variance partitioning and cell-type \texttt{fgsea} localization.} (A) Spearman correlation of bulk $\log_2\text{FC}$ with total, compositional-only, and cell-intrinsic-only \texttt{CRA032965} pseudobulks. (B) \texttt{fgsea} Normalized Enrichment Scores (NES) of OSDR spaceflight, clinostat, CARA consolidated Light/Dark, and GO hypoxia/cell-wall gene sets across the nine root cell types ($^*p_{\text{adj}} < 0.05$, $^{**}p_{\text{adj}} < 0.01$, $^{***}p_{\text{adj}} < 0.001$).}
+  \label{fig:var_fgsea}
+\end{figure}
+
+\input{tables/tab3_osdr_concordance_summary}
+
+\subsection{Cross-Platform Stress Autodecoding via \texttt{Plant PhysioSpace}}
+Projecting both the nine \texttt{CRA032965} scRNA-seq root lineages and intact bulk altered-gravity studies onto the 20-axis \texttt{Plant PhysioSpace} compendium (\texttt{AT\_Stress\_Space}) \cite{esfahani2021physiospace} provided an unbiased, cross-platform stress autodecoder (Figure~\ref{fig:physiospace}; Table~\ref{tab:physiospace}). Across scRNA-seq lineages, \textbf{Wounding} emerged as the strongest negative axis in LRC ($-392.2$), Columella ($-230.9$), Atrichoblast ($-204.5$), QC ($-173.5$), Vascular ($-168.0$), and Pericycle ($-127.4$), accompanied by negative \textbf{Osmotic} and \textbf{Hypoxia} scores (e.g., QC Hypoxia $-99.3$, Osmotic $-244.1$; LRC Hypoxia $-43.0$, Osmotic $-266.5$), while \textbf{Salt} and \textbf{LowPH} decoded as strongly positive across LRC, Atrichoblast, Vascular, Columella, Pericycle, and QC.
+
+Intact snap-frozen bulk studies shared positive \textbf{Salt} decoding in \texttt{CRA028515} ($+44.1$), \texttt{CRA028542} ($+13.7$), and \texttt{OSD-193} 4d (capped at $+308$), as well as negative \textbf{Light} decoding in \texttt{OSD-193} 4d ($-69.6$) and 8d ($-21.4$) and CARA Light ($-15.6$ Col-0; $-53.4$ consolidated). However, intact CARA (\texttt{OSD-120}) spaceflight root tips sharply diverged from protoplasted scRNA-seq by decoding \textbf{Hypoxia} ($+24.6$ to $+43.7$), \textbf{Osmotic} ($+43.8$ to $+308$), \textbf{Wounding} ($+37.3$ to $+308$), \textbf{Biotic}, and \textbf{Hormone} as strongly positive (Figure~\ref{fig:physiospace}A). Cross-platform Spearman correlation of the 20-axis PhysioScore vectors (Figure~\ref{fig:physiospace}B) revealed that \texttt{OSD-565} 2D-clinostat roots best mirror \textbf{LRC} ($\rho = 0.75$), \textbf{QC} ($\rho = 0.73$), and \textbf{Columella} ($\rho = 0.71$); \texttt{OSD-193} ISS 4d roots align most strongly with \textbf{Endodermis} ($\rho = 0.62$) and \textbf{Pericycle} ($\rho = 0.54$); \texttt{CRA028515} aligns with \textbf{Vascular} ($\rho = 0.37$) and \textbf{Cortex} ($\rho = 0.29$); and \texttt{OSD-251} aligns with \textbf{Trichoblast} ($\rho = 0.57$) and \textbf{QC} ($\rho = 0.37$). Conversely, \texttt{CARA Consol.\ Dark} correlated negatively with nearly all protoplasted lineages (Cortex $\rho = -0.72$, Columella $\rho = -0.60$, Atrichoblast $\rho = -0.47$, LRC $\rho = -0.41$).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{figures/fig6_physiospace_autodecoder.pdf}
+  \caption{\textbf{Cross-platform \texttt{Plant PhysioSpace} stress autodecoder across nine \texttt{CRA032965} root lineages and intact bulk altered-gravity studies.} (A) PhysioScores across the 20 \texttt{AT\_Stress\_Space} reference axes comparing intact bulk OSDR/clinostat studies (left) with protoplasted scRNA-seq root clusters (right). (B) Pairwise Spearman correlation of the 20-axis stress vectors between each scRNA-seq cell type and each bulk study.}
+  \label{fig:physiospace}
+\end{figure}
+
+\input{tables/tab4_physiospace_summary}

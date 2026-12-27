@@ -1,0 +1,9 @@
+key	study_id	contrast	species_source	tissue	platform	assay_layer	stats_source	n_genes	n_padj05
+CRA028515|ROOT_clino3D_vs_1g|RNA	CRA028515	ROOT_clino3D_vs_1g	Arabidopsis thaliana (Col-0)	seedling_root	3D_clinostat	RNA	author_supplement	27628	4639
+CRA028542|ROOT_clino3D_vs_1g|RIBO	CRA028542	ROOT_clino3D_vs_1g	Arabidopsis thaliana (Col-0)	seedling_root	3D_clinostat	RIBO	author_supplement	27628	880
+OSD-120|CARA_Col0_Dark_FLT_vs_GC|RNA	OSD-120	CARA_Col0_Dark_FLT_vs_GC	Arabidopsis thaliana (Col-0)	root_tip	ISS_spaceflight_CARA_dark	RNA	OSDR_GLbulkRNAseq	24710	69
+OSD-120|CARA_Col0_Light_FLT_vs_GC|RNA	OSD-120	CARA_Col0_Light_FLT_vs_GC	Arabidopsis thaliana (Col-0)	root_tip	ISS_spaceflight_CARA_light	RNA	OSDR_GLbulkRNAseq	24710	279
+OSD-193|Col0_Root_8d_FLT_vs_GC|RNA	OSD-193	Col0_Root_8d_FLT_vs_GC	Arabidopsis thaliana (Col-0)	seedling_root	ISS_spaceflight_APEX03_8d	RNA	OSDR_GLbulkRNAseq	24723	515
+OSD-251|FLT_uG_vs_FLT_1G|RNA	OSD-251	FLT_uG_vs_FLT_1G	Arabidopsis thaliana (Ler-0)	seedling	ISS_spaceflight_onboard_1g_centrifuge	RNA	OSDR_GLbulkRNAseq	24041	16
+OSD-565|LEAF_clino4min_vs_static|RNA	OSD-565	LEAF_clino4min_vs_static	Arabidopsis thaliana	leaf	2D_clinostat_suborbital_sim	RNA	OSDR_bulkRNAseq	25544	674
+OSD-565|ROOT_clino4min_vs_static|RNA	OSD-565	ROOT_clino4min_vs_static	Arabidopsis thaliana	root	2D_clinostat_suborbital_sim	RNA	OSDR_bulkRNAseq	25544	276

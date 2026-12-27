@@ -1,0 +1,3 @@
+sample_id,condition,expected_cells,r1_source,r2_source
+Col_CK,control,15000,https://download.cncb.ac.cn/gsa5/CRA032965/CRR2277868/CRR2277868_r1.fastq.gz,https://download.cncb.ac.cn/gsa5/CRA032965/CRR2277868/CRR2277868_r2.fastq.gz
+Col_3D,simulated_microgravity,15000,https://download.cncb.ac.cn/gsa5/CRA032965/CRR2277869/CRR2277869_r1.fastq.gz,https://download.cncb.ac.cn/gsa5/CRA032965/CRR2277869/CRR2277869_r2.fastq.gz

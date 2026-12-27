@@ -1,0 +1,55 @@
+# OS & editor files
+.DS_Store
+*.swp
+*.swo
+
+# Local binaries, virtualenvs, source tarballs
+.bin/
+.venv/
+.src/
+.mamba_env/
+
+# Large raw sequencing data, references & intermediate alignment files
+data/raw/
+data/ref/*.fa
+data/ref/*.gtf
+data/ref/star_index_tair10/
+data/ref/3M-february-2018.txt
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bam.bai
+*.sam
+
+# Large STARsolo raw/filtered outputs & Seurat RDS caches
+results/starsolo/
+results/fastqc/
+results/downstream/*.rds
+logs/
+
+# Large downloaded OSDR processed DEG CSVs (reproducible via studies/osdr_bulk/01_fetch_osdr_datasets.py)
+studies/osdr_bulk/data/*/processed/
+
+# Large integration caches
+integration/results/standardized/*.csv
+integration/results/cara_deconvolution/contrasts/*.csv
+
+# LaTeX build artifacts (keep .tex, .bib, figures/, tables/, and final .pdf)
+latex/*.aux
+latex/*.bbl
+latex/*.blg
+latex/*.log
+latex/*.out
+latex/*.toc
+latex/*.fdb_latexmk
+latex/*.fls
+latex_scrnaseq/*.aux
+latex_scrnaseq/*.bbl
+latex_scrnaseq/*.blg
+latex_scrnaseq/*.log
+latex_scrnaseq/*.out
+latex_scrnaseq/*.toc
+latex_scrnaseq/*.fdb_latexmk
+latex_scrnaseq/*.fls

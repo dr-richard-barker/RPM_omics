@@ -1,0 +1,25 @@
+Category,REAGENT or RESOURCE,SOURCE,IDENTIFIER
+Experimental models: Organisms/strains,Arabidopsis thaliana ecotype Col-0,ABRC / Lab stock,NCBITaxon:3702; CS70000
+Experimental models: Organisms/strains,Arabidopsis thaliana mutant (e.g. d14-1 htl-3),Lab stock,[Insert stock ID]
+Experimental models: Organisms/strains,Human MCF 10A (GFP-KDEL / SUN1L-KDEL) [Optional],ATCC / Lab stock,NCBITaxon:9606; CRL-10317
+Chemicals media and reagents,Murashige & Skoog (MS) basal salts (or ammonium-free base),PhytoTech Labs / Sigma,[Insert Cat#]
+Chemicals media and reagents,Agar (plant cell culture tested),Sigma-Aldrich,[Insert Cat#]
+Chemicals media and reagents,Sucrose,Sigma-Aldrich,[Insert Cat#]
+Chemicals media and reagents,QIAzol Lysis Reagent / TRIzol,Qiagen / Thermo Fisher,Cat# 79306
+Chemicals media and reagents,RNeasy Micro / Plant Mini Kit,Qiagen,Cat# 74004 / 74904
+Chemicals media and reagents,DMEM/F12 without phenol red [Optional cell culture],Gibco / Thermo Fisher,[Insert Cat#]
+Chemicals media and reagents,4% Paraformaldehyde in PBS [Optional cell culture],Thermo Fisher,[Insert Cat#]
+Critical commercial assays,TruSeq Stranded Total RNA / mRNA Library Prep,Illumina,[Insert Cat#]
+Hardware and instruments,CoSE SciSpinner MAX (dual-axis RPM / 3D clinostat),CoSE Instruments (cosecloud.com),SciSpinner MAX
+Hardware and instruments,CoSE 9-axis IMU Motion Sensor Module,CoSE Instruments,Included with SciSpinner MAX
+Hardware and instruments,CoSE 12 MP Core Camera + 850 nm IR LED array,CoSE Instruments,Integrated
+Hardware and instruments,Standard growth chamber / CO2 incubator (>=500x500x500 mm),Various,15-40 C; 20-95% RH
+Hardware and instruments,Quantum / PAR Light Meter,LI-COR / Apogee,[Insert Model]
+Software and algorithms,CoSE Web Interface & Firmware,CoSE Instruments,cosecloud.com
+Software and algorithms,ImageJ / Fiji,NIH,https://imagej.net/software/fiji/
+Software and algorithms,SOAPP (Simple Online Automated Plant Phenomics),Barker Lab (10.2478/gsr-2026-0008),GitHub / Web
+Software and algorithms,NASA GeneLab RNA-seq Consensus Pipeline,NASA OSDR (10.1016/j.isci.2021.102361),https://osdr.nasa.gov/
+Software and algorithms,TOAST (Test of Arabidopsis Space Transcriptome),Barker et al. (10.3389/fpls.2020.00147),https://github.com/dr-richard-barker/
+Other,Square Petri dishes (10x10 cm non-vented) or 60/120 mm dishes,Fisher / VWR,[Insert Cat#]
+Other,3M Micropore surgical tape,3M,Cat# 1530-1
+Other,Chamber flasks on slides / T25 flasks [Optional cell culture],Thermo Fisher,Cat# 170920

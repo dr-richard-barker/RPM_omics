@@ -1,0 +1,25 @@
+{
+  "title": "RPM_omics: OSDR-Harmonized Plant Simulated Microgravity Multi-Omics & Cross-Species Integration",
+  "upload_type": "software",
+  "description": "Reproducible NASA OSDR-harmonized bioinformatics pipeline integrating Arabidopsis thaliana root-tip scRNA-seq (CRA032965), Oryza sativa root 3D-clinostat + gravistimulation bulk RNA-seq (DRA013338), Arabidopsis root clinostat bulk RNA-seq (CRA028515), and NASA OSDR plant gravity datasets via curated rice-to-Arabidopsis ortholog mapping.",
+  "license": "MIT",
+  "keywords": [
+    "simulated microgravity",
+    "clinostat",
+    "random positioning machine",
+    "NASA OSDR",
+    "RNA-seq",
+    "scRNA-seq",
+    "Oryza sativa",
+    "Arabidopsis thaliana",
+    "space biology"
+  ],
+  "notes": "Raw FASTQs and large intermediate BAMs are excluded; all code, configs, metadata sample sheets, ortholog lookup tables, MultiQC reports, DESeq2 outputs, and SHA256 manifests are archived for peer review.",
+  "related_identifiers": [
+    {
+      "identifier": "10.3389/fpls.2023.1193042",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ]
+}

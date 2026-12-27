@@ -1,0 +1,4 @@
+file_name,category,file_size,remote_url
+OSD-45_metadata_OSD-45-ISA.zip,Study Metadata Files,39684,/geode-py/ws/studies/OSD-45/download?source=datamanager&file=OSD-45_metadata_OSD-45-ISA.zip
+GLDS-45_microarray_A-GEOD-9553.adf.txt,Microarray Data Files,8106452,/geode-py/ws/studies/OSD-45/download?source=datamanager&file=GLDS-45_microarray_A-GEOD-9553.adf.txt
+GLDS-45_microarray_E-GEOD-39631.raw.1.zip,Microarray Data Files,37907822,/geode-py/ws/studies/OSD-45/download?source=datamanager&file=GLDS-45_microarray_E-GEOD-39631.raw.1.zip

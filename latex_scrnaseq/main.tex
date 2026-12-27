@@ -1,0 +1,48 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.95in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{enumitem}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+\title{\textbf{NASA OSDR-Standardized Single-Cell Reanalysis of \textit{Arabidopsis} Root Tips Under Simulated Microgravity Reveals Protoplasting-Stress Confounders and Deconvolves Spaceflight Cell-Type Remodeling in CARA (\texttt{OSD-120})}}
+
+\author{
+  Richard J. Barker$^{1,*}$ (ORCID: 0000-0001-5681-9857)\\
+  \small $^{1}$Purdue University / Collaborative Science Environment (CoSE), West Lafayette, IN, USA\\
+  \small $^{*}$Correspondence: \texttt{[insert corresponding email]}
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\input{sections/01_abstract}
+
+\noindent\textbf{Keywords:} \textit{Arabidopsis thaliana}; Single-cell RNA-seq; Simulated microgravity; NASA OSDR; \texttt{GL-DPPD-7111}; CARA (\texttt{OSD-120}); Cell-type deconvolution; Hypoxia; Auxin
+
+\input{sections/02_introduction}
+\input{sections/03_methods}
+\input{sections/04_results_reanalysis}
+\input{sections/05_results_osdr_cara}
+\input{sections/06_discussion}
+
+\section*{Data and Code Availability}
+Raw scRNA-seq reads are archived at NGDC GSA (\texttt{CRA032965}). Processed bulk spaceflight and clinostat datasets are publicly available at NASA OSDR (\texttt{OSD-120}, \texttt{OSD-193}, \texttt{OSD-208}, \texttt{OSD-251}, \texttt{OSD-565}) and NGDC GSA (\texttt{CRA028515}, \texttt{CRA028542}). All OSDR \texttt{GL-DPPD-7111} processing scripts, Seurat/Slingshot workflows, cross-modal deconvolution code, and LaTeX manuscript sources are maintained in the \texttt{RPM\_omics} repository.
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,177 @@
+const FIGURES = [
+  {
+    src: "assets/fig1_atlas_and_markers.png",
+    title: "Figure 1. Integrated Arabidopsis Root-Tip Atlas (27,653 Cells)",
+    caption: "UMAP embedding split by Col_CK (1g) and Col_3D (3D clinostat) across nine annotated root lineages with canonical marker dotplot specificity."
+  },
+  {
+    src: "assets/fig2_compositional_and_pseudotime.png",
+    title: "Figure 2. Compositional Remodeling, DEGs & Slingshot Pseudotime",
+    caption: "LRC expands from 19.72% to 32.78% and Columella from 3.03% to 7.57% under simulated microgravity, accompanied by asymmetric DEGs and shifted pseudotime distributions."
+  },
+  {
+    src: "assets/fig3_hsp17_yuc_protoplasting_audit.png",
+    title: "Figure 3. Cross-Platform Polarity Audit: HSP17, Hypoxia & Auxin",
+    caption: "HSP17 chaperones and core hypoxia genes reverse polarity between protoplasted CRA032965 lineages and intact snap-frozen CARA (OSD-120) spaceflight root tips."
+  },
+  {
+    src: "assets/fig4_osd208_and_cara_osd120_deconvolution.png",
+    title: "Figure 4. OSD-208 Validation & CARA (OSD-120) NNLS Deconvolution",
+    caption: "Anatomical benchmark recovers distal tip (LRC+Columella+QC) exclusively in 0.5 mm Zone I (10.5% vs 0.0%) and deconvolves all 36 CARA spaceflight root-tip samples."
+  },
+  {
+    src: "assets/fig5_compositional_vs_intrinsic_and_fgsea_heatmap.png",
+    title: "Figure 5. Compositional vs. Intrinsic Partitioning & fgsea Heatmap",
+    caption: "Compositional shifts explain 16.7%–25.0% of concordant bulk DEGs; fgsea localizes CARA Light/Dark, hypoxia, and cell-wall signatures across all nine root cell types."
+  },
+  {
+    src: "assets/fig6_physiospace_autodecoder.png",
+    title: "Figure 6. Plant PhysioSpace Cross-Platform Stress Autodecoder",
+    caption: "20-axis AT_Stress_Space PhysioScores and pairwise Spearman correlations comparing all nine CRA032965 scRNA-seq cell types against intact bulk OSDR/clinostat studies."
+  }
+];
+
+const dialog = document.getElementById("fig-dialog");
+const dialogImg = document.getElementById("fig-dialog-img");
+const dialogTitle = document.getElementById("fig-dialog-title");
+const dialogCaption = document.getElementById("fig-dialog-caption");
+
+// Fallback light-dismiss for browsers without <dialog closedby="any">
+if (!("closedBy" in HTMLDialogElement.prototype)) {
+  dialog.addEventListener("click", (event) => {
+    if (event.target !== dialog) return;
+    const rect = dialog.getBoundingClientRect();
+    const isContent = (
+      rect.top <= event.clientY &&
+      event.clientY <= rect.top + rect.height &&
+      rect.left <= event.clientX &&
+      event.clientX <= rect.left + rect.width
+    );
+    if (!isContent) dialog.close();
+  });
+}
+
+function renderFigures() {
+  const grid = document.getElementById("figure-grid");
+  for (const fig of FIGURES) {
+    const card = document.createElement("article");
+    card.className = "fig-card";
+
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.setAttribute("aria-label", `Zoom ${fig.title}`);
+    btn.addEventListener("click", () => {
+      dialogTitle.textContent = fig.title;
+      dialogImg.src = fig.src;
+      dialogImg.alt = fig.title;
+      dialogCaption.textContent = fig.caption;
+      dialog.showModal();
+    });
+
+    const img = document.createElement("img");
+    img.src = fig.src;
+    img.alt = fig.title;
+    img.loading = "lazy";
+    btn.appendChild(img);
+
+    const meta = document.createElement("div");
+    meta.className = "fig-meta";
+    const h3 = document.createElement("h3");
+    h3.textContent = fig.title;
+    const p = document.createElement("p");
+    p.textContent = fig.caption;
+    meta.append(h3, p);
+
+    card.append(btn, meta);
+    grid.appendChild(card);
+  }
+}
+
+function fmtNum(val, digits = 1) {
+  if (val === null || val === undefined || Number.isNaN(val)) return "—";
+  return Number(val).toFixed(digits);
+}
+
+function renderPhysioTable(rows) {
+  const platform = document.getElementById("ps-platform-filter").value;
+  const sortKey = document.getElementById("ps-sort").value;
+  const filtered = rows
+    .filter((r) => platform === "all" || r.platform === platform)
+    .slice()
+    .sort((a, b) => {
+      if (sortKey === "context") return a.context.localeCompare(b.context);
+      return Number(b[sortKey]) - Number(a[sortKey]);
+    });
+
+  const tbody = document.querySelector("#ps-table tbody");
+  tbody.innerHTML = "";
+  for (const r of filtered) {
+    const tr = document.createElement("tr");
+    const cells = [
+      { tag: "th", label: "Context", text: r.context },
+      { tag: "td", label: "Platform", text: r.platform === "scRNA-seq (CRA032965)" ? "scRNA-seq" : "Intact Bulk" },
+      { tag: "td", label: "Top Positive Axis", text: `${r.top_pos_stress} (${fmtNum(r.top_pos_score)})` },
+      { tag: "td", label: "Top Negative Axis", text: `${r.top_neg_stress} (${fmtNum(r.top_neg_score)})` },
+      { tag: "td", label: "Hypoxia", text: fmtNum(r.hypoxia_score) },
+      { tag: "td", label: "Heat", text: fmtNum(r.heat_score) },
+      { tag: "td", label: "Osmotic", text: fmtNum(r.osmotic_score) },
+      { tag: "td", label: "Wounding", text: fmtNum(r.wounding_score) }
+    ];
+    for (const c of cells) {
+      const el = document.createElement(c.tag);
+      el.textContent = c.text;
+      if (c.tag === "td") el.setAttribute("data-label", c.label);
+      tr.appendChild(el);
+    }
+    tbody.appendChild(tr);
+  }
+}
+
+function renderConcordanceTable(concRows, partRows) {
+  const tbody = document.querySelector("#conc-table tbody");
+  tbody.innerHTML = "";
+  const findPart = (studyKey) => {
+    if (studyKey.includes("CRA028515")) return partRows.find((p) => p.study.includes("CRA028515"));
+    if (studyKey.includes("OSD-565") && studyKey.includes("ROOT")) return partRows.find((p) => p.study.includes("OSD-565"));
+    if (studyKey.includes("OSD-193")) return partRows.find((p) => p.study.includes("OSD-193"));
+    if (studyKey.includes("OSD-120") && studyKey.includes("Light")) return partRows.find((p) => p.study.includes("Light"));
+    if (studyKey.includes("OSD-120") && studyKey.includes("Dark")) return partRows.find((p) => p.study.includes("Dark"));
+    return null;
+  };
+
+  for (const r of concRows) {
+    const p = findPart(r.bulk_study);
+    const tr = document.createElement("tr");
+    const cells = [
+      { tag: "th", label: "Bulk Study", text: r.bulk_study },
+      { tag: "td", label: "Shared Genes", text: String(r.n_shared_genes) },
+      { tag: "td", label: "Global rho", text: fmtNum(r.spearman_rho, 3) },
+      { tag: "td", label: "Same-Dir (%)", text: `${fmtNum(r.same_dir_frac * 100, 1)}%` },
+      { tag: "td", label: "Comp. rho", text: p ? fmtNum(p.rho_comp, 3) : "—" },
+      { tag: "td", label: "Intrinsic rho", text: p ? fmtNum(p.rho_intr, 3) : "—" },
+      { tag: "td", label: "Comp.-Driven (%)", text: p ? `${fmtNum(p.pct_comp_driven, 1)}%` : "—" }
+    ];
+    for (const c of cells) {
+      const el = document.createElement(c.tag);
+      el.textContent = c.text;
+      if (c.tag === "td") el.setAttribute("data-label", c.label);
+      tr.appendChild(el);
+    }
+    tbody.appendChild(tr);
+  }
+}
+
+async function init() {
+  renderFigures();
+  const res = await fetch("data/summary_metrics.json");
+  const data = await res.json();
+  renderPhysioTable(data.physiospace_summary);
+  renderConcordanceTable(data.osdr_concordance, data.variance_partition);
+
+  document.getElementById("ps-platform-filter").addEventListener("change", () => renderPhysioTable(data.physiospace_summary));
+  document.getElementById("ps-sort").addEventListener("change", () => renderPhysioTable(data.physiospace_summary));
+}
+
+init().catch((err) => {
+  console.error("Failed to load summary_metrics.json", err);
+});

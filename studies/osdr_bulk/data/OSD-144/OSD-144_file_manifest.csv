@@ -1,0 +1,5 @@
+file_name,category,file_size,remote_url
+OSD-144_metadata_OSD-144-ISA.zip,Study Metadata Files,32692,/geode-py/ws/studies/OSD-144/download?source=datamanager&file=OSD-144_metadata_OSD-144-ISA.zip
+GLDS-144_microarray_E-GEOD-60473.raw.1.zip,Microarray Data Files,89682284,/geode-py/ws/studies/OSD-144/download?source=datamanager&file=GLDS-144_microarray_E-GEOD-60473.raw.1.zip
+GLDS-144_microarray_E-GEOD-60473.raw.2.zip,Microarray Data Files,8143882,/geode-py/ws/studies/OSD-144/download?source=datamanager&file=GLDS-144_microarray_E-GEOD-60473.raw.2.zip
+GLDS-144_microarray_E-GEOD-60473.processed.1.zip,Microarray Data Files,10336045,/geode-py/ws/studies/OSD-144/download?source=datamanager&file=GLDS-144_microarray_E-GEOD-60473.processed.1.zip
