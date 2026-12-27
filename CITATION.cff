@@ -46,6 +46,12 @@ references:
   - type: software
     title: "image-analysis-software-and-R-codes — CARA/ABRS/OSD-121 root morphometrics"
     url: "https://github.com/dr-richard-barker/image-analysis-software-and-R-codes"
+  - type: software
+    title: "plant-pathway-atlas — modernized vector pathway maps for cross-species omics projection"
+    url: "https://github.com/dr-richard-barker/plant-pathway-atlas"
+  - type: software
+    title: "Redox_decoder — Arabidopsis ROS Decoder CVAE latent space and spaceflight validation"
+    url: "https://github.com/dr-richard-barker/Redox_decoder"
   - type: article
     title: "Plant PhysioSpace: a robust tool to compare stress response across plant species"
     authors:

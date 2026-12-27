@@ -43,6 +43,11 @@ const FIGURES = [
     src: "assets/fig5_growth_coupling.png",
     title: "Illustrative Auxin-to-Growth Coupling Model (CARA CC0-1.0)",
     caption: "Theoretical growth-anisotropy coupling diagram shown alongside empirical CARA RootNav length and diameter measurements."
+  },
+  {
+    src: "assets/fig9_redox_decoder_root_response.png",
+    title: "Figure 9. Redox_decoder CVAE Analysis: Orbital Flight vs. Clinostats",
+    caption: "CARA (OSD-120) hits 2.9x ground redox reconstruction error; true flight contrasts rank top-4; APX2 flips 7.4 log2FC between CARA Dark (+4.8) and Light (-2.6); top-500 redox genes remain positive across 8/9 CRA032965 lineages."
   }
 ];
 
@@ -226,6 +231,35 @@ function renderScorecardTable(rows) {
   }
 }
 
+function renderRedoxTable(rows) {
+  const tbody = document.querySelector("#redox-table tbody");
+  if (!tbody || !Array.isArray(rows)) return;
+  tbody.innerHTML = "";
+  const sorted = rows.slice().sort((a, b) => {
+    if (a.platform !== b.platform) return a.platform === "Intact Bulk" ? -1 : 1;
+    return Number(b.rho) - Number(a.rho);
+  });
+  for (const r of sorted) {
+    const tr = document.createElement("tr");
+    const cells = [
+      { tag: "th", label: "Study / Lineage", text: r.context },
+      { tag: "td", label: "Regime", text: r.regime },
+      { tag: "td", label: "Genes", text: String(r.n_genes) },
+      { tag: "td", label: "Top-500 (Sig.)", text: `${r.n_top500} (${r.n_top500_sig})` },
+      { tag: "td", label: "Spearman rho", text: fmtNum(r.rho, 3) },
+      { tag: "td", label: "|LFC| Enrich.", text: `${fmtNum(r.fold_enrich, 2)}x` },
+      { tag: "td", label: "Mean Top-500 log2FC", text: (r.mean_signed_top500 >= 0 ? "+" : "") + fmtNum(r.mean_signed_top500, 3) }
+    ];
+    for (const c of cells) {
+      const el = document.createElement(c.tag);
+      el.textContent = c.text;
+      if (c.tag === "td") el.setAttribute("data-label", c.label);
+      tr.appendChild(el);
+    }
+    tbody.appendChild(tr);
+  }
+}
+
 async function init() {
   renderFigures();
   const res = await fetch("data/summary_metrics.json");
@@ -234,6 +268,9 @@ async function init() {
   renderConcordanceTable(data.osdr_concordance, data.variance_partition);
   if (data.auxin_and_phenomics && data.auxin_and_phenomics.scorecard) {
     renderScorecardTable(data.auxin_and_phenomics.scorecard);
+  }
+  if (data.redox_decoder && data.redox_decoder.summary) {
+    renderRedoxTable(data.redox_decoder.summary);
   }
 
   document.getElementById("ps-platform-filter").addEventListener("change", () => renderPhysioTable(data.physiospace_summary));

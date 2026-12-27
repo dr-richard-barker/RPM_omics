@@ -64,6 +64,16 @@
       "scheme": "url"
     },
     {
+      "identifier": "https://github.com/dr-richard-barker/plant-pathway-atlas",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/dr-richard-barker/Redox_decoder",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
       "identifier": "10.1093/plphys/kiab325",
       "relation": "cites",
       "scheme": "doi"

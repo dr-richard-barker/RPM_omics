@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+\centering
+\caption{\textbf{\texttt{Redox\_decoder} CVAE spaceflight redox-error enrichment across intact bulk studies and nine \texttt{CRA032965} root-tip scRNA-seq lineages.} Top-500 redox-shifted genes are ranked by \texttt{err\_ratio} from \texttt{Table\_S6} (20,869 AGI genes; commit \texttt{3151915}). Bolded values highlight stronger orbital alignment (\texttt{OSD-193}, \texttt{OSD-120} Dark, \texttt{OSD-251}), translational amplification (\texttt{CRA028542} Ribo-seq), and positive top-500 induction across 8 of 9 \texttt{CRA032965} lineages.}
+\label{tab:redox_decoder}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrccc}
+\toprule
+\textbf{Study / Root Lineage} & \textbf{Regime} & \textbf{Genes} & \textbf{Top-500 (Sig.)} & \textbf{Spearman $\rho$} & \textbf{$|$LFC$|$ Enrich.} & \textbf{Mean Top-500 $\log_2$FC} \\
+\midrule
+OSD-193 ISS 8d Root & True flight & 18715 & 394 (3) & +0.344 & 2.06$\times$ & +0.057 \\
+OSD-120 CARA Col-0 Dark & True flight & 18523 & 393 (2) & +0.287 & 1.58$\times$ & +0.077 \\
+OSD-251 ISS Ler-0 uG/1g & True flight & 18687 & 395 (1) & +0.266 & 2.27$\times$ & -0.281 \\
+OSD-120 CARA Col-0 Light & True flight & 18523 & 393 (2) & +0.239 & 1.61$\times$ & +0.050 \\
+OSD-565 2D-Clino Root & Clinostat & 19567 & 463 (2) & +0.237 & 2.10$\times$ & +0.228 \\
+CRA028515 3D-Clino Root & Clinostat & 20844 & 497 (40) & +0.205 & 2.22$\times$ & +0.494 \\
+OSD-565 2D-Clino Leaf & Clinostat (Leaf) & 19567 & 463 (9) & +0.199 & 1.82$\times$ & -0.057 \\
+CRA028542 3D-Clino Ribo & Clinostat & 20844 & 497 (14) & +0.197 & 2.68$\times$ & +0.535 \\
+Vascular & scRNA-seq 3D-Clino & 3928 & 11 (4) & +0.207 & 1.26$\times$ & +0.261 \\
+Pericycle & scRNA-seq 3D-Clino & 4697 & 15 (13) & +0.098 & 0.84$\times$ & +0.366 \\
+Endodermis & scRNA-seq 3D-Clino & 4313 & 19 (3) & +0.089 & 1.30$\times$ & +0.164 \\
+Cortex & scRNA-seq 3D-Clino & 3923 & 15 (0) & +0.082 & 0.80$\times$ & -0.172 \\
+Atrichoblast & scRNA-seq 3D-Clino & 5863 & 27 (15) & +0.082 & 1.01$\times$ & +0.468 \\
+Trichoblast & scRNA-seq 3D-Clino & 5656 & 24 (23) & +0.080 & 1.09$\times$ & +0.174 \\
+QC & scRNA-seq 3D-Clino & 7534 & 47 (17) & +0.055 & 1.24$\times$ & +0.499 \\
+LRC & scRNA-seq 3D-Clino & 4535 & 18 (11) & +0.029 & 0.75$\times$ & +0.238 \\
+Columella & scRNA-seq 3D-Clino & 4771 & 22 (7) & +0.018 & 1.01$\times$ & +0.178 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

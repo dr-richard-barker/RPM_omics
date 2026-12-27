@@ -18,6 +18,7 @@
         <a href="#physiospace">PhysioSpace</a>
         <a href="#auxin-phenomics">Auxin &amp; Phenomics</a>
         <a href="#pathway-atlas">Pathway Atlas</a>
+        <a href="#redox-decoder">Redox Decoder</a>
         <a href="#concordance">Concordance</a>
         <a href="#reproduce">Reproduce</a>
       </nav>
@@ -154,6 +155,31 @@
         <a href="https://github.com/dr-richard-barker/plant-pathway-atlas" target="_blank" rel="noopener"><code>plant-pathway-atlas</code></a> (CC-BY-4.0 maps). Click any map to inspect at full vector resolution.
       </p>
       <div class="figure-grid" id="pathway-grid"></div>
+    </section>
+
+    <section id="redox-decoder">
+      <h2>Redox Decoder: True Orbital Flight vs. Clinostats</h2>
+      <p class="section-intro">
+        Quantitative CVAE outputs from <a href="https://github.com/dr-richard-barker/Redox_decoder" target="_blank" rel="noopener"><code>Redox_decoder</code></a> (20,869 AGI genes; commit <code>3151915</code>, CC-BY-4.0 data).
+        <code>OSD-120</code> CARA shows <strong>2.9&times;</strong> the ground redox reconstruction error (0.385 vs. 0.131), true flight contrasts rank top-4 by Spearman &rho;, and top-500 redox-shifted genes remain positively induced across 8 of 9 <code>CRA032965</code> root lineages.
+      </p>
+      <div tabindex="0" role="region" aria-labelledby="redox-caption" class="table-wrapper">
+        <table id="redox-table">
+          <caption id="redox-caption">Redox_decoder CVAE Table_S6 enrichment across intact bulk studies and nine CRA032965 scRNA-seq root lineages</caption>
+          <thead>
+            <tr>
+              <th>Study / Lineage</th>
+              <th>Regime</th>
+              <th>Genes</th>
+              <th>Top-500 (Sig.)</th>
+              <th>Spearman &rho;</th>
+              <th>|LFC| Enrich.</th>
+              <th>Mean Top-500 log<sub>2</sub>FC</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
     </section>
 
     <section id="concordance">

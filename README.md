@@ -24,6 +24,8 @@ FAIR, Zenodo-ready, **NASA OSDR `GL-DPPD-7111`**-harmonized pipeline reanalyzing
 | `scripts/` | OSDR `GL-DPPD-7111` primary processing (`FastQC`, `MultiQC`, `STARsolo`), Seurat 6, and Slingshot scripts (`00`–`07`) |
 | `integration/` | Cross-platform harmonization, NNLS deconvolution, variance partitioning, `Plant PhysioSpace` (`05`), auxin/phenomics bridge (`06`), and Zenodo packager (`99`) |
 | `studies/cara_modelling/` | Imported `CARA_GeneLab_AWG` auxin tables, morphometrics CSV, Virtual Root scripts, model figures, and [`PROVENANCE.md`](studies/cara_modelling/PROVENANCE.md) (`CC0-1.0`) |
+| `studies/pathway_atlas/` | Curated `plant-pathway-atlas` YAML specs (`PPA-05`, `09`, `10`, `14`) and [`PROVENANCE.md`](studies/pathway_atlas/PROVENANCE.md) (`CC-BY-4.0`) |
+| `studies/redox_decoder/` | Quantitative `Redox_decoder` CVAE tables (`Table_S6`, `spaceflight_study_stats.csv`) and [`PROVENANCE.md`](studies/redox_decoder/PROVENANCE.md) (`CC-BY-4.0`) |
 | `studies/osdr_bulk/` | Scripts for fetching and processing NASA OSDR bulk RNA-seq datasets |
 | `results/` | Compact MultiQC HTML reports and downstream DEG / GO / pseudotime CSVs (raw FASTQs, BAMs, and `.rds` excluded) |
 | `latex_scrnaseq/` | Combined draft manuscript LaTeX sources, tables, figures, and compiled `main.pdf` |
