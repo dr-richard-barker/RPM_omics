@@ -1114,5 +1114,125 @@
       "OSD-120_CARA_Consol_Light": 5.3518,
       "OSD-120_CARA_Consol_Dark": -1.6195
     }
-  ]
+  ],
+  "auxin_and_phenomics": {
+    "source_repo": "https://github.com/dr-richard-barker/CARA_GeneLab_AWG",
+    "source_commit": "21de323",
+    "virtual_root_links": {
+      "col0_dark_ug": "https://dr-richard-barker.github.io/virtual-root/#p=16&a=42&q=0.025&k=0.0012&c=0.59&g=0&m2=0&m1=0&d=0",
+      "earth_1g_ref": "https://dr-richard-barker.github.io/virtual-root/#p=16&a=42&q=0.025&k=0.0012&c=1&g=0&m2=0&m1=0&d=0"
+    },
+    "pin37_parameters": [
+      {
+        "source": "CARA OSD-120 Bulk",
+        "context": "Col-0 · Dark",
+        "PIN3_log2FC": -0.65,
+        "PIN7_log2FC": -0.86,
+        "mean_linear_FC": 0.594,
+        "pin37_model": 0.59
+      },
+      {
+        "source": "CARA OSD-120 Bulk",
+        "context": "Col-0 · Light",
+        "PIN3_log2FC": -0.04,
+        "PIN7_log2FC": -0.33,
+        "mean_linear_FC": 0.884,
+        "pin37_model": 0.88
+      },
+      {
+        "source": "CARA OSD-120 Bulk",
+        "context": "Col-0 PhyD · Dark",
+        "PIN3_log2FC": 0.55,
+        "PIN7_log2FC": 1.03,
+        "mean_linear_FC": 1.753,
+        "pin37_model": 1
+      },
+      {
+        "source": "CARA OSD-120 Bulk",
+        "context": "Col-0 PhyD · Light",
+        "PIN3_log2FC": -0.99,
+        "PIN7_log2FC": -0.63,
+        "mean_linear_FC": 0.575,
+        "pin37_model": 0.57
+      },
+      {
+        "source": "CARA OSD-120 Bulk",
+        "context": "WS · Dark",
+        "PIN3_log2FC": 0.29,
+        "PIN7_log2FC": 0.15,
+        "mean_linear_FC": 1.166,
+        "pin37_model": 1
+      },
+      {
+        "source": "CARA OSD-120 Bulk",
+        "context": "WS · Light",
+        "PIN3_log2FC": -0.3,
+        "PIN7_log2FC": -0.41,
+        "mean_linear_FC": 0.782,
+        "pin37_model": 0.78
+      },
+      {
+        "source": "CRA032965 scRNA-seq",
+        "context": "Columella (3D vs CK)",
+        "PIN3_log2FC": -0.46,
+        "PIN7_log2FC": -1.632,
+        "mean_linear_FC": 0.525,
+        "pin37_model": 0.52
+      }
+    ],
+    "gravity_series": [
+      {
+        "regime": "uG (0 g)",
+        "g": 0,
+        "asymmetry_pct": 0
+      },
+      {
+        "regime": "Moon (0.16 g)",
+        "g": 0.16,
+        "asymmetry_pct": 10
+      },
+      {
+        "regime": "Mars (0.38 g)",
+        "g": 0.38,
+        "asymmetry_pct": 21
+      },
+      {
+        "regime": "Earth (1.0 g)",
+        "g": 1,
+        "asymmetry_pct": 36
+      },
+      {
+        "regime": "Hyper-g (2.0 g)",
+        "g": 2,
+        "asymmetry_pct": 41
+      }
+    ],
+    "scorecard": [
+      {
+        "prediction": "uG symmetric auxin -> loss of directional alignment",
+        "evidence": "OSD-121 angle dispersion 51.2 deg vs 45.3 deg (Welch t=7.6, p<1e-4); ABRS same direction; 18-way skew baseline",
+        "verdict": "Confirmed"
+      },
+      {
+        "prediction": "Columella PIN3/PIN7 suppression -> auxin confined to QC",
+        "evidence": "OSD-120 Col-0 Dark (pin37=0.59); corroborated by CRA032965 Columella scRNA-seq (PIN3 -0.46, p_adj=0.024; PIN7 -1.63, p_adj=4.8e-10; pin37=0.52)",
+        "verdict": "Supported"
+      },
+      {
+        "prediction": "Spaceflight root shorter",
+        "evidence": "RootNav: -1.2% to -22.9% across 6 genotype x light conditions (means); OSD-121 calibrated area p=0.30",
+        "verdict": "Weak / calibration-sensitive"
+      },
+      {
+        "prediction": "Spaceflight root fatter (radial swelling / short-fat)",
+        "evidence": "RootNav diameter thinner in 4/6 conditions; wider only in phyD Light (+29.1%)",
+        "verdict": "Not supported"
+      },
+      {
+        "prediction": "Gravity dose-response (0 / 10 / 21 / 36 / 41% asymmetry)",
+        "evidence": "Only 1 g vs uG flown; requires lunar/Martian partial-gravity centrifuge",
+        "verdict": "Untested"
+      }
+    ]
+  }
 }

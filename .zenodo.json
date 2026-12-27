@@ -1,24 +1,86 @@
 {
-  "title": "RPM_omics: OSDR-Harmonized Plant Simulated Microgravity Multi-Omics & Cross-Species Integration",
+  "title": "RPM_omics: NASA OSDR-Harmonized Arabidopsis Root-Tip scRNA-seq (CRA032965), CARA (OSD-120) Deconvolution, Plant PhysioSpace Autodecoder, and Virtual Root Auxin/Phenomics Integration",
   "upload_type": "software",
-  "description": "Reproducible NASA OSDR-harmonized bioinformatics pipeline integrating Arabidopsis thaliana root-tip scRNA-seq (CRA032965), Oryza sativa root 3D-clinostat + gravistimulation bulk RNA-seq (DRA013338), Arabidopsis root clinostat bulk RNA-seq (CRA028515), and NASA OSDR plant gravity datasets via curated rice-to-Arabidopsis ortholog mapping.",
+  "access_right": "open",
   "license": "MIT",
+  "creators": [
+    {
+      "name": "Barker, Richard J.",
+      "affiliation": "Purdue University / Collaborative Science Environment (CoSE)",
+      "orcid": "0000-0001-5681-9857"
+    }
+  ],
+  "description": "<p>FAIR, reproducible NASA OSDR-harmonized (<code>GL-DPPD-7111</code>) single-cell and cross-platform plant microgravity multi-omics repository. Reprocesses 688.3M paired-end reads from <em>Arabidopsis thaliana</em> root-tip 3D-clinostat scRNA-seq (<code>CRA032965</code>) using open-source <code>STARsolo</code>, integrates intact spaceflight and clinostat bulk datasets (<code>OSD-120</code> CARA, <code>OSD-121</code>, <code>OSD-193</code>, <code>OSD-208</code>, <code>OSD-251</code>, <code>OSD-565</code>, <code>CRA028515</code>/<code>CRA028542</code>), applies <code>Plant PhysioSpace</code> 20-axis stress autodecoding, links single-cell and bulk <em>PIN3</em>/<em>PIN7</em> repression to the Virtual Root auxin-transport model, and validates directional vs. morphological predictions against calibrated root phenomics. Includes the LaTeX manuscript (<code>latex_scrnaseq/</code>) and interactive GitHub Pages showcase (<code>docs/</code>).</p>",
   "keywords": [
+    "spaceflight",
     "simulated microgravity",
     "clinostat",
     "random positioning machine",
-    "NASA OSDR",
-    "RNA-seq",
     "scRNA-seq",
-    "Oryza sativa",
+    "NASA OSDR",
+    "GL-DPPD-7111",
+    "CARA",
+    "OSD-120",
+    "OSD-121",
+    "CRA032965",
+    "Plant PhysioSpace",
+    "auxin",
+    "PIN3",
+    "PIN7",
+    "gravitropism",
     "Arabidopsis thaliana",
-    "space biology"
+    "FAIR"
   ],
-  "notes": "Raw FASTQs and large intermediate BAMs are excluded; all code, configs, metadata sample sheets, ortholog lookup tables, MultiQC reports, DESeq2 outputs, and SHA256 manifests are archived for peer review.",
+  "notes": "Raw FASTQs, BAMs, STAR indices, and large intermediate Seurat .rds objects are excluded (see .gitignore and MANIFEST.sha256). Imported CARA_GeneLab_AWG derivative tables, scripts, and model figures retain their upstream CC0-1.0 dedication (see studies/cara_modelling/PROVENANCE.md). Before minting the final release DOI, confirm co-authors and acknowledgements (CARA science team, NASA OSDR Plant AWG).",
   "related_identifiers": [
     {
-      "identifier": "10.3389/fpls.2023.1193042",
+      "identifier": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-120",
       "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-121",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://ngdc.cncb.ac.cn/gsa/browse/CRA032965",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/dr-richard-barker/CARA_GeneLab_AWG",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/dr-richard-barker/virtual-root",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/dr-richard-barker/image-analysis-software-and-R-codes",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1093/plphys/kiab325",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s11103-024-01478-1",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1101/2024.06.04.597470",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/nature06215",
+      "relation": "cites",
       "scheme": "doi"
     }
   ]

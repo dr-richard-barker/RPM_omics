@@ -1,26 +1,73 @@
 cff-version: 1.2.0
-message: "If you use this software or reanalyzed dataset, please cite it using the metadata below."
-title: "RPM_omics: OSDR-Harmonized Plant Simulated Microgravity Multi-Omics Pipeline"
-version: "0.2.0"
-date-released: "2026-12-14"
+message: "If you use this software, reanalysis, figures, or manuscript, please cite it using the metadata below."
+title: "RPM_omics: NASA OSDR-Harmonized Arabidopsis Root-Tip Spaceflight & Clinostat Multi-Omics, Plant PhysioSpace Autodecoding, and CARA Auxin Modelling"
+version: "1.0.0"
+date-released: "2026-12-27"
 license: "MIT"
+repository-code: "https://github.com/dr-richard-barker/RPM_omics"
+url: "https://dr-richard-barker.github.io/RPM_omics/"
 authors:
-  - family-names: "RPM_omics Contributors"
-    given-names: "Plant Space Biology"
+  - family-names: "Barker"
+    given-names: "Richard J."
+    orcid: "https://orcid.org/0000-0001-5681-9857"
+    affiliation: "Purdue University / Collaborative Science Environment (CoSE)"
 keywords:
+  - "spaceflight"
   - "simulated microgravity"
   - "clinostat"
   - "random positioning machine"
-  - "RNA-seq"
   - "scRNA-seq"
-  - "Oryza sativa"
-  - "Arabidopsis thaliana"
   - "NASA OSDR"
+  - "CARA"
+  - "OSD-120"
+  - "OSD-121"
+  - "CRA032965"
+  - "Plant PhysioSpace"
+  - "auxin"
+  - "PIN3"
+  - "PIN7"
+  - "Arabidopsis thaliana"
 references:
+  - type: data
+    title: "CARA — Arabidopsis root-tip spaceflight RNA-seq (NASA OSDR OSD-120)"
+    url: "https://osdr.nasa.gov/bio/repo/data/studies/OSD-120"
+  - type: data
+    title: "OSD-121 — Arabidopsis seedling spaceflight morphometrics"
+    url: "https://osdr.nasa.gov/bio/repo/data/studies/OSD-121"
+  - type: data
+    title: "CRA032965 — Arabidopsis root-tip 3D-clinostat scRNA-seq (Xu et al., 2026)"
+    url: "https://ngdc.cncb.ac.cn/gsa/browse/CRA032965"
+  - type: software
+    title: "CARA_GeneLab_AWG — CARA spaceflight root transcriptome reanalysis with Virtual Root"
+    url: "https://github.com/dr-richard-barker/CARA_GeneLab_AWG"
+  - type: software
+    title: "Virtual Root — open cell-based auxin-transport model"
+    url: "https://github.com/dr-richard-barker/virtual-root"
+  - type: software
+    title: "image-analysis-software-and-R-codes — CARA/ABRS/OSD-121 root morphometrics"
+    url: "https://github.com/dr-richard-barker/image-analysis-software-and-R-codes"
   - type: article
-    title: "Transcriptome profiles of rice roots under simulated microgravity conditions and following gravistimulation"
+    title: "Plant PhysioSpace: a robust tool to compare stress response across plant species"
     authors:
-      - family-names: "Kuya"
-        given-names: "Noriyuki"
-    doi: "10.3389/fpls.2023.1193042"
-    year: 2023
+      - family-names: "Esfahani"
+        given-names: "Ali Hadizadeh"
+    doi: "10.1093/plphys/kiab325"
+    year: 2021
+  - type: article
+    title: "Transcriptional response of Arabidopsis thaliana's root-tip to spaceflight"
+    authors:
+      - family-names: "Shahbazi"
+        given-names: "Mohammad"
+      - family-names: "Rutter"
+        given-names: "Lindsay A."
+      - family-names: "Barker"
+        given-names: "Richard"
+    doi: "10.1007/s11103-024-01478-1"
+    year: 2024
+  - type: article
+    title: "GLARE: Discovering Hidden Patterns in Spaceflight Transcriptome Using Representation Learning"
+    authors:
+      - family-names: "Seo"
+        given-names: "DongHyeon"
+    doi: "10.1101/2024.06.04.597470"
+    year: 2024

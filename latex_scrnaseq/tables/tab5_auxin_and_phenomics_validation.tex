@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Integration of \texttt{CARA\_GeneLab\_AWG} \textit{PIN3/PIN7} parameterisation, Virtual Root predictions, and calibrated root morphometrics validation.} Single-cell \texttt{CRA032965} Columella measurements independently corroborate bulk \texttt{OSD-120} Col-0 Dark repression of the columella efflux module ($\textit{PIN3}=-0.46, p_{\text{adj}}=0.024$; $\textit{PIN7}=-1.63, p_{\text{adj}}=4.77\times10^{-10}$; $\texttt{pin37}=0.52$).}
+\label{tab:auxin_phenomics}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllrll}
+\toprule
+\textbf{Model / Hypothesis} & \textbf{Dataset / Readout} & \textbf{Comparison} & \textbf{Value} & \textbf{Stats} & \textbf{Verdict} \\
+\midrule
+$\mu$G symmetric auxin $\rightarrow$ lost direction & \texttt{OSD-121} angle dispersion & Flight vs.\ Ground & $51.2^\circ$ vs.\ $45.3^\circ$ & Welch $t=7.6$, $p<10^{-4}$ & \textbf{Confirmed} \\
+$\mu$G symmetric auxin $\rightarrow$ lost direction & ABRS time-lapse dispersion & Flight vs.\ Ground & $59.1^\circ$ vs.\ $57.7^\circ$ & Descriptive ($n=1$/cond.) & \textbf{Consistent} \\
+Organising vector removal baseline & 18-way skew (RSML) & Agar vs.\ Phytogel & $7.2^\circ$ vs.\ $5.7^\circ$ & $p=0.003$; handedness $p<10^{-4}$ & \textbf{Baseline} \\
+Columella \textit{PIN3/PIN7} $\rightarrow$ QC confinement & \texttt{OSD-120} Col-0 Dark & Flight / Ground & \texttt{pin37 = 0.59} & \textit{PIN3} $-0.65$; \textit{PIN7} $-0.86$ & \textbf{Supported (bulk)} \\
+Columella \textit{PIN3/PIN7} $\rightarrow$ QC confinement & \texttt{CRA032965} Columella & \texttt{Col\_3D} / \texttt{Col\_CK} & \texttt{pin37 = 0.52} & \textit{PIN3} $p_{\text{adj}}=0.024$; \textit{PIN7} $p_{\text{adj}}=4.8\times10^{-10}$ & \textbf{Supported (scRNA)} \\
+Spaceflight root shorter & CARA RootNav (6 cond.) & Flight vs.\ Ground & $-1.2\%$ to $-22.9\%$ & Means only; area $p=0.30$ & Weak / calib.-sens. \\
+Spaceflight root fatter (short-fat) & CARA RootNav diameter & Flight vs.\ Ground & Thinner 4/6 cond. & Wider only \textit{phyD}\,Light ($+29.1\%$) & \textbf{Not supported} \\
+Gravity dose--response asymmetry & Virtual Root model & $\mu$G/Moon/Mars/1g/2g & $0/10/21/36/41\%$ & Theoretical prediction & Untested (needs partial-$g$) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

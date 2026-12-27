@@ -1,0 +1,18 @@
+dataset	metric	genotype	light	flight	ground	delta_pct	statistic	p_value	interpretation	status
+OSD-121	Root-angle dispersion (deg)	Pooled	Pooled	51.2	45.3	13	Welch t = 7.6	1e-4	Higher dispersion in flight (loss of directional organisation)	Confirmed
+OSD-121	Plant area calibrated (mm2)	Pooled	Pooled	404	393	2.8	Welch t	0.3	Apparent ~20% px size drop vanishes after px/mm calibration (10.6 vs 11.9 px/mm)	Calibration artifact
+ABRS	Root-angle dispersion (deg)	Pooled	Light	59.1	57.7	2.4	Descriptive (n=1 plate/cond)	NA	Same direction as OSD-121	Descriptive
+ABRS	Mean |angle from vertical| (deg)	Pooled	Light	51.7	48.7	6.2	Descriptive (n=1 plate/cond)	NA	Same direction as OSD-121	Descriptive
+18-way skew	Agar skew angle (deg)	Col-0	Light	NA	NA	NA	Ground RSML baseline (agar 7.2 vs phytogel 5.7)	0.003	Removing organising vector drives dispersed non-handed growth (handedness p < 1e-4)	Mechanistic baseline
+RootNav (CARA)	Root length	WS	Light	3.367	3.508	-4	Means only	NA	Modestly shorter in flight	Weak trend
+RootNav (CARA)	Root length	WS	Dark	3.38	3.78	-10.6	Means only	NA	Modestly shorter in flight	Weak trend
+RootNav (CARA)	Root length	PhyD	Light	3.176	3.213	-1.2	Means only	NA	Modestly shorter in flight	Weak trend
+RootNav (CARA)	Root length	PhyD	Dark	3.08	3.441	-10.5	Means only	NA	Modestly shorter in flight	Weak trend
+RootNav (CARA)	Root length	Col-0	Light	2.361	3.063	-22.9	Means only	NA	Shortest in flight among 6 conditions	Weak trend
+RootNav (CARA)	Root length	Col-0	Dark	3.304	3.605	-8.3	Means only	NA	Modestly shorter in flight	Weak trend
+RootNav (CARA)	Root diameter	WS	Light	0.048	0.053	-9.4	Means only	NA	Thinner in flight	Refutes radial swelling
+RootNav (CARA)	Root diameter	WS	Dark	0.047	0.049	-4.1	Means only	NA	Thinner in flight	Refutes radial swelling
+RootNav (CARA)	Root diameter	PhyD	Light	0.071	0.055	29.1	Means only	NA	Fatter in flight (only condition)	Genotype x light specific
+RootNav (CARA)	Root diameter	PhyD	Dark	0.048	0.059	-18.6	Means only	NA	Thinner in flight	Refutes radial swelling
+RootNav (CARA)	Root diameter	Col-0	Light	0.051	0.05	2	Means only	NA	Approximately equal	Neutral
+RootNav (CARA)	Root diameter	Col-0	Dark	0.047	0.055	-14.5	Means only	NA	Thinner in flight	Refutes radial swelling

@@ -28,6 +28,21 @@ const FIGURES = [
     src: "assets/fig6_physiospace_autodecoder.png",
     title: "Figure 6. Plant PhysioSpace Cross-Platform Stress Autodecoder",
     caption: "20-axis AT_Stress_Space PhysioScores and pairwise Spearman correlations comparing all nine CRA032965 scRNA-seq cell types against intact bulk OSDR/clinostat studies."
+  },
+  {
+    src: "assets/fig7_auxin_pin37_and_phenomics.png",
+    title: "Figure 7. Auxin Carriers (PIN3/7), Gravity Curve & Phenomics Validation",
+    caption: "CRA032965 Columella corroborates CARA Col-0 Dark PIN3/7 repression (pin37 = 0.52 vs 0.59). OSD-121 confirms lost direction (p < 1e-4) while RootNav refutes short-fat swelling."
+  },
+  {
+    src: "assets/fig3_model_ground_vs_flight.png",
+    title: "Virtual Root: 1g vs. Microgravity Auxin Confinement (CARA CC0-1.0)",
+    caption: "Cell-based auxin-transport model parameterised with OSD-120 Col-0 Dark pin37 = 0.59 showing loss of lateral bias and QC auxin confinement."
+  },
+  {
+    src: "assets/fig5_growth_coupling.png",
+    title: "Illustrative Auxin-to-Growth Coupling Model (CARA CC0-1.0)",
+    caption: "Illustrative hypoxia anisotropy hypothesis (L/W 99 -> 41) tested and refuted by calibrated light/dark-separated CARA RootNav morphometrics."
   }
 ];
 
@@ -161,12 +176,36 @@ function renderConcordanceTable(concRows, partRows) {
   }
 }
 
+function renderScorecardTable(rows) {
+  const tbody = document.querySelector("#scorecard-table tbody");
+  if (!tbody || !Array.isArray(rows)) return;
+  tbody.innerHTML = "";
+  for (const r of rows) {
+    const tr = document.createElement("tr");
+    const cells = [
+      { tag: "th", label: "Model Prediction", text: r.prediction },
+      { tag: "td", label: "Empirical Evidence", text: r.evidence },
+      { tag: "td", label: "Verdict", text: r.verdict }
+    ];
+    for (const c of cells) {
+      const el = document.createElement(c.tag);
+      el.textContent = c.text;
+      if (c.tag === "td") el.setAttribute("data-label", c.label);
+      tr.appendChild(el);
+    }
+    tbody.appendChild(tr);
+  }
+}
+
 async function init() {
   renderFigures();
   const res = await fetch("data/summary_metrics.json");
   const data = await res.json();
   renderPhysioTable(data.physiospace_summary);
   renderConcordanceTable(data.osdr_concordance, data.variance_partition);
+  if (data.auxin_and_phenomics && data.auxin_and_phenomics.scorecard) {
+    renderScorecardTable(data.auxin_and_phenomics.scorecard);
+  }
 
   document.getElementById("ps-platform-filter").addEventListener("change", () => renderPhysioTable(data.physiospace_summary));
   document.getElementById("ps-sort").addEventListener("change", () => renderPhysioTable(data.physiospace_summary));

@@ -1,34 +1,69 @@
-# RPM_omics: Arabidopsis Root Tip scRNA-seq Reanalysis (CRA032965)
+# RPM_omics: *Arabidopsis* Root-Tip Spaceflight & Clinostat Multi-Omics
 
-Reproducible single-cell RNA-seq pipeline modeled on the **NASA Open Science Data Repository (OSDR) / GeneLab `GL-DPPD-7111`** 10x Chromium 3' consensus workflow, applied to *Arabidopsis thaliana* (Col-0) root tips under normal gravity (`Col_CK`) vs. 3D-clinostat simulated microgravity (`Col_3D`) from **Xu et al. (2026)** (`GSA: CRA032965`).
+[![License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE)
+[![CARA Derivatives: CC0-1.0](https://img.shields.io/badge/CARA_Derivatives-CC0--1.0-lightgrey.svg)](studies/cara_modelling/PROVENANCE.md)
+[![Live Showcase](https://img.shields.io/badge/GitHub_Pages-Live_Showcase-0f766e.svg)](https://dr-richard-barker.github.io/RPM_omics/)
+[![Virtual Root](https://img.shields.io/badge/Model-Virtual_Root-d97706.svg)](https://dr-richard-barker.github.io/virtual-root/)
 
-## Directory Layout
+FAIR, Zenodo-ready, **NASA OSDR `GL-DPPD-7111`**-harmonized pipeline reanalyzing the *Arabidopsis thaliana* root-tip 3D-clinostat scRNA-seq dataset ([`CRA032965`](https://ngdc.cncb.ac.cn/gsa/browse/CRA032965); Xu et al., 2026) and integrating it with:
 
-- `config/osdr_params.env` — Centralized pipeline settings (threads, genome, STARsolo flags, BAM retention).
-- `config/samples.csv` — Sample sheet (`sample_id,condition,expected_cells,r1_url_or_path,r2_url_or_path`).
-- `scripts/00_setup_env_and_ref.sh` — Pulls Docker bioinformatics container (`fastqc`, `multiqc`, `star`, `samtools`) and downloads TAIR10 FASTA, GTF, and 10x v3.1 barcode whitelist.
-- `scripts/01_download_sample.sh` — Downloads raw FASTQs for a single sample (sequentially to conserve disk space).
-- `scripts/02_qc_raw.sh` — Runs FastQC and MultiQC (`raw_multiqc.html`) per OSDR Step 1.
-- `scripts/03_build_star_index.sh` — Builds the TAIR10 STAR genome index per OSDR Step 2.
-- `scripts/04_run_starsolo.sh` — Runs STARsolo with OSDR `GL-DPPD-7111` CellRanger4-matching parameters (10x v3.1, `--soloUMIlen 12`).
-- `scripts/05_qc_align.sh` — Compiles STAR `Log.final.out` alignment metrics with MultiQC (`align_multiqc.html`) per OSDR Step 3b.
-- `scripts/06_downstream_seurat.R` — Seurat QC, integration, clustering, root marker annotation, DEGs, GO/KEGG enrichment, and pseudotime trajectory analysis.
+- **NASA OSDR intact bulk datasets:** `OSD-120` (CARA, 36 root-tip samples), `OSD-193` (APEX-03-2 ISS roots), `OSD-208` (Zone I vs. Zone II spatial benchmark), `OSD-251` (ISS Ler-0), `OSD-565` (2D clinostat), plus `CRA028515`/`CRA028542`.
+- **`Plant PhysioSpace` stress autodecoder:** 20-axis `AT_Stress_Space` projection across all 9 scRNA-seq root lineages and 11 bulk contrasts.
+- **`CARA_GeneLab_AWG` auxin modelling & root phenomics:** *PIN3*/*PIN7* → [Virtual Root](https://dr-richard-barker.github.io/virtual-root/) parameterisation (`pin37 = 0.59` bulk Col-0 Dark vs. `pin37 = 0.52` scRNA-seq Columella) and validation against calibrated `OSD-121`, ABRS, RootNav RSML, and 18-way skew morphometrics.
 
-## Quick Start
+**Interactive Showcase:** https://dr-richard-barker.github.io/RPM_omics/  
+**Draft Manuscript PDF:** https://dr-richard-barker.github.io/RPM_omics/assets/main.pdf
+
+---
+
+## FAIR Repository Layout
+
+| Path | Purpose |
+|---|---|
+| `config/` | Pipeline configuration (`osdr_params.env`, `samples.csv`) |
+| `scripts/` | OSDR `GL-DPPD-7111` primary processing (`FastQC`, `MultiQC`, `STARsolo`), Seurat 6, and Slingshot scripts (`00`–`07`) |
+| `integration/` | Cross-platform harmonization, NNLS deconvolution, variance partitioning, `Plant PhysioSpace` (`05`), auxin/phenomics bridge (`06`), and Zenodo packager (`99`) |
+| `studies/cara_modelling/` | Imported `CARA_GeneLab_AWG` auxin tables, morphometrics CSV, Virtual Root scripts, model figures, and [`PROVENANCE.md`](studies/cara_modelling/PROVENANCE.md) (`CC0-1.0`) |
+| `studies/osdr_bulk/` | Scripts for fetching and processing NASA OSDR bulk RNA-seq datasets |
+| `results/` | Compact MultiQC HTML reports and downstream DEG / GO / pseudotime CSVs (raw FASTQs, BAMs, and `.rds` excluded) |
+| `latex_scrnaseq/` | Combined draft manuscript LaTeX sources, tables, figures, and compiled `main.pdf` |
+| `docs/` | Static GitHub Pages interactive showcase (`.nojekyll`, `index.html`, `styles.css`, `app.js`, `data/summary_metrics.json`, `assets/`) |
+| `CITATION.cff` / `.zenodo.json` / `LICENSE` | Machine-readable citation, Zenodo deposit metadata, and MIT license |
+| `MANIFEST.sha256` | SHA-256 checksum manifest verified by `integration/99_package_zenodo.sh` |
+
+---
+
+## Reproduce
 
 ```bash
-# 1. Pull Docker tools & download TAIR10 reference + 10x v3.1 whitelist
+# 1. OSDR GL-DPPD-7111 scRNA-seq pipeline (requires CRA032965 FASTQs)
 bash scripts/00_setup_env_and_ref.sh
-
-# 2. Build STAR index (~2-4 GB RAM)
 bash scripts/03_build_star_index.sh
-
-# 3. Populate config/samples.csv with CRA032965 FASTQ URLs or local paths, then run per sample:
-bash scripts/01_download_sample.sh Col_CK
-bash scripts/02_qc_raw.sh Col_CK
-bash scripts/04_run_starsolo.sh Col_CK
-
-# Repeat for Col_3D, then compile alignment QC and run downstream R analysis:
+bash scripts/02_qc_raw.sh Col_CK && bash scripts/04_run_starsolo.sh Col_CK
+bash scripts/02_qc_raw.sh Col_3D && bash scripts/04_run_starsolo.sh Col_3D
 bash scripts/05_qc_align.sh
 Rscript scripts/06_downstream_seurat.R
+Rscript scripts/07_enrichment_and_pseudotime.R
+
+# 2. Cross-platform OSDR, PhysioSpace, and CARA auxin/phenomics integration
+Rscript integration/00_standardize_contrasts.R
+Rscript integration/02_bulk_meta_analysis.R
+Rscript integration/03_scrnaseq_celltype_scoring.R
+Rscript integration/04_cara_osdr_deconvolution.R
+Rscript integration/05_physiospace_autodecoder.R
+Rscript integration/06_cara_auxin_and_phenomics.R
+
+# 3. Compile manuscript & validate Zenodo FAIR package
+make -C latex_scrnaseq
+bash integration/99_package_zenodo.sh
 ```
+
+---
+
+## Zenodo Archival & Citation
+
+1. Confirm creators, ORCIDs, and acknowledgements in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
+2. Run `bash integration/99_package_zenodo.sh` to validate metadata, JSON assets, `LICENSE`, and `MANIFEST.sha256`.
+3. Enable `dr-richard-barker/RPM_omics` in [Zenodo](https://zenodo.org/) → create a GitHub release (e.g., `v1.0.0`) to mint a persistent DOI.
+
+**Data & License Note:** Original `RPM_omics` code is licensed under [`MIT`](LICENSE). Imported derivative tables, scripts, and model figures in `studies/cara_modelling/` retain their upstream `CC0-1.0` dedication. Raw NASA OSDR and NGDC GSA sequencing/imaging data remain governed by their source repositories.
