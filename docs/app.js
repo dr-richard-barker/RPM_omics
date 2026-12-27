@@ -31,8 +31,8 @@ const FIGURES = [
   },
   {
     src: "assets/fig7_auxin_pin37_and_phenomics.png",
-    title: "Figure 7. Auxin Carriers (PIN3/7), Gravity Curve & Phenomics Validation",
-    caption: "CRA032965 Columella corroborates CARA Col-0 Dark PIN3/7 repression (pin37 = 0.52 vs 0.59). OSD-121 confirms lost direction (p < 1e-4) while RootNav refutes short-fat swelling."
+    title: "Figure 7. Auxin Carriers (PIN3/7), Gravity Curve & Root Phenomics",
+    caption: "CRA032965 Columella corroborates CARA Col-0 Dark PIN3/7 repression (pin37 = 0.52 vs 0.59). OSD-121 shows higher angle dispersion (p < 1e-4) and RootNav shows modest shortening with genotype x light-dependent diameter shifts."
   },
   {
     src: "assets/fig3_model_ground_vs_flight.png",
@@ -42,7 +42,30 @@ const FIGURES = [
   {
     src: "assets/fig5_growth_coupling.png",
     title: "Illustrative Auxin-to-Growth Coupling Model (CARA CC0-1.0)",
-    caption: "Illustrative hypoxia anisotropy hypothesis (L/W 99 -> 41) tested and refuted by calibrated light/dark-separated CARA RootNav morphometrics."
+    caption: "Theoretical growth-anisotropy coupling diagram shown alongside empirical CARA RootNav length and diameter measurements."
+  }
+];
+
+const PATHWAY_MAPS = [
+  {
+    src: "assets/pathway_atlas/PPA-09_CARA_Col0_Dark.svg",
+    title: "PPA-09: Phytohormone Networks & Crosstalk (12/12 nodes)",
+    caption: "Auxin, ABA, JA, GA, and ethylene modules colored by CARA Col-0 Dark Flight vs. Ground mean log2FC (Okabe-Ito scale)."
+  },
+  {
+    src: "assets/pathway_atlas/PPA-14_CARA_Col0_Dark.svg",
+    title: "PPA-14: Root Radial Transport & Casparian Strip (14/14 nodes)",
+    caption: "Radial solute uptake from epidermis through cortex and endodermis to xylem under CARA Col-0 Dark Flight vs. Ground."
+  },
+  {
+    src: "assets/pathway_atlas/PPA-10_CARA_Col0_Dark.svg",
+    title: "PPA-10: Biotic & Abiotic Stress Pathways (12/12 nodes)",
+    caption: "Heat shock factors, CBF/DREB regulon, MAPK cascades, and PTI signaling in CARA Col-0 Dark Flight vs. Ground."
+  },
+  {
+    src: "assets/pathway_atlas/PPA-05_CARA_Col0_Dark.svg",
+    title: "PPA-05: ROS & Redox Homeostasis (13/13 addressable nodes)",
+    caption: "RBOH, SOD, Foyer-Halliwell-Asada cycle, catalases, and thioredoxins in CARA Col-0 Dark Flight vs. Ground."
   }
 ];
 
@@ -66,9 +89,10 @@ if (!("closedBy" in HTMLDialogElement.prototype)) {
   });
 }
 
-function renderFigures() {
-  const grid = document.getElementById("figure-grid");
-  for (const fig of FIGURES) {
+function renderGallery(items, containerId) {
+  const grid = document.getElementById(containerId);
+  if (!grid) return;
+  for (const fig of items) {
     const card = document.createElement("article");
     card.className = "fig-card";
 
@@ -100,6 +124,11 @@ function renderFigures() {
     card.append(btn, meta);
     grid.appendChild(card);
   }
+}
+
+function renderFigures() {
+  renderGallery(FIGURES, "figure-grid");
+  renderGallery(PATHWAY_MAPS, "pathway-grid");
 }
 
 function fmtNum(val, digits = 1) {

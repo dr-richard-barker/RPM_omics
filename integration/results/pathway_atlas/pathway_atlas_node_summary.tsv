@@ -1,0 +1,54 @@
+map_id	map_title	node_id	label	CARA_Col0_Dark_mean_lfc	CARA_Col0_Light_mean_lfc	CRA032965_LRC_mean_lfc	CRA032965_Columella_mean_lfc
+PPA-09	Phytohormone Networks & Crosstalk	AUXIN_BIOSYNTHESIS	Auxin Biosynthesis (IPyA)	0.074	0.105	-0.7	
+PPA-09	Phytohormone Networks & Crosstalk	PIN_POLAR_TRANSPORTERS	PIN Auxin Efflux Carriers	-0.016	0.651	0.454	0.86
+PPA-09	Phytohormone Networks & Crosstalk	AUXIN_RECEPTOR_TIR1	TIR1 / AFB Core & Aux/IAA	-0.286	-0.022	0.497	1.232
+PPA-09	Phytohormone Networks & Crosstalk	ABA_BIOSYNTHESIS_NCED3	ABA Biosynthesis (NCED3)	2.235	1.595		
+PPA-09	Phytohormone Networks & Crosstalk	PYR_PYL_RECEPTORS	PYR/PYL/RCAR Receptors	0.474	0.257	0.024	-0.302
+PPA-09	Phytohormone Networks & Crosstalk	SNRK2_KINASE_OST1	SnRK2 Kinases & ABF	1.127	0.055	0.483	
+PPA-09	Phytohormone Networks & Crosstalk	JA_BIOSYNTHESIS_LOX_AOS	Jasmonate Biosynthesis	0.425	1.908	-0.555	-0.301
+PPA-09	Phytohormone Networks & Crosstalk	COI1_JAZ_DEREPRESSION	COI1 Receptor & JAZ Repressors	0.928	0.851	0.115	
+PPA-09	Phytohormone Networks & Crosstalk	MYC2_TRANSCRIPTION	MYC2 / MYC3 / MYC4 Regulon	3.161	0.145	0.323	0.322
+PPA-09	Phytohormone Networks & Crosstalk	GA_GID1_DELLA_CASCADE	Gibberellin GID1 & DELLA	-0.056	0.258	0.774	1.223
+PPA-09	Phytohormone Networks & Crosstalk	ETHYLENE_ETR1_EIN2	Ethylene ETR1 & EIN2	-0.066	0.44		0.279
+PPA-09	Phytohormone Networks & Crosstalk	NUCLEAR_TRANSCRIPTION_FACTORS	EIN3 / EIL1 & PIF TFs	0.157	-0.123		
+PPA-14	Root Radial Transport & Casparian Strip Barrier	ROOT_PM_PROTON_PUMPS	Root H+-ATPase (AHA1/2)	-0.121	-0.238	0.301	1.104
+PPA-14	Root Radial Transport & Casparian Strip Barrier	NITRATE_UPTAKE_NRT	Nitrate Influx Systems	0.755	-2.585		
+PPA-14	Root Radial Transport & Casparian Strip Barrier	PHOSPHATE_UPTAKE_PHT	Phosphate-H+ Symporters	1.328	0.214	0.01	0.707
+PPA-14	Root Radial Transport & Casparian Strip Barrier	POTASSIUM_UPTAKE_AKT	Inward K+ Channel (AKT1)	0.045	0.29		
+PPA-14	Root Radial Transport & Casparian Strip Barrier	IRON_REDUCTION_IRT1	Iron Uptake (FRO2 / IRT1)	0.511	-0.954		0.315
+PPA-14	Root Radial Transport & Casparian Strip Barrier	HIGH_AFFINITY_K_HAK5	High-Affinity K+ (HAK5)	0.0	-3.552		
+PPA-14	Root Radial Transport & Casparian Strip Barrier	TRANSCELLULAR_AQUAPORINS	Aquaporins (PIP1;2 / PIP2;1)	0.44	-0.41	-1.457	-0.381
+PPA-14	Root Radial Transport & Casparian Strip Barrier	CASP_MEMBRANE_SCAFFOLDS	Casparian Strip Scaffolds	-1.343	-1.251	-0.722	-0.838
+PPA-14	Root Radial Transport & Casparian Strip Barrier	SGN3_RECEPTOR_INTEGRITY	SGN3 / GSO1 Receptor Kinase	-0.517	0.597		
+PPA-14	Root Radial Transport & Casparian Strip Barrier	PRX64_LIGNIN_PEROXIDASE	Peroxidase 64 (PRX64)	0.112	0.649		
+PPA-14	Root Radial Transport & Casparian Strip Barrier	XYLEM_POTASSIUM_SKOR	Stelar K+ Outward Channel	-1.919	-0.218		
+PPA-14	Root Radial Transport & Casparian Strip Barrier	XYLEM_PHOSPHATE_PHO1	SPX-EXS Pi Loader (PHO1)	-0.519	-1.01		
+PPA-14	Root Radial Transport & Casparian Strip Barrier	XYLEM_NITRATE_NRT15	Nitrate Exporter (NRT1.5)	-1.966	-2.212		
+PPA-14	Root Radial Transport & Casparian Strip Barrier	XYLEM_BORON_BOR1	Polar Boric Acid Exporter	-0.025	1.423		0.642
+PPA-10	Biotic & Abiotic Stress Pathways	PRR_FLS2_BAK1	FLS2 / BAK1 Receptor Core	-0.553	-0.233		0.642
+PPA-10	Biotic & Abiotic Stress Pathways	BIK1_RECEPTOR_KINASE	BIK1 / PBL Kinase Relay	0.497	0.59	0.267	
+PPA-10	Biotic & Abiotic Stress Pathways	RBOHD_BURST	RBOHD NADPH Oxidase	0.644	0.869		
+PPA-10	Biotic & Abiotic Stress Pathways	MAPKKK_MAPKK_MODULE	MEKK1 & MKK4 / MKK5	-0.15	0.201	0.353	0.351
+PPA-10	Biotic & Abiotic Stress Pathways	MPK3_MPK6_KINASES	MPK3 & MPK6 Cascade	0.482	0.156	0.433	
+PPA-10	Biotic & Abiotic Stress Pathways	HSP70_CHAPERONE_CORE	Hsp70 Chaperone Family	0.389	0.744	-1.167	-2.116
+PPA-10	Biotic & Abiotic Stress Pathways	HSP90_PROTEIN_COMPLEX	Hsp90 Molecular Machinery	0.328	0.608	-1.889	-1.814
+PPA-10	Biotic & Abiotic Stress Pathways	PROLINE_OSMOPROTECTANTS	Proline Synthase (P5CS1)	0.113	0.45	-0.73	
+PPA-10	Biotic & Abiotic Stress Pathways	COR_GENE_EFFECTORS	COR15A & KIN1 Effectors	0.0	0.12	-0.912	
+PPA-10	Biotic & Abiotic Stress Pathways	WRKY33_TF_HUB	WRKY33 Immune Hub	2.138	0.725	-0.786	
+PPA-10	Biotic & Abiotic Stress Pathways	CBF_DREB1_REGULON	CBF1 / CBF2 / CBF3	1.055	-1.523		
+PPA-10	Biotic & Abiotic Stress Pathways	HSFA_MASTER_FACTORS	Heat Shock Factors (HSFs)	1.054	-0.024	-2.735	-2.308
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	RBOH_BURST	NADPH Oxidases (RBOH)	0.632	0.601	-0.473	2.168
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	APOPLAST_H2O2	Apoplastic H2O2				
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	METABOLIC_ROS_LEAK	Organellar ROS Leaks				
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	FSD_SOD_PLASTID	Fe Superoxide Dismutase	-0.38	-0.333	-1.094	-0.362
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	ASCORBATE_PEROXIDASE	Ascorbate Peroxidase (APX)	1.463	-0.616	-0.101	-0.214
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	PEROXIREDOXINS	Peroxiredoxins (Prx)	0.07	-0.66	0.488	-0.296
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	MDHAR_ENZYME	Monodehydroascorbate Reductase	0.265	0.183	0.494	0.807
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	DHAR_ENZYME	Dehydroascorbate Reductase	0.297	-0.779		-0.782
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	GLUTATHIONE_REDUCTASE	Glutathione Reductase (GR)	-0.278	-0.152	-0.423	0.302
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	CSD_SOD_CYT	Cu/Zn Superoxide Dismutase	0.475	-0.913	0.335	-0.257
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	MSD_SOD_MITO	Mn Superoxide Dismutase	0.388	-0.355		
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	CATALASE_SCAVENGING	Catalases (CAT)	0.714	0.765		-0.489
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	NPR1_TRANSLOCATION	NPR1 Redox Monomerization	0.785	0.187		
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	GLUTAREDOXIN_FAMILY	Glutaredoxins (Grx)	0.364	-1.132		
+PPA-05	Reactive Oxygen Species (ROS) & Redox Homeostasis	THIOREDOXIN_FAMILY	Thioredoxins (Trx)	0.038	-0.413	0.296	-0.347

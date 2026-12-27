@@ -251,8 +251,8 @@ pD <- ggplot(rn_df, aes(x = `Δ Length (%)`, y = `Δ Diameter (%)`, label = cond
   geom_vline(xintercept = 0, linetype = "dashed", color = "grey50", linewidth = 0.5) +
   annotate("rect", xmin = -28, xmax = 0, ymin = 0, ymax = 36,
            fill = "#fee2e2", alpha = 0.35) +
-  annotate("text", x = -14, y = 33, label = "Predicted 'short-fat' quadrant",
-           size = 2.5, color = "#991b1b", fontface = "italic") +
+  annotate("text", x = -14, y = 33, label = "Shorter / Wider",
+           size = 2.5, color = "#64748b", fontface = "italic") +
   geom_point(aes(color = light), size = 3.2) +
   geom_text(
     aes(
@@ -265,8 +265,8 @@ pD <- ggplot(rn_df, aes(x = `Δ Length (%)`, y = `Δ Diameter (%)`, label = cond
   scale_x_continuous(limits = c(-28, 4)) +
   scale_y_continuous(limits = c(-27, 37)) +
   labs(
-    title = "D. CARA RootNav: short-fat model refuted",
-    subtitle = "Shorter in 6/6, but thinner in 4/6 (only PhyD·Light wider)",
+    title = "D. CARA RootNav: Length vs. Diameter",
+    subtitle = "Shorter in 6/6; narrower in 4/6 (wider only in PhyD·Light)",
     x = expression("Flight vs. Ground " * Delta * " Length (%)"),
     y = expression("Flight vs. Ground " * Delta * " Diameter (%)")
   ) +
@@ -346,8 +346,8 @@ metrics$auxin_and_phenomics <- list(
   scorecard = list(
     list(prediction = "uG symmetric auxin -> loss of directional alignment", evidence = "OSD-121 angle dispersion 51.2 deg vs 45.3 deg (Welch t=7.6, p<1e-4); ABRS same direction; 18-way skew baseline", verdict = "Confirmed"),
     list(prediction = "Columella PIN3/PIN7 suppression -> auxin confined to QC", evidence = "OSD-120 Col-0 Dark (pin37=0.59); corroborated by CRA032965 Columella scRNA-seq (PIN3 -0.46, p_adj=0.024; PIN7 -1.63, p_adj=4.8e-10; pin37=0.52)", verdict = "Supported"),
-    list(prediction = "Spaceflight root shorter", evidence = "RootNav: -1.2% to -22.9% across 6 genotype x light conditions (means); OSD-121 calibrated area p=0.30", verdict = "Weak / calibration-sensitive"),
-    list(prediction = "Spaceflight root fatter (radial swelling / short-fat)", evidence = "RootNav diameter thinner in 4/6 conditions; wider only in phyD Light (+29.1%)", verdict = "Not supported"),
+    list(prediction = "Root length (CARA RootNav, 6 genotype x light cond.)", evidence = "Flight means 1.2% to 22.9% shorter across all 6 conditions; OSD-121 calibrated plant area p=0.30 (404 vs 393 mm2)", verdict = "Consistent modest trend"),
+    list(prediction = "Root diameter (CARA RootNav, 6 genotype x light cond.)", evidence = "Narrower in 4/6 conditions (Col-0 Dark -14.5%, phyD Dark -18.6%, WS Light -9.4%, WS Dark -4.1%), unchanged in Col-0 Light (+2.0%), wider only in phyD Light (+29.1%)", verdict = "Genotype x light dependent"),
     list(prediction = "Gravity dose-response (0 / 10 / 21 / 36 / 41% asymmetry)", evidence = "Only 1 g vs uG flown; requires lunar/Martian partial-gravity centrifuge", verdict = "Untested")
   )
 )
