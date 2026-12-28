@@ -14,6 +14,7 @@ data/raw/
 data/ref/*.fa
 data/ref/*.gtf
 data/ref/star_index_tair10/
+data/ref/irgsp1/
 data/ref/3M-february-2018.txt
 *.fastq
 *.fastq.gz
@@ -26,15 +27,21 @@ data/ref/3M-february-2018.txt
 # Large STARsolo raw/filtered outputs & Seurat RDS caches
 results/starsolo/
 results/fastqc/
+results/multiqc/*_data/
 results/downstream/*.rds
 logs/
 
 # Large downloaded OSDR processed DEG CSVs (reproducible via studies/osdr_bulk/01_fetch_osdr_datasets.py)
 studies/osdr_bulk/data/*/processed/
 
-# Large integration caches
+# Large integration caches & per-run intermediate bulk files (aggregated matrices/MultiQC kept)
 integration/results/standardized/*.csv
 integration/results/cara_deconvolution/contrasts/*.csv
+studies/DRA013338_rice_rpm/results/align/
+studies/DRA013338_rice_rpm/results/qc/fastqc_raw/
+studies/DRA013338_rice_rpm/results/qc/fastqc_trim/
+studies/DRA013338_rice_rpm/results/qc/DRA013338_multiqc_data/
+data/ref/
 
 # LaTeX build artifacts (keep .tex, .bib, figures/, tables/, and final .pdf)
 latex/*.aux

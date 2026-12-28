@@ -19,6 +19,7 @@
         <a href="#auxin-phenomics">Auxin &amp; Phenomics</a>
         <a href="#pathway-atlas">Pathway Atlas</a>
         <a href="#redox-decoder">Redox Decoder</a>
+        <a href="#cross-species">Cross-Species Rice</a>
         <a href="#concordance">Concordance</a>
         <a href="#reproduce">Reproduce</a>
       </nav>
@@ -39,6 +40,7 @@
       </p>
       <div class="cta-row">
         <a class="btn btn-primary" href="assets/main.pdf" target="_blank" rel="noopener">Read Draft Manuscript (PDF)</a>
+        <a class="btn" href="assets/rpm_multiomics_meta.pdf" target="_blank" rel="noopener">Cross-Species Meta-Analysis (PDF)</a>
         <a class="btn" href="https://github.com/dr-richard-barker/RPM_omics" target="_blank" rel="noopener">GitHub Repository</a>
         <a class="btn" href="#physiospace">Explore PhysioSpace Scores</a>
         <a class="btn" href="https://dr-richard-barker.github.io/virtual-root/#p=16&amp;a=42&amp;q=0.025&amp;k=0.0012&amp;c=0.59&amp;g=0&amp;m2=0&amp;m1=0&amp;d=0" target="_blank" rel="noopener">Open Virtual Root (&mu;G, pin37=0.59)</a>
@@ -74,6 +76,10 @@
         <article class="card">
           <h3>5. Auxin Modelling &amp; Root Phenomics</h3>
           <p><code>CRA032965</code> Columella cells corroborate bulk CARA Col-0 Dark repression of <em>PIN3</em>/<em>PIN7</em> (<code>pin37</code> = 0.52 vs. 0.59; <em>PIN7</em> log<sub>2</sub>FC = &minus;1.63). Calibrated phenomics confirm lost direction (<code>OSD-121</code> 51.2&deg; vs. 45.3&deg;, <em>p</em> &lt; 10<sup>&minus;4</sup>) but refute &ldquo;short-fat&rdquo; radial swelling (thinner in 4/6 RootNav conditions).</p>
+        </article>
+        <article class="card">
+          <h3>6. Cross-Species Rice Flip &amp; Buffering</h3>
+          <p>Reprocessed rice <code>DRA013338</code> (25/25 runs, 87.8&ndash;94.3% mapped) flips monotonically vs. <code>CRA032965</code> from <code>0h</code> (&rho; = &minus;0.205) to <code>3h</code> (&rho; = +0.159; <em>qsor1</em>-NIL +0.204, 76.1% same-dir). <strong>127 concordant meta-genes</strong> highlight clock suppression (<em>CIR1</em>, <em>CCA1</em>, <em>RVE1</em>), <em>XTH31</em>, and <em>HSP70-9</em>, with marked RNA vs. Ribo-seq buffering (<code>CRA028542</code> &rho; = +0.089).</p>
         </article>
       </div>
     </section>
@@ -182,6 +188,38 @@
       </div>
     </section>
 
+    <section id="cross-species">
+      <h2>Cross-Species Rice (<code>DRA013338</code>) &amp; Multi-Study Meta-Analysis</h2>
+      <p class="section-intro">
+        All 25 paired-end runs of Kuya et al. (2023) rice root-tip 3D-clinostat RNA-seq (<code>DRA013338</code>; 87.8&ndash;94.3% uniquely mapped; 38,993 genes) were mapped onto <em>Arabidopsis</em> TAIR10 via frozen <strong>Ensembl Plants Compara 112</strong> orthologs (29,076 pairs; 4,554 strict 1:1) and combined with <code>CRA028515</code>/<code>CRA028542</code> (Zhang et al., 2026) and NASA OSDR (<code>OSD-120</code>, <code>OSD-193</code>, <code>OSD-251</code>, <code>OSD-565</code>).
+        Full companion draft: <a href="assets/rpm_multiomics_meta.pdf" target="_blank" rel="noopener"><code>rpm_multiomics_meta.pdf</code></a>.
+      </p>
+      <div class="kpi-grid" style="margin-bottom:1.25rem;">
+        <div class="kpi-card"><div class="kpi-value">25 / 25</div><div class="kpi-label">DRA013338 Rice Runs Reprocessed</div></div>
+        <div class="kpi-card"><div class="kpi-value">4,554</div><div class="kpi-label">Strict 1:1 Rice&ndash;Arabidopsis Orthologs</div></div>
+        <div class="kpi-card"><div class="kpi-value">127</div><div class="kpi-label">Concordant Root Meta-Genes</div></div>
+        <div class="kpi-card"><div class="kpi-value">&minus;0.205 &rarr; +0.204</div><div class="kpi-label">Rice 0h &rarr; 3h Recovery Flip (&rho;)</div></div>
+      </div>
+      <div tabindex="0" role="region" aria-labelledby="meta-caption" class="table-wrapper">
+        <table id="metagenes-table">
+          <caption id="meta-caption">Top concordant cross-species altered-gravity root meta-genes (Stouffer BH &lt; 0.05) with matched <code>CRA028542</code> Ribo-seq buffering</caption>
+          <thead>
+            <tr>
+              <th>TAIR ID</th>
+              <th>Symbol</th>
+              <th><em>k</em></th>
+              <th>Mean log<sub>2</sub>FC</th>
+              <th>Stouffer <em>Z</em></th>
+              <th>BH <em>p</em><sub>adj</sub></th>
+              <th>Ribo log<sub>2</sub>FC</th>
+              <th>Ribo <em>p</em><sub>adj</sub></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
     <section id="concordance">
       <h2>Cross-Modal OSDR Concordance &amp; Variance Partitioning</h2>
       <p class="section-intro">Global Spearman correlations between bulk altered-gravity contrasts and <code>CRA032965</code> scRNA-seq, plus counterfactual compositional-only vs. cell-intrinsic pseudobulk contributions.</p>
@@ -224,8 +262,9 @@ Rscript integration/03_scrnaseq_celltype_scoring.R
 Rscript integration/04_cara_osdr_deconvolution.R
 Rscript integration/05_physiospace_autodecoder.R
 
-# 3. Compile manuscript PDF
-make -C latex_scrnaseq</code></pre>
+# 3. Compile manuscript PDFs
+make -C latex_scrnaseq
+cd latex &amp;&amp; pdflatex rpm_multiomics_meta.tex &amp;&amp; bibtex rpm_multiomics_meta &amp;&amp; pdflatex rpm_multiomics_meta.tex &amp;&amp; pdflatex rpm_multiomics_meta.tex</code></pre>
     </section>
   </main>
 

@@ -43,9 +43,14 @@ cor_mat <- cor(select(wide, -gene_id), method = "spearman", use = "pairwise.comp
 write_tsv(as_tibble(cor_mat, rownames = "contrast"), file.path(meta_out, "lfc_spearman_matrix.tsv"))
 
 # Core RNA-layer meta-analysis (one representative contrast per study+tissue)
-# Leaf contrasts are kept in the inventory/correlation matrix but excluded from the root-focused core meta.
+# Core cross-study meta-analysis: one representative root/seedling RNA contrast per independent study.
+# (Leaf and rice genotype/recovery sub-contrasts remain in contrast_inventory & lfc_spearman_matrix.)
 rna <- all_de %>%
-  filter(assay_layer == "RNA", tissue != "leaf") %>%
+  filter(
+    assay_layer == "RNA",
+    tissue != "leaf",
+    !(study_id == "DRA013338" & contrast != "pooled_SMG0h_vs_1g")
+  ) %>%
   mutate(p_clamped = pmin(pmax(pvalue, 1e-300), 1),
          z = sign(log2FoldChange) * qnorm(p_clamped / 2, lower.tail = FALSE))
 

@@ -1,6 +1,18 @@
 key	study_id	contrast	species_source	tissue	platform	assay_layer	stats_source	n_genes	n_padj05
 CRA028515|ROOT_clino3D_vs_1g|RNA	CRA028515	ROOT_clino3D_vs_1g	Arabidopsis thaliana (Col-0)	seedling_root	3D_clinostat	RNA	author_supplement	27628	4639
 CRA028542|ROOT_clino3D_vs_1g|RIBO	CRA028542	ROOT_clino3D_vs_1g	Arabidopsis thaliana (Col-0)	seedling_root	3D_clinostat	RIBO	author_supplement	27628	880
+DRA013338|Sasanishiki_SMG0.5h_vs_1g|RNA	DRA013338	Sasanishiki_SMG0.5h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4237	689
+DRA013338|Sasanishiki_SMG0h_vs_1g|RNA	DRA013338	Sasanishiki_SMG0h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4237	898
+DRA013338|Sasanishiki_SMG1.5h_vs_1g|RNA	DRA013338	Sasanishiki_SMG1.5h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4237	330
+DRA013338|Sasanishiki_SMG3h_vs_1g|RNA	DRA013338	Sasanishiki_SMG3h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4237	419
+DRA013338|pooled_SMG0.5h_vs_1g|RNA	DRA013338	pooled_SMG0.5h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4233	1603
+DRA013338|pooled_SMG0h_vs_1g|RNA	DRA013338	pooled_SMG0h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4233	1565
+DRA013338|pooled_SMG1.5h_vs_1g|RNA	DRA013338	pooled_SMG1.5h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4233	947
+DRA013338|pooled_SMG3h_vs_1g|RNA	DRA013338	pooled_SMG3h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4233	841
+DRA013338|qsor1_NIL_SMG0.5h_vs_1g|RNA	DRA013338	qsor1_NIL_SMG0.5h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4237	1018
+DRA013338|qsor1_NIL_SMG0h_vs_1g|RNA	DRA013338	qsor1_NIL_SMG0h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4237	878
+DRA013338|qsor1_NIL_SMG1.5h_vs_1g|RNA	DRA013338	qsor1_NIL_SMG1.5h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4237	449
+DRA013338|qsor1_NIL_SMG3h_vs_1g|RNA	DRA013338	qsor1_NIL_SMG3h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4237	372
 OSD-120|CARA_Col0_Dark_FLT_vs_GC|RNA	OSD-120	CARA_Col0_Dark_FLT_vs_GC	Arabidopsis thaliana (Col-0)	root_tip	ISS_spaceflight_CARA_dark	RNA	OSDR_GLbulkRNAseq	24710	69
 OSD-120|CARA_Col0_Light_FLT_vs_GC|RNA	OSD-120	CARA_Col0_Light_FLT_vs_GC	Arabidopsis thaliana (Col-0)	root_tip	ISS_spaceflight_CARA_light	RNA	OSDR_GLbulkRNAseq	24710	279
 OSD-193|Col0_Root_8d_FLT_vs_GC|RNA	OSD-193	Col0_Root_8d_FLT_vs_GC	Arabidopsis thaliana (Col-0)	seedling_root	ISS_spaceflight_APEX03_8d	RNA	OSDR_GLbulkRNAseq	24723	515

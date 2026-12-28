@@ -1,0 +1,199 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{enumitem}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+\title{\textbf{Cross-species, multi-omic integration reveals a time-dependent simulated microgravity recovery flip, root-cap niche enrichment, and translational buffering across rice and \textit{Arabidopsis} roots}}
+
+\author{
+  Richard J. Barker$^{1,*}$ (ORCID: 0000-0001-5681-9857)\\
+  \small $^{1}$Purdue University / Collaborative Science Environment (CoSE), West Lafayette, IN, USA\\
+  \small $^{*}$Correspondence: \texttt{[insert corresponding email]}
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent\textbf{Background:} Ground-based simulated microgravity (SMG) devices such as 3D clinostats and Random Positioning Machines (RPMs) enable rapid exploration of plant gravity responses, yet cross-study comparability remains limited by differences in species, tissue, exposure duration, sampling kinetics, and omic layer. We performed a harmonized, multi-study meta-analysis integrating bulk RNA-seq, ribosome profiling (Ribo-seq), single-cell RNA-seq (scRNA-seq), and NASA Open Science Data Repository (OSDR) spaceflight datasets across \textit{Arabidopsis thaliana} and \textit{Oryza sativa}.\\
+\textbf{Results:} We reprocessed all 25 paired-end runs of rice root-tip 3D-clinostat and forced-gravistimulation RNA-seq (\texttt{DRA013338}; 87.8--94.3\% uniquely mapped; 38{,}993 genes) and mapped them onto \textit{Arabidopsis} TAIR10 via frozen Ensembl Plants Compara 112 orthologs (29{,}076 pairs; 4{,}554 strict 1:1). Combining 20 standardized contrasts across rice (\texttt{DRA013338}), \textit{Arabidopsis} 3D-clinostat RNA-seq and Ribo-seq (\texttt{CRA028515}/\texttt{CRA028542}), and NASA OSDR (\texttt{OSD-120}, \texttt{OSD-193}, \texttt{OSD-251}, \texttt{OSD-565}) yielded 127 concordant root meta-genes (Stouffer BH $< 0.05$, consistent direction, nominal $p < 0.05$ in $\ge 2$ studies), anchored by circadian clock suppression (\textit{CIR1}/\textit{RVE2}, \textit{CCA1}, \textit{RVE1}), cell-wall remodeling (\textit{XTH31}), post-transcriptional regulators (\textit{GRP7}, \textit{ECT8}), and chaperone induction (\textit{HSP70-9}; GO BP ``protein folding''). Projecting these signatures onto \textit{Arabidopsis} root-tip scRNA-seq (\texttt{CRA032965}; 27{,}653 cells, 9 cell types) revealed strong root-specific concordance with ISS spaceflight roots (\texttt{OSD-193}, $\rho = +0.347$, 75.0\% same-direction DEGs) and ground clinostat roots (\texttt{OSD-565}, $\rho = +0.316$, 88.9\%; \texttt{CRA028515}, $\rho = +0.316$, 73.6\%), versus a leaf negative control (\texttt{OSD-565} leaf, $\rho = -0.044$). The translational layer (\texttt{CRA028542} Ribo-seq) was markedly buffered relative to total mRNA ($\rho = +0.089$ vs.\ $+0.316$). Strikingly, rice \texttt{DRA013338} exhibited a monotonic time-course sign flip against \texttt{CRA032965}---from inverted immediately post-clinorotation (\texttt{0\,h}, $\rho = -0.205$, 30.6\% same-direction) through \texttt{0.5\,h} ($\rho = -0.175$) and \texttt{1.5\,h} ($\rho = +0.076$) to concordant at \texttt{3\,h} ($\rho = +0.159$, 67.1\%; \textit{qsor1}-NIL \texttt{3\,h} $\rho = +0.204$, 76.1\%). Across root cell types, the conserved up-regulated module peaked in the quiescent center (QC, $\Delta = +0.110$), lateral root cap (LRC, $+0.080$), and atrichoblasts ($+0.078$), while the down-regulated module dropped most strongly in QC ($-0.049$) and trichoblasts ($-0.031$).\\
+\textbf{Conclusions:} Together, these results demonstrate that the core altered-gravity root transcriptome is conserved from monocots to eudicots, concentrated in the root-cap/QC signaling niche, substantially buffered during translation, and strongly sensitive to post-clinorotation recovery timing. Our findings emphasize the necessity of rapid ($<2$~min) fixation, tissue-matched controls, and harmonized metadata for reproducible space biology meta-analyses.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Simulated microgravity; 3D clinostat; Random Positioning Machine; Spaceflight; NASA OSDR; Single-cell RNA-seq; Ribo-seq; \textit{Oryza sativa}; \textit{Arabidopsis thaliana}; Cross-species meta-analysis
+
+\section*{Introduction}
+Plant space biology relies on both orbital spaceflight platforms (e.g., the International Space Station, ISS) and ground-based microgravity analogues (2D/3D clinostats and Random Positioning Machines, RPMs) to dissect how roots perceive and adapt to altered gravity \cite{barker2023meta,david2025light,rutter2020issop}. Although numerous individual transcriptomic studies have profiled plant roots under simulated or orbital microgravity, comparing results across laboratories remains difficult due to heterogeneous experimental designs, species divergence between monocot crops and eudicot models, differences in post-rotation harvesting latency, and varying omic modalities (bulk RNA-seq, Ribo-seq, and scRNA-seq).
+
+Recent public releases create an unprecedented opportunity for unified cross-species, multi-omic synthesis:
+\begin{enumerate}[nosep]
+  \item \textbf{Rice 3D-clinostat and gravistimulation time-course RNA-seq (\texttt{DRA013338})} \cite{kuya2023rice}: \textit{Oryza sativa} root tips (\textit{Sasanishiki} and the \textit{qsor1}-NIL line) sampled under $1g$ control and at 0, 0.5, 1.5, and 3.0~h after 3D-clinostat SMG treatment.
+  \item \textbf{\textit{Arabidopsis} 3D-clinostat RNA-seq and Ribo-seq (\texttt{CRA028515} / \texttt{CRA028542})} \cite{zhang2026ribosome}: Matched transcriptional and translational profiling of \textit{Arabidopsis} Col-0 seedling roots under 3D clinorotation vs.\ $1g$ control.
+  \item \textbf{\textit{Arabidopsis} root-tip scRNA-seq (\texttt{CRA032965})} \cite{xu2026scrnaseq}: Cell-type-resolved profiling of Col-0 root tips under 3D-clinostat SMG vs.\ $1g$ control (27{,}653 integrated cells across nine annotated root cell types).
+  \item \textbf{NASA OSDR spaceflight and ground-analog bulk RNA-seq} \cite{overbey2021genelab,barker2020toast}: Standardized differential expression tables from \texttt{OSD-193} (ISS APEX-03 root, 8~d), \texttt{OSD-565} (2D-clinostat suborbital simulation, roots and leaves), \texttt{OSD-251} (ISS fractional gravity, onboard $1g$ centrifuge control), and \texttt{OSD-120} (ISS CARA root tips in light and darkness).
+\end{enumerate}
+
+Here, we standardize these datasets onto a common \textit{Arabidopsis} TAIR10 gene space and show that integrating temporal kinetics, cross-species orthologs, translational profiling, and single-cell resolution resolves apparent discrepancies across altered-gravity studies.
+
+\section*{Methods}
+
+\subsection*{Raw FASTQ reprocessing of rice \texttt{DRA013338}}
+All 25 paired-end Illumina NovaSeq 6000 runs of \texttt{DRA013338} (\textit{qsor1}-NIL, $n=3$ per condition; \textit{Sasanishiki}, $n=2$ per condition; conditions: $1g$ control, \texttt{SMG0h}, \texttt{SMG0.5h}, \texttt{SMG1.5h}, \texttt{SMG3h}) were retrieved from NCBI Open Data S3 (\texttt{sra-pub-run-odp.s3.amazonaws.com}) after ENA HTTPS throttling. Each run was integrity-checked with \texttt{vdb-validate}, extracted with \texttt{fasterq-dump~v3.4.1}, evaluated with \texttt{FastQC~v0.11.9}, trimmed with \texttt{cutadapt~v5.2} (Illumina universal adapter, quality $\ge 20$, minimum length 20~bp), re-checked with \texttt{FastQC}, and aligned to the Ensembl Plants release-59 \textit{Oryza sativa} \texttt{IRGSP-1.0} reference using \texttt{STAR~v2.7.11b} \cite{dobin2013star} with \texttt{--quantMode GeneCounts}. Temporary raw and trimmed FASTQs were removed immediately after quantification via an \texttt{EXIT} trap, and run metrics were aggregated with \texttt{MultiQC~v1.12}. Consensus library strandedness was inferred empirically as \texttt{reverse} (fr-firststrand) across all 25 runs, yielding a $38{,}993 \times 25$ count matrix.
+
+Differential expression was performed in \texttt{DESeq2} \cite{love2014deseq2} (24{,}381 genes passing $\ge 10$ counts in $\ge 2$ runs) using both an additive pooled model ($\sim \text{genotype} + \text{timepoint}$) and a genotype-specific model ($\sim \text{group}$), with $1g$ control as the reference level for all contrasts. TPM values were computed from union exon lengths extracted from the \texttt{IRGSP-1.0.59} GTF.
+
+\subsection*{Rice-to-\textit{Arabidopsis} ortholog harmonization}
+Because the Ensembl Plants BioMart endpoint returned HTTP~405, we froze the canonical Ensembl Plants release-59 Compara 112 homology dump (\texttt{Compara.112.protein\_default.homologies.tsv.gz}, filtered to \textit{A.~thaliana}). This table contains 29{,}076 ortholog pairs (15{,}065 rice genes, 15{,}330 \textit{Arabidopsis} genes: 16{,}476 many:many, 8{,}046 one:many, and 4{,}554 strict 1:1). Strict 1:1 pairs (4{,}238 tested in \texttt{DRA013338}) were used for cross-species correlation and meta-analysis to prevent paralog inflation; collapsed many:1 mappings (14{,}215 \textit{Arabidopsis} genes, retaining minimum-$p$ rice paralog with provenance count) were archived separately.
+
+\subsection*{Harmonization of \textit{Arabidopsis} bulk, Ribo-seq, and NASA OSDR datasets}
+All contrasts were standardized to \textbf{altered gravity vs.\ $1g$ control} (positive $\log_2\text{FC}$ = induced under SMG/spaceflight). NASA OSDR processed tables (\texttt{OSD-120}, \texttt{OSD-193}, \texttt{OSD-251}, \texttt{OSD-565}) were parsed directly from GeneLab/OSDR bulk RNA-seq outputs, flipping sign where the repository reported control-over-treatment ratios. For Zhang et~al.\ (2026) \cite{zhang2026ribosome}, genome-wide RNA-seq (\texttt{CRA028515}) and Ribo-seq (\texttt{CRA028542}) statistics plus translational efficiency ($\text{TE} = \text{FPKM}_{\text{Ribo}}/\text{FPKM}_{\text{RNA}}$) were harmonized from Supplementary Data~2 and~4 (27{,}628 genes; cross-checked against Supplementary Data~1 significant genes at $r = 1.000$) and explicitly flagged as \texttt{stats\_source = author\_supplement} for peer-review transparency.
+
+\subsection*{Cross-study meta-analysis and GO enrichment}
+To prevent pseudo-replication, the core RNA-layer meta-analysis included \textbf{one representative root/seedling contrast per independent study} (excluding leaf negative controls and rice genotype/recovery sub-contrasts, which were retained in the correlation matrix). Signed Stouffer $Z$-scores were computed using \texttt{qnorm(p\_clamped/2, lower.tail = FALSE)} (clamped to $[10^{-300}, 1]$ to avoid IEEE-754 underflow) and Benjamini--Hochberg FDR correction. Concordant meta-genes required $k \ge 2$ studies, Stouffer $\text{BH} < 0.05$, identical effect sign across all contributing studies, and nominal $p < 0.05$ in $\ge 2$ studies. Gene Ontology Biological Process (GO BP) over-representation was evaluated with \texttt{clusterProfiler} (\texttt{org.At.tair.db}, $\text{BH}$ $q < 0.05$) against the tested RNA background universe.
+
+\subsection*{Integration with \texttt{CRA032965} root-tip scRNA-seq}
+Conserved up- and down-regulated bulk meta-signatures ($|\overline{\log_2\text{FC}}| \ge 0.50$) were projected onto the integrated \texttt{CRA032965} Seurat object (\texttt{arabidopsis\_root\_integrated.rds}; 27{,}653 cells, 9 root cell types) via \texttt{Seurat::AddModuleScore} after \texttt{JoinLayers}. Per-cell-type shifts ($\Delta = \text{mean}_{3\text{D}} - \text{mean}_{\text{CK}}$) were tested with two-sided Wilcoxon rank-sum tests (BH-adjusted). Each standardized bulk contrast was also compared to global and cell-type-specific \texttt{CRA032965} DEGs via Spearman rank correlation of $\log_2\text{FC}$ and direction concordance among jointly significant genes.
+
+\section*{Results}
+
+\subsection*{Harmonized reprocessing of rice \texttt{DRA013338} reveals progressive relaxation}
+All 25 paired-end runs of \texttt{DRA013338} mapped cleanly to \texttt{IRGSP-1.0} (87.82--94.31\% uniquely mapped reads; Figure~\ref{fig:rice_pca}). The pooled additive model ($\sim \text{genotype} + \text{timepoint}$) showed peak transcriptional perturbation immediately after 3D-clinostat exposure, followed by monotonic relaxation upon return to $1g$: \textbf{8{,}147 DEGs} at \texttt{SMG0h} (1{,}565 mapped 1:1 to \textit{Arabidopsis}), \textbf{7{,}875 DEGs} at \texttt{SMG0.5h} (1{,}603 1:1), \textbf{4{,}363 DEGs} at \texttt{SMG1.5h} (947 1:1), and \textbf{3{,}678 DEGs} at \texttt{SMG3h} (841 1:1). Genotype-specific contrasts showed closely matched initial responses (\textit{qsor1}-NIL \texttt{SMG0h}: 4{,}531 DEGs; \textit{Sasanishiki} \texttt{SMG0h}: 4{,}450 DEGs) that diverged in recovery amplitude by \texttt{3\,h} (1{,}467 vs.\ 2{,}054 DEGs).
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.72\textwidth]{../figures/meta/DRA013338_pca.pdf}
+  \caption{\textbf{PCA of variance-stabilized (VST) rice root-tip transcriptomes (\texttt{DRA013338}).} All 25 reprocessed runs separate cleanly by genotype (\textit{qsor1}-NIL vs.\ \textit{Sasanishiki}) and post-microgravity recovery time point (\texttt{1g}, \texttt{SMG0h}, \texttt{SMG0.5h}, \texttt{SMG1.5h}, \texttt{SMG3h}).}
+  \label{fig:rice_pca}
+\end{figure}
+
+\subsection*{Conserved cross-species meta-genes link circadian clock, cell wall, and protein folding}
+Across 26{,}998 \textit{Arabidopsis}-indexed genes present in $\ge 2$ core root RNA contrasts, \textbf{127 genes} met strict cross-study concordance (Stouffer $\text{BH} < 0.05$, 100\% directional agreement, nominal $p < 0.05$ in $\ge 2$ studies). Table~\ref{tab:metagenes} highlights the top-ranked conserved genes, which center on four biological axes:
+\begin{itemize}[nosep]
+  \item \textbf{Circadian clock suppression:} \textit{CIR1}/\textit{RVE2} ($Z = -8.61$), \textit{CCA1} ($Z = -6.78$), and \textit{RVE1} ($Z = -6.16$, which links the circadian clock to free auxin homeostasis).
+  \item \textbf{Cell-wall remodeling:} \textit{XTH31}/\textit{XTR8} ($\overline{\log_2\text{FC}} = -2.45$, $Z = -6.21$).
+  \item \textbf{Post-transcriptional and RNA-binding regulation:} \textit{GRP7}/\textit{CCR2} ($Z = +6.92$) and the m$^6$A reader \textit{ECT8} ($Z = -6.39$, present in all 7 core contrasts).
+  \item \textbf{Chaperone / protein-folding induction:} \textit{HSP70-9}/\textit{mtHsc70-1} ($Z = +5.96$, present in all 7 contrasts).
+\end{itemize}
+GO BP enrichment of concordant up-regulated meta-genes (8 significant terms) was led by \textit{protein folding} (GO:0006457, 5/48 genes, 14.0-fold, $p = 2.81 \times 10^{-5}$), \textit{L-arginine biosynthetic process} (GO:0006526, 87.5-fold, $p = 2.27 \times 10^{-4}$), \textit{formation of translation preinitiation complex} (GO:0001731, 72.9-fold, $p = 3.33 \times 10^{-4}$), and \textit{protein maturation} (GO:0051604, 8.1-fold, $p = 3.63 \times 10^{-4}$), independently reinforcing the heat-shock/chaperone signature reported in rice \cite{kuya2023rice}.
+
+\begin{table}[h!]
+\centering
+\small
+\caption{\textbf{Top concordant cross-species altered-gravity root meta-genes.} Signed Stouffer $Z$ combines independent root RNA contrasts ($k$ studies). Matched Ribo-seq $\log_2\text{FC}$ and FDR from \texttt{CRA028542} \cite{zhang2026ribosome} illustrate selective translational buffering.}
+\label{tab:metagenes}
+\begin{tabular}{llrrrrrr}
+\toprule
+\textbf{TAIR ID} & \textbf{Symbol} & $k$ & $\overline{\log_2\text{FC}}$ & \textbf{Stouffer $Z$} & \textbf{BH $p_{\text{adj}}$} & \textbf{Ribo $\log_2\text{FC}$} & \textbf{Ribo $p_{\text{adj}}$} \\
+\midrule
+\texttt{AT5G37260} & \textit{CIR1}/\textit{RVE2} & 6 & $-1.05$ & $-8.61$ & $3.38\times 10^{-15}$ & $-0.42$ & $0.449$ \\
+\texttt{AT5G35940} & --- & 6 & $+1.09$ & $+7.73$ & $3.94\times 10^{-12}$ & $+0.59$ & $0.122$ \\
+\texttt{AT2G25735} & --- & 6 & $+1.02$ & $+7.71$ & $4.55\times 10^{-12}$ & $+1.42$ & $2.94\times 10^{-16}$ \\
+\texttt{AT4G18030} & --- & 7 & $+0.23$ & $+6.95$ & $8.61\times 10^{-10}$ & $+0.35$ & $0.075$ \\
+\texttt{AT2G21660} & \textit{GRP7}/\textit{CCR2} & 6 & $+0.52$ & $+6.92$ & $1.05\times 10^{-9}$ & $-0.10$ & $0.745$ \\
+\texttt{AT1G50740} & --- & 6 & $+0.31$ & $+6.91$ & $1.13\times 10^{-9}$ & $+0.74$ & $1.49\times 10^{-5}$ \\
+\texttt{AT5G15950} & \textit{SAMDC2} & 6 & $-1.15$ & $-6.90$ & $1.18\times 10^{-9}$ & $-0.66$ & $0.611$ \\
+\texttt{AT2G46830} & \textit{CCA1} & 6 & $-1.74$ & $-6.78$ & $2.47\times 10^{-9}$ & $0.00$ & $0.985$ \\
+\texttt{AT1G79270} & \textit{ECT8} & 7 & $-0.37$ & $-6.39$ & $2.79\times 10^{-8}$ & $+0.09$ & $0.896$ \\
+\texttt{AT3G44990} & \textit{XTH31}/\textit{XTR8} & 6 & $-2.45$ & $-6.21$ & $8.12\times 10^{-8}$ & $-0.25$ & $0.476$ \\
+\texttt{AT5G17300} & \textit{RVE1} & 6 & $-1.12$ & $-6.16$ & $1.10\times 10^{-7}$ & $+0.04$ & $0.982$ \\
+\texttt{AT4G37910} & \textit{HSP70-9} & 7 & $+0.24$ & $+5.96$ & $3.39\times 10^{-7}$ & $+0.23$ & $0.262$ \\
+\texttt{AT4G08950} & \textit{EXO} & 6 & $+0.42$ & $+5.93$ & $4.01\times 10^{-7}$ & $+0.38$ & $0.338$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{RNA vs.\ Ribo-seq translational buffering under 3D clinorotation}
+In \texttt{CRA028515}/\texttt{CRA028542} \cite{zhang2026ribosome}, 22{,}957 of 27{,}628 genes (83.1\%) were unchanged at both layers (Class~E), while only 845 genes were coordinately regulated (Class~C: 667 up/up; Class~I: 178 down/down). Substantial discordant or layer-specific regulation occurred across Classes~B/H (RNA-only: 960 up, 536 down), D/F (Ribo-only: 802 up, 1{,}204 down), and A/G (opposite direction: 158 up/down, 166 down/up). Consistent with translational buffering, several strongly shifted RNA meta-genes showed negligible ribosome-footprint change (e.g., \textit{CCA1}: RNA $\overline{\log_2\text{FC}} = -1.74$, Ribo $0.00$; \textit{RVE1}: $-1.12$ vs.\ $+0.04$; \textit{XTH31}: $-2.45$ vs.\ $-0.25$), whereas a subset such as \texttt{AT2G25735} ($+1.02$ RNA, $+1.42$ Ribo, $p_{\text{adj}} = 2.94 \times 10^{-16}$) and \texttt{AT1G50740} ($+0.31$ RNA, $+0.74$ Ribo, $p_{\text{adj}} = 1.49 \times 10^{-5}$) were translationally amplified. Globally, the correlation with \texttt{CRA032965} scRNA-seq dropped from $\rho = +0.316$ (73.6\% same-direction DEGs) in \texttt{CRA028515} RNA-seq to $\rho = +0.089$ (59.6\%) in \texttt{CRA028542} Ribo-seq.
+
+\subsection*{Monotonic rice \texttt{0\,h $\rightarrow$ 3\,h} recovery flip and NASA OSDR benchmarks}
+Comparing all 20 standardized bulk contrasts directly against \texttt{CRA032965} global \texttt{3D vs.\ CK} scRNA-seq DEGs revealed three clear patterns (Table~\ref{tab:concordance}, Figure~\ref{fig:spearman}):
+\begin{enumerate}[nosep]
+  \item \textbf{Strong, root-specific agreement with NASA OSDR and \textit{Arabidopsis} clinostats:} ISS spaceflight roots (\texttt{OSD-193}, 8~d) achieved the highest overall correlation ($\rho = +0.347$, $p = 4.4 \times 10^{-148}$, 75.0\% same-direction DEGs), matched by \texttt{OSD-565} clinorotated roots ($\rho = +0.316$, 88.9\%) and \texttt{CRA028515} 3D-clinostat roots ($\rho = +0.316$, 73.6\%). By contrast, the matched \texttt{OSD-565} \textbf{leaf} negative tissue control was near zero ($\rho = -0.044$), confirming root specificity. Light-regime sensitivity was evident in \texttt{OSD-120} (CARA dark $\rho = -0.235$ vs.\ light $\rho = +0.010$).
+  \item \textbf{Monotonic time-course flip in rice \texttt{DRA013338}:} Immediately after stopping the 3D clinostat (\texttt{SMG0h}), rice orthologs were \emph{anti-correlated} with \texttt{CRA032965} ($\rho = -0.205$, 30.6\% same-direction). As roots recovered under $1g$ gravistimulation, correlation reversed monotonically through \texttt{SMG0.5h} ($\rho = -0.175$) and \texttt{SMG1.5h} ($\rho = +0.076$) to strongly \emph{positive} by \texttt{SMG3h} ($\rho = +0.159$, 67.1\% same-direction). This trajectory was observed in both \textit{qsor1}-NIL (\texttt{-0.172 $\rightarrow$ -0.134 $\rightarrow$ +0.156 $\rightarrow$ +0.204}, 76.1\% same-direction at \texttt{3\,h}) and \textit{Sasanishiki} (\texttt{-0.218 $\rightarrow$ -0.194 $\rightarrow$ -0.020 $\rightarrow$ +0.062}).
+  \item \textbf{Subtle fractional-gravity signal in \texttt{OSD-251}:} Whole-seedling ISS $\mu g$ vs.\ onboard $1g$ centrifuge showed a weak positive rank correlation ($\rho = +0.080$, $p = 7.98 \times 10^{-9}$) with only 16 total significant DEGs, highlighting the higher sensitivity of root-specific profiling.
+\end{enumerate}
+
+\begin{table}[h!]
+\centering
+\small
+\caption{\textbf{Concordance of standardized bulk contrasts against \texttt{CRA032965} scRNA-seq global \texttt{3D vs.\ CK} DEGs.} Same-direction percentage is evaluated among genes significant in both datasets.}
+\label{tab:concordance}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Study $|$ Contrast $|$ Layer} & \textbf{Shared} & \textbf{Spearman $\rho$} & \textbf{$p$-value} & \textbf{Both sig.} & \textbf{Same dir.} \\
+\midrule
+\texttt{OSD-193 $|$ Col0\_Root\_8d\_FLT\_vs\_GC $|$ RNA} & 5{,}231 & $+0.347$ & $4.4\times 10^{-148}$ & 160 & 75.0\% \\
+\texttt{OSD-565 $|$ ROOT\_clino4min\_vs\_static $|$ RNA} & 5{,}221 & $+0.316$ & $2.3\times 10^{-121}$ & 90 & 88.9\% \\
+\texttt{CRA028515 $|$ ROOT\_clino3D\_vs\_1g $|$ RNA} & 5{,}200 & $+0.316$ & $6.4\times 10^{-121}$ & 1{,}438 & 73.6\% \\
+\texttt{CRA028542 $|$ ROOT\_clino3D\_vs\_1g $|$ RIBO} & 5{,}200 & $+0.089$ & $1.1\times 10^{-10}$ & 265 & 59.6\% \\
+\texttt{OSD-251 $|$ FLT\_uG\_vs\_FLT\_1G $|$ RNA} & 5{,}217 & $+0.080$ & $8.0\times 10^{-9}$ & 3 & 0.0\% \\
+\texttt{OSD-565 $|$ LEAF\_clino4min\_vs\_static $|$ RNA} & 5{,}221 & $-0.044$ & $1.6\times 10^{-3}$ & 125 & 57.6\% \\
+\texttt{OSD-120 $|$ CARA\_Col0\_Light\_FLT\_vs\_GC $|$ RNA} & 5{,}225 & $+0.010$ & $0.479$ & 92 & 40.2\% \\
+\texttt{OSD-120 $|$ CARA\_Col0\_Dark\_FLT\_vs\_GC $|$ RNA} & 5{,}225 & $-0.235$ & $2.2\times 10^{-66}$ & 18 & 38.9\% \\
+\midrule
+\texttt{DRA013338 $|$ pooled\_SMG0h\_vs\_1g $|$ RNA} & 998 & $-0.205$ & $6.3\times 10^{-11}$ & 376 & 30.6\% \\
+\texttt{DRA013338 $|$ pooled\_SMG0.5h\_vs\_1g $|$ RNA} & 998 & $-0.175$ & $2.4\times 10^{-8}$ & 402 & 29.9\% \\
+\texttt{DRA013338 $|$ pooled\_SMG1.5h\_vs\_1g $|$ RNA} & 998 & $+0.076$ & $1.7\times 10^{-2}$ & 232 & 52.6\% \\
+\texttt{DRA013338 $|$ pooled\_SMG3h\_vs\_1g $|$ RNA} & 998 & $+0.159$ & $4.6\times 10^{-7}$ & 219 & 67.1\% \\
+\texttt{DRA013338 $|$ qsor1\_NIL\_SMG3h\_vs\_1g $|$ RNA} & 998 & $+0.204$ & $8.5\times 10^{-11}$ & 109 & 76.1\% \\
+\texttt{DRA013338 $|$ Sasanishiki\_SMG3h\_vs\_1g $|$ RNA} & 998 & $+0.062$ & $0.052$ & 105 & 59.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.95\textwidth]{../figures/meta/bulk_vs_scrnaseq_spearman.pdf}
+  \caption{\textbf{Spearman $\log_2\text{FC}$ correlation between standardized bulk altered-gravity contrasts and \texttt{CRA032965} global \texttt{3D vs.\ CK} scRNA-seq DEGs.} Root clinostat and ISS root contrasts cluster positively ($\rho = +0.316$ to $+0.347$), leaf controls sit near zero, and rice \texttt{DRA013338} flips monotonically from negative (\texttt{0\,h}) to positive (\texttt{3\,h}) during $1g$ recovery.}
+  \label{fig:spearman}
+\end{figure}
+
+\subsection*{Single-cell localization: QC, LRC, and atrichoblast niche enrichment}
+In \texttt{CRA032965} (13{,}696 control cells; 13{,}957 SMG cells), 3D clinorotation substantially shifted root-tip composition: LRC expanded from 19.7\% to 32.8\%, atrichoblasts from 8.3\% to 16.9\%, and columella from 3.0\% to 7.6\%, while trichoblasts declined sharply from 19.5\% to 3.8\%. Projecting the cross-species conserved meta-signature (Up = 20 genes, Down = 34 genes with $|\overline{\log_2\text{FC}}| \ge 0.50$) onto single cells showed its strongest induction inside the root-cap/stem-cell signaling niche (Figure~\ref{fig:modules}):
+\begin{itemize}[nosep]
+  \item \textbf{\texttt{Conserved\_RPM\_Up1}:} Highest positive shifts in \textbf{QC} ($\Delta = +0.110$, $p_{\text{adj}} < 10^{-300}$), \textbf{LRC} ($+0.080$, $p_{\text{adj}} < 10^{-300}$), and \textbf{Atrichoblast} ($+0.078$, $p_{\text{adj}} < 10^{-300}$), contrasted with negative shifts in \textbf{Vascular} ($-0.038$) and \textbf{Pericycle} ($-0.026$).
+  \item \textbf{\texttt{Conserved\_RPM\_Down1}:} Strongest repression in \textbf{QC} ($\Delta = -0.049$, $p_{\text{adj}} = 3.4\times 10^{-27}$), \textbf{Trichoblast} ($-0.031$, $p_{\text{adj}} = 3.8\times 10^{-45}$), \textbf{Atrichoblast} ($-0.027$, $p_{\text{adj}} = 3.1\times 10^{-97}$), and \textbf{LRC} ($-0.017$, $p_{\text{adj}} = 6.5\times 10^{-116}$).
+\end{itemize}
+Independently, cell-type-level Spearman correlations against \texttt{CRA028515} RNA-seq peaked in the exact same niche: \textbf{QC} ($\rho = +0.321$), \textbf{LRC} ($\rho = +0.304$), and \textbf{Atrichoblast} ($\rho = +0.280$), versus \textbf{Trichoblast} ($\rho = -0.021$) and \textbf{Columella} ($\rho = +0.015$).
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.88\textwidth]{../figures/meta/module_scores_by_celltype.pdf}
+  \caption{\textbf{Mean module score shifts ($\Delta = \text{Col\_3D} - \text{Col\_CK}$) of cross-species conserved altered-gravity signatures across the nine \texttt{CRA032965} root-tip cell types.} Up-regulated meta-genes peak in QC, LRC, and atrichoblasts, matching the cell types with highest bulk-to-single-cell LFC concordance.}
+  \label{fig:modules}
+\end{figure}
+
+\section*{Discussion}
+Three practical and biological conclusions emerge from this cross-species, multi-omic synthesis. First, \textbf{post-clinorotation sampling timing is a primary driver of apparent disagreement across studies}: the monotonic sign flip in rice \texttt{DRA013338} (\texttt{0\,h} $\rho = -0.205 \rightarrow$ \texttt{3\,h} $\rho = +0.159$) indicates that snapshots captured immediately off a clinostat can appear inverted relative to steady-state or protoplasted/recovered single-cell root-tip profiles, directly motivating strict time-to-freeze logging ($<2$~min) and matched recovery time points in future spaceflight and RPM experiments. Notably, \textit{qsor1}-NIL---which alters root growth angle via \textit{qSOR1}---showed a stronger \texttt{3\,h} positive alignment ($\rho = +0.204$, 76.1\%) than \textit{Sasanishiki} ($\rho = +0.062$, 59.0\%), consistent with genotype-dependent gravitropic recovery dynamics.
+
+Second, \textbf{altered-gravity remodeling is spatially focused in the root cap and epidermal/stem-cell niche}. Across both module scoring and per-cell-type correlation, QC, LRC, and atrichoblasts carry the strongest conserved response, while trichoblasts undergo pronounced depletion (19.5\% $\rightarrow$ 3.8\%) and divergent expression. Third, \textbf{comparing total mRNA and ribosome footprints reveals substantial translational buffering} (\texttt{CRA028542} $\rho = +0.089$ vs.\ \texttt{CRA028515} $\rho = +0.316$), explaining why strong clock (\textit{CCA1}, \textit{RVE1}) and cell-wall (\textit{XTH31}) transcriptional shifts do not translate one-to-one into acute changes in ribosome occupancy.
+
+\subsection*{Limitations}
+Several transparent caveats govern interpretation: (i) \texttt{DRA013338} was quantified using native \texttt{STAR GeneCounts} rather than \texttt{RSEM}, and cross-species comparisons are restricted to 4{,}554 strict 1:1 Ensembl Compara orthologs; (ii) \texttt{CRA028515}/\texttt{CRA028542} statistics currently derive from the authors' genome-wide supplementary tables (\texttt{author\_supplement}) pending raw FASTQ reprocessing from NGDC GSA; and (iii) protoplasting during scRNA-seq introduces mechanical/stress recovery time that may partially explain why \texttt{CRA032965} aligns more closely with \texttt{DRA013338} at \texttt{3\,h} than at \texttt{0\,h}.
+
+\section*{Data and code availability}
+All pipeline scripts, configurations (\texttt{integration/config/studies\_manifest.tsv}), frozen Ensembl Compara 112 ortholog tables (\texttt{integration/resources/}), standardized contrasts (\texttt{integration/results/standardized/}), meta-analysis and scRNA-seq scoring outputs (\texttt{integration/results/}), and \texttt{DRA013338\_multiqc.html} are archived inside the \texttt{RPM\_omics} repository with SHA-256 verification (\texttt{MANIFEST.sha256}), \texttt{CITATION.cff}, and \texttt{.zenodo.json} ready for Zenodo deposition.
+
+\section*{Competing interests}
+R.J.B.\ is the founder of Collaborative Science Environment (CoSE), which develops the SciSpinner RPM hardware platform.
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\end{document}

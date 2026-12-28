@@ -48,6 +48,21 @@ const FIGURES = [
     src: "assets/fig9_redox_decoder_root_response.png",
     title: "Figure 9. Redox_decoder CVAE Analysis: Orbital Flight vs. Clinostats",
     caption: "CARA (OSD-120) hits 2.9x ground redox reconstruction error; true flight contrasts rank top-4; APX2 flips 7.4 log2FC between CARA Dark (+4.8) and Light (-2.6); top-500 redox genes remain positive across 8/9 CRA032965 lineages."
+  },
+  {
+    src: "assets/fig10_dra013338_pca.png",
+    title: "Figure 10. DRA013338 Rice Root-Tip PCA (VST, 25 Reprocessed Runs)",
+    caption: "All 25 paired-end Oryza sativa runs (87.8–94.3% uniquely mapped to IRGSP-1.0) separate cleanly by genotype (qsor1-NIL vs. Sasanishiki) and post-microgravity recovery time point (1g, 0h, 0.5h, 1.5h, 3h)."
+  },
+  {
+    src: "assets/fig11_cross_species_spearman.png",
+    title: "Figure 11. Cross-Species Bulk vs. CRA032965 scRNA-seq Concordance",
+    caption: "Spearman LFC correlation of all 20 standardized contrasts vs. CRA032965 global 3D vs. CK DEGs: OSD-193 (+0.347), OSD-565 root (+0.316), CRA028515 (+0.316), leaf negative control (-0.044), and monotonic rice 0h (-0.205) to 3h (+0.159 / +0.204) recovery flip."
+  },
+  {
+    src: "assets/fig12_cross_species_module_scores.png",
+    title: "Figure 12. Conserved Meta-Signature Shifts Across Root Cell Types",
+    caption: "AddModuleScore shifts (Col_3D - Col_CK) of the 127-gene conserved cross-species signature peak in QC (+0.110), LRC (+0.080), and Atrichoblast (+0.078)."
   }
 ];
 
@@ -260,6 +275,33 @@ function renderRedoxTable(rows) {
   }
 }
 
+function renderMetaGenesTable(rows) {
+  const tbody = document.querySelector("#metagenes-table tbody");
+  if (!tbody || !Array.isArray(rows)) return;
+  tbody.innerHTML = "";
+  const fmtSci = (v) => (v === null || v === undefined || Number.isNaN(v)) ? "—" : (v < 0.001 ? Number(v).toExponential(2) : Number(v).toFixed(3));
+  for (const r of rows) {
+    const tr = document.createElement("tr");
+    const cells = [
+      { tag: "th", label: "TAIR ID", text: r.gene_id },
+      { tag: "td", label: "Symbol", text: r.symbol },
+      { tag: "td", label: "k", text: String(r.k) },
+      { tag: "td", label: "Mean log2FC", text: (r.mean_log2FC >= 0 ? "+" : "") + fmtNum(r.mean_log2FC, 2) },
+      { tag: "td", label: "Stouffer Z", text: (r.stouffer_z >= 0 ? "+" : "") + fmtNum(r.stouffer_z, 2) },
+      { tag: "td", label: "BH padj", text: fmtSci(r.stouffer_padj) },
+      { tag: "td", label: "Ribo log2FC", text: r.ribo_log2FC === null ? "—" : (r.ribo_log2FC >= 0 ? "+" : "") + fmtNum(r.ribo_log2FC, 2) },
+      { tag: "td", label: "Ribo padj", text: fmtSci(r.ribo_padj) }
+    ];
+    for (const c of cells) {
+      const el = document.createElement(c.tag);
+      el.textContent = c.text;
+      if (c.tag === "td") el.setAttribute("data-label", c.label);
+      tr.appendChild(el);
+    }
+    tbody.appendChild(tr);
+  }
+}
+
 async function init() {
   renderFigures();
   const res = await fetch("data/summary_metrics.json");
@@ -271,6 +313,9 @@ async function init() {
   }
   if (data.redox_decoder && data.redox_decoder.summary) {
     renderRedoxTable(data.redox_decoder.summary);
+  }
+  if (data.cross_species_meta && data.cross_species_meta.meta_analysis) {
+    renderMetaGenesTable(data.cross_species_meta.meta_analysis.top_meta_genes);
   }
 
   document.getElementById("ps-platform-filter").addEventListener("change", () => renderPhysioTable(data.physiospace_summary));

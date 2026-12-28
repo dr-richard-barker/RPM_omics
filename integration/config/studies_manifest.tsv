@@ -1,5 +1,5 @@
 study_id	repository	accession	species	tissue	gravity_platform	assay_type	reference_genome	status	citation_doi
-DRA013338	DDBJ/ENA	DRA013338	Oryza sativa	root_tip	3D_clinostat_plus_fGS	bulk_RNAseq	IRGSP-1.0	pipeline_ready_25_runs	10.3389/fpls.2023.1193042
+DRA013338	DDBJ/ENA	DRA013338	Oryza sativa	root_tip	3D_clinostat_plus_fGS	bulk_RNAseq	IRGSP-1.0	completed_25_runs_deseq2_orthologs	10.3389/fpls.2023.1193042
 CRA028515	NGDC_GSA	CRA028515	Arabidopsis thaliana	seedling_root	3D_clinostat	bulk_RNAseq	TAIR10	harmonized_author_supplement	10.1038/s42003-026-09991-3
 CRA028542	NGDC_GSA	CRA028542	Arabidopsis thaliana	seedling_root	3D_clinostat	Ribo_seq	TAIR10	harmonized_author_supplement	10.1038/s42003-026-09991-3
 CRA032965	NGDC_GSA	CRA032965	Arabidopsis thaliana	root_tip	3D_clinostat	scRNAseq	TAIR10	completed_integrated_rds	10.1016/j.xplc.2026.00000

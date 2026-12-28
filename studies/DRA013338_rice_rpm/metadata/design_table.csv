@@ -1,0 +1,26 @@
+run_accession,sample_title,genotype,timepoint,replicate,group
+DRR337916,"qsor1-NIL, non-microgravity treatment, replicate 1",qsor1_NIL,1g,1,qsor1_NIL_1g
+DRR337917,"qsor1-NIL, non-microgravity treatment, replicate 2",qsor1_NIL,1g,2,qsor1_NIL_1g
+DRR337918,"qsor1-NIL, non-microgravity treatment, replicate 3",qsor1_NIL,1g,3,qsor1_NIL_1g
+DRR337919,"qsor1-NIL, 0 h after microgravity treatment, replicate 1",qsor1_NIL,SMG0h,1,qsor1_NIL_SMG0h
+DRR337920,"qsor1-NIL, 0 h after microgravity treatment, replicate 2",qsor1_NIL,SMG0h,2,qsor1_NIL_SMG0h
+DRR337921,"qsor1-NIL, 0 h after microgravity treatment, replicate 3",qsor1_NIL,SMG0h,3,qsor1_NIL_SMG0h
+DRR337922,"qsor1-NIL, 0.5 h after microgravity treatment, replicate 1",qsor1_NIL,SMG0.5h,1,qsor1_NIL_SMG0.5h
+DRR337923,"qsor1-NIL, 0.5 h after microgravity treatment, replicate 2",qsor1_NIL,SMG0.5h,2,qsor1_NIL_SMG0.5h
+DRR337924,"qsor1-NIL, 0.5 h after microgravity treatment, replicate 3",qsor1_NIL,SMG0.5h,3,qsor1_NIL_SMG0.5h
+DRR337925,"qsor1-NIL, 1.5 h after microgravity treatment, replicate 1",qsor1_NIL,SMG1.5h,1,qsor1_NIL_SMG1.5h
+DRR337926,"qsor1-NIL, 1.5 h after microgravity treatment, replicate 2",qsor1_NIL,SMG1.5h,2,qsor1_NIL_SMG1.5h
+DRR337927,"qsor1-NIL, 1.5 h after microgravity treatment, replicate 3",qsor1_NIL,SMG1.5h,3,qsor1_NIL_SMG1.5h
+DRR337928,"qsor1-NIL, 3 h after microgravity treatment, replicate 1",qsor1_NIL,SMG3h,1,qsor1_NIL_SMG3h
+DRR337929,"qsor1-NIL, 3 h after microgravity treatment, replicate 2",qsor1_NIL,SMG3h,2,qsor1_NIL_SMG3h
+DRR337930,"qsor1-NIL, 3 h after microgravity treatment, replicate 3",qsor1_NIL,SMG3h,3,qsor1_NIL_SMG3h
+DRR337931,"Sasanishiki, non-microgravity treatment, replicate 1",Sasanishiki,1g,1,Sasanishiki_1g
+DRR337932,"Sasanishiki, non-microgravity treatment, replicate 2",Sasanishiki,1g,2,Sasanishiki_1g
+DRR337933,"Sasanishiki, 0 h after microgravity treatment, replicate 1",Sasanishiki,SMG0h,1,Sasanishiki_SMG0h
+DRR337934,"Sasanishiki, 0 h after microgravity treatment, replicate 2",Sasanishiki,SMG0h,2,Sasanishiki_SMG0h
+DRR337935,"Sasanishiki, 0.5 h after microgravity treatment, replicate 1",Sasanishiki,SMG0.5h,1,Sasanishiki_SMG0.5h
+DRR337936,"Sasanishiki, 0.5 h after microgravity treatment, replicate 2",Sasanishiki,SMG0.5h,2,Sasanishiki_SMG0.5h
+DRR337937,"Sasanishiki, 1.5 h after microgravity treatment, replicate 1",Sasanishiki,SMG1.5h,1,Sasanishiki_SMG1.5h
+DRR337938,"Sasanishiki, 1.5 h after microgravity treatment, replicate 2",Sasanishiki,SMG1.5h,2,Sasanishiki_SMG1.5h
+DRR337939,"Sasanishiki, 3 h after microgravity treatment, replicate 1",Sasanishiki,SMG3h,1,Sasanishiki_SMG3h
+DRR337940,"Sasanishiki, 3 h after microgravity treatment, replicate 2",Sasanishiki,SMG3h,2,Sasanishiki_SMG3h
