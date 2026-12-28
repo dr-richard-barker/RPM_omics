@@ -68,6 +68,11 @@ const FIGURES = [
     src: "assets/fig13_npj_synthesis_kinetics_buffering.png",
     title: "Figure 13. Rice 0h -> 3h Recovery Flip & Translational Buffering (npj Microgravity)",
     caption: "Panel A: Monotonic Spearman rho flip of rice DRA013338 (pooled, qsor1-NIL, Sasanishiki) vs. CRA032965 across 0-3h recovery. Panel B: CRA028515 RNA vs. CRA028542 Ribo-seq showing buffered clock/wall genes (CCA1, RVE1, XTH31) and amplified targets (AT2G25735, AT1G50740)."
+  },
+  {
+    src: "assets/graphical_abstract_npj.png",
+    title: "Graphical Abstract. Tissue-Specific Multi-Scale Root Model (npj Microgravity)",
+    caption: "Integrative model linking 1g, RPM/clinostat, and ISS regimes to root-tip niche adaptation (QC, LRC, Atrichoblast, Columella PIN3/7), rice 0h->3h recovery (qsor1-NIL), conserved 127-gene core, ribosome buffering, and BLSS space agronomy."
   }
 ];
 
