@@ -1,0 +1,241 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{enumitem}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+\title{\textbf{Multi-scale molecular, cellular, and physical adaptation of plant roots to simulated and orbital microgravity}}
+
+\author{
+  Richard J. Barker$^{1,*}$ (ORCID: 0000-0001-5681-9857), [Co-authors]$^{1}$\\
+  \small $^{1}$Purdue University / Collaborative Science Environment (CoSE), West Lafayette, IN, USA\\
+  \small $^{*}$Correspondence: \texttt{[insert corresponding email]}
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Plant survival and productivity beyond Earth require understanding how roots remodel their physiology when directional gravity is removed. Yet ground-based microgravity analogues---2D/3D clinostats and Random Positioning Machines (RPMs)---frequently yield seemingly contradictory transcriptional profiles compared with orbital spaceflight. Here we integrate bulk RNA-seq, ribosome profiling (Ribo-seq), single-cell RNA-seq (27{,}653 \textit{Arabidopsis} root-tip cells), calibrated morphometrics, and NASA Open Science Data Repository (OSDR) flight datasets across \textit{Arabidopsis thaliana} and \textit{Oryza sativa} to resolve how plant roots adapt across molecular, cellular, and physical scales. We uncover a conserved 127-gene monocot-to-eudicot root core uniting circadian oscillator suppression (\textit{CIR1}/\textit{RVE2}, \textit{CCA1}, \textit{RVE1}), cell-wall remodeling (\textit{XTH31}), post-transcriptional regulation (\textit{GRP7}, \textit{ECT8}), and chaperone priming (\textit{HSP70-9}), while Ribo-seq reveals pervasive translational buffering of acute clock and cell-wall mRNA swings. Single-cell projection localizes this conserved response to the quiescent center (QC), lateral root cap (LRC), and atrichoblasts, partitions 75--83\% of bulk changes to cell-intrinsic reprogramming versus 17--25\% to lineage expansion, and confirms columella \textit{PIN3}/\textit{PIN7} repression driving directional loss without radial root swelling. Crucially, reprocessed rice root time-series data (\texttt{DRA013338}) reveal a monotonic transcriptional sign flip during post-clinorotation recovery (\texttt{0\,h} $\rho = -0.205$ to \texttt{3\,h} $\rho = +0.159$; \textit{qsor1}-NIL $+0.204$), while orbital flight imposes an additional light-gated redox load (\textit{APX2}, 2.9-fold reconstruction error). Together, these findings define rigorous design rules for ground analogues and highlight root-angle genetics (\textit{DRO1}/\textit{qSOR1}), directional lighting, and proteostasis/redox priming as priorities for space agronomy.
+\end{abstract}
+
+\section*{Introduction}
+Root systems anchor plants, forage for water and mineral nutrients, and integrate mechanical, hydraulic, and hormonal cues along the gravity vector \cite{barker2023meta,ferl2016auxin}. As space exploration transitions toward sustained lunar and Martian bioregenerative life support systems (BLSS), engineering crops that establish functional root architecture under fractional or orbital microgravity becomes an urgent agronomic priority. Because orbital experiments aboard the International Space Station (ISS) remain scarce and logistically constrained, plant space biologists rely heavily on ground-based microgravity analogues---principally 2D/3D clinostats and Random Positioning Machines (RPMs)---to continuously reorient samples and nullify the time-averaged gravity vector \cite{david2025light,rutter2020issop}.
+
+Despite decades of ground and flight transcriptomics, a persistent tension clouds interpretation: individual studies frequently disagree on the magnitude, direction, and biological meaning of microgravity-induced gene expression \cite{barker2023meta,shahbazi2024roottip,seo2024glare}. Five biological and physical confounders underlie much of this apparent discordance: (i) species and tissue dilution when whole seedlings are compared against microdissected root tips \cite{krishnamurthy2018zones}; (ii) post-rotation harvesting latency, during which $1g$ gravitropic re-adaptation rapidly reshapes transcripts \cite{kuya2023rice}; (iii) post-transcriptional buffering between total mRNA abundance and actively translating ribosomes \cite{zhang2026translational}; (iv) cell-type compositional shifts versus cell-intrinsic transcriptional reprogramming, compounded by protoplasting stress in single-cell workflows \cite{xu2026arabidopsis}; and (v) spaceflight-specific environmental physics---such as reduced convective gas exchange, boundary-layer hypoxia, and light-regime interactions---that clinostats do not replicate \cite{paul2017cara,david2025light}.
+
+Here, we synthesize multi-omic datasets spanning two evolutionary clades (\textit{Oryza sativa} and \textit{Arabidopsis thaliana}), four omic layers (bulk RNA-seq, Ribo-seq, scRNA-seq, and latent stress/redox decoding), and calibrated root phenomics across NASA OSDR (\texttt{OSD-120}, \texttt{OSD-193}, \texttt{OSD-208}, \texttt{OSD-251}, \texttt{OSD-565}, \texttt{OSD-121}) and recent clinostat atlases (\texttt{DRA013338}, \texttt{CRA028515}/\texttt{CRA028542}, \texttt{CRA032965}). Rather than treating discrepancies as noise, viewing these studies together reveals a coherent multi-scale biological model of how plant roots perceive, buffer, and physically adapt to altered gravity.
+
+\section*{Results}
+
+\subsection*{A conserved monocot-to-eudicot molecular core couples circadian decoupling, cell-wall relaxation, and proteostasis}
+To test whether simulated and orbital microgravity engage an evolutionarily conserved root program across monocots and eudicots, we harmonized 20 altered-gravity contrasts onto a common \textit{Arabidopsis} TAIR10 gene space using frozen Ensembl Plants release-59 Compara 112 orthologs (29{,}076 total pairs; 4{,}554 strict 1:1 pairs, of which 4{,}238 were expressed in rice \texttt{DRA013338}). Combining one representative root/seedling RNA contrast per independent study across rice 3D clinorotation (\texttt{DRA013338}), \textit{Arabidopsis} 3D clinorotation (\texttt{CRA028515}), 2D clinorotation (\texttt{OSD-565}), and ISS orbital flight (\texttt{OSD-120}, \texttt{OSD-193}, \texttt{OSD-251}) identified \textbf{127 concordant meta-genes} out of 26{,}998 tested in $\ge 2$ studies (signed Stouffer $\text{BH} < 0.05$, 100\% directional agreement, nominal $p < 0.05$ in $\ge 2$ studies; Table~\ref{tab:metagenes}).
+
+This conserved core points to four tightly coupled molecular axes:
+\begin{enumerate}[nosep]
+  \item \textbf{Circadian oscillator suppression:} Three core morning/evening MYB clock components---{\it CIR1}/{\it RVE2} ($Z = -8.61$, $p_{\text{adj}} = 3.38 \times 10^{-15}$), {\it CCA1} ($Z = -6.78$), and {\it RVE1} ($Z = -6.16$)---were consistently repressed across six independent contrasts. Because {\it RVE1} links the circadian clock directly to free auxin levels, clock dampening provides a molecular bridge between gravity-vector loss and downstream hormonal/growth rhythmicity.
+  \item \textbf{Cell-wall and expansion remodeling:} The xyloglucan endotransglucosylase/hydrolase {\it XTH31}/{\it XTR8} exhibited the largest negative mean shift ($\overline{\log_2\text{FC}} = -2.45$, $Z = -6.21$), paired with induction of the brassinosteroid/cell-expansion regulator {\it EXO} ($Z = +5.93$), consistent with active wall-loosening control during reorientation.
+  \item \textbf{Post-transcriptional RNA regulation:} The glycine-rich RNA-binding protein {\it GRP7}/{\it CCR2} ($Z = +6.92$) and the N$^6$-methyladenosine ($\text{m}^6\text{A}$) reader {\it ECT8} ($Z = -6.39$, detected across all 7 core contrasts) were strongly conserved, implicating RNA stability and epitranscriptomic turnover in microgravity adaptation.
+  \item \textbf{Proteostasis and chaperone priming:} Mitochondrial/heat-shock chaperone {\it HSP70-9}/{\it mtHsc70-1} was induced across all 7 core contrasts ($Z = +5.96$). Correspondingly, Gene Ontology Biological Process (GO BP) enrichment of concordant up-regulated meta-genes (8 significant terms) was led by \textit{protein folding} (GO:0006457, 14.0-fold, $p = 2.81 \times 10^{-5}$), \textit{L-arginine biosynthetic process} (87.5-fold, $p = 2.27 \times 10^{-4}$), \textit{formation of translation preinitiation complex} (72.9-fold, $p = 3.33 \times 10^{-4}$), and \textit{protein maturation} (8.1-fold, $p = 3.63 \times 10^{-4}$), reinforcing chaperone recruitment observed independently in rice \cite{kuya2023rice}.
+\end{enumerate}
+
+\begin{table}[h!]
+\centering
+\small
+\caption{\textbf{Top concordant monocot-to-eudicot altered-gravity root meta-genes and translational buffering.} Signed Stouffer $Z$ integrates independent root RNA contrasts ($k$ studies). Matched Ribo-seq $\log_2\text{FC}$ and FDR from \texttt{CRA028542} \cite{zhang2026translational} contrast transcriptional shifts against ribosome occupancy.}
+\label{tab:metagenes}
+\begin{tabular}{llrrrrrr}
+\toprule
+\textbf{TAIR ID} & \textbf{Symbol} & $k$ & \textbf{RNA $\overline{\log_2\text{FC}}$} & \textbf{Stouffer $Z$} & \textbf{BH $p_{\text{adj}}$} & \textbf{Ribo $\log_2\text{FC}$} & \textbf{Ribo $p_{\text{adj}}$} \\
+\midrule
+\texttt{AT5G37260} & \textit{CIR1}/\textit{RVE2} & 6 & $-1.05$ & $-8.61$ & $3.38\times 10^{-15}$ & $-0.42$ & $0.449$ \\
+\texttt{AT5G35940} & --- & 6 & $+1.09$ & $+7.73$ & $3.94\times 10^{-12}$ & $+0.59$ & $0.122$ \\
+\texttt{AT2G25735} & --- & 6 & $+1.02$ & $+7.71$ & $4.55\times 10^{-12}$ & $+1.42$ & $2.94\times 10^{-16}$ \\
+\texttt{AT4G18030} & --- & 7 & $+0.23$ & $+6.95$ & $8.61\times 10^{-10}$ & $+0.35$ & $0.075$ \\
+\texttt{AT2G21660} & \textit{GRP7}/\textit{CCR2} & 6 & $+0.52$ & $+6.92$ & $1.05\times 10^{-9}$ & $-0.10$ & $0.745$ \\
+\texttt{AT1G50740} & --- & 6 & $+0.31$ & $+6.91$ & $1.13\times 10^{-9}$ & $+0.74$ & $1.49\times 10^{-5}$ \\
+\texttt{AT5G15950} & \textit{SAMDC2} & 6 & $-1.15$ & $-6.90$ & $1.18\times 10^{-9}$ & $-0.66$ & $0.611$ \\
+\texttt{AT2G46830} & \textit{CCA1} & 6 & $-1.74$ & $-6.78$ & $2.47\times 10^{-9}$ & $0.00$ & $0.985$ \\
+\texttt{AT1G79270} & \textit{ECT8} & 7 & $-0.37$ & $-6.39$ & $2.79\times 10^{-8}$ & $+0.09$ & $0.896$ \\
+\texttt{AT3G44990} & \textit{XTH31}/\textit{XTR8} & 6 & $-2.45$ & $-6.21$ & $8.12\times 10^{-8}$ & $-0.25$ & $0.476$ \\
+\texttt{AT5G17300} & \textit{RVE1} & 6 & $-1.12$ & $-6.16$ & $1.10\times 10^{-7}$ & $+0.04$ & $0.982$ \\
+\texttt{AT4G37910} & \textit{HSP70-9} & 7 & $+0.24$ & $+5.96$ & $3.39\times 10^{-7}$ & $+0.23$ & $0.262$ \\
+\texttt{AT4G08950} & \textit{EXO} & 6 & $+0.42$ & $+5.93$ & $4.01\times 10^{-7}$ & $+0.38$ & $0.338$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Ribosome profiling reveals pervasive translational buffering of microgravity-induced mRNA swings}
+A central question for space agronomy is whether transcriptional shifts measured by standard RNA-seq actually reach the proteome. Integrating paired RNA-seq (\texttt{CRA028515}) and Ribo-seq (\texttt{CRA028542}) from \textit{Arabidopsis} seedling roots under 3D clinorotation \cite{zhang2026translational} showed that 83.1\% of the genome (22{,}957/27{,}628 genes, Class~E) remained unchanged at both layers, and only 845 genes were coordinately regulated (Class~C: 667 up/up; Class~I: 178 down/down). Far more genes were regulated exclusively at the mRNA level (Classes~B/H: 960 up, 536 down), exclusively at the ribosome-footprint level (Classes~D/F: 802 up, 1{,}204 down), or in opposite directions (Classes~A/G: 158 up/down, 166 down/up).
+
+Comparing our 127 conserved RNA meta-genes against \texttt{CRA028542} Ribo-seq exposed striking \textbf{translational buffering} (Figure~\ref{fig:synthesis}B; Table~\ref{tab:metagenes}). Strongly repressed mRNAs such as {\it CCA1} ($\overline{\log_2\text{FC}} = -1.74$ RNA vs.\ $0.00$ Ribo, $p_{\text{adj}} = 0.985$), {\it RVE1} ($-1.12$ vs.\ $+0.04$), {\it CIR1}/{\it RVE2} ($-1.05$ vs.\ $-0.42$, $p_{\text{adj}} = 0.449$), and {\it XTH31} ($-2.45$ vs.\ $-0.25$) showed muted or absent changes in ribosome occupancy, as did {\it GRP7} ($+0.52$ vs.\ $-0.10$) and {\it ECT8} ($-0.37$ vs.\ $+0.09$). Conversely, a selective subset---including \texttt{AT2G25735} ($+1.02$ RNA, $+1.42$ Ribo, $p_{\text{adj}} = 2.94 \times 10^{-16}$) and \texttt{AT1G50740} ($+0.31$ RNA, $+0.74$ Ribo, $p_{\text{adj}} = 1.49 \times 10^{-5}$)---was translationally amplified. Globally, concordance with \texttt{CRA032965} scRNA-seq dropped from $\rho = +0.316$ (73.6\% same-direction DEGs) in \texttt{CRA028515} RNA-seq to $\rho = +0.089$ (59.6\%) in \texttt{CRA028542} Ribo-seq, demonstrating that roots buffer acute transcriptional noise at translation while prioritizing specific stress-response proteins.
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig_synthesis_kinetics_and_buffering.pdf}
+  \caption{\textbf{Post-clinorotation recovery kinetics in rice and translational buffering in \textit{Arabidopsis}.} \textbf{a}, Spearman $\log_2\text{FC}$ correlation of reprocessed rice root-tip transcriptomes (\texttt{DRA013338}; 998 strict 1:1 orthologs shared with \texttt{CRA032965}) across 0, 0.5, 1.5, and 3.0~h of $1g$ recovery after 3D clinorotation, shown for the pooled additive model, \textit{qsor1}-NIL, and parent \textit{Sasanishiki}. Dashed lines mark intact \textit{Arabidopsis} ISS root (\texttt{OSD-193}), clinostat root (\texttt{OSD-565}, \texttt{CRA028515}), and leaf negative control (\texttt{OSD-565} leaf). \textbf{b}, Genome-wide RNA-seq (\texttt{CRA028515}) versus Ribo-seq (\texttt{CRA028542}) $\log_2\text{FC}$ under 3D clinorotation highlighting the 127 conserved meta-genes (orange); clock and cell-wall transcripts (\textit{CCA1}, \textit{RVE1}, \textit{XTH31}) sit near the horizontal zero-Ribo axis (buffered), whereas \texttt{AT2G25735} and \texttt{AT1G50740} lie above the $1{:}1$ diagonal (amplified).}
+  \label{fig:synthesis}
+\end{figure}
+
+\subsection*{Root-cap and stem-cell niche localization separates compositional plasticity from cell-intrinsic adaptation}
+Projecting bulk altered-gravity signatures onto the reprocessed \texttt{CRA032965} \textit{Arabidopsis} root-tip scRNA-seq atlas (27{,}653 QC-filtered cells across nine lineages \cite{xu2026arabidopsis}; Figure~\ref{fig:atlas}) revealed that microgravity adaptation is spatially concentrated rather than uniform across the root. Under 3D clinorotation, distal and epidermal lineages expanded sharply---lateral root cap (LRC: $19.72\% \rightarrow 32.78\%$), atrichoblasts ($8.34\% \rightarrow 16.87\%$), and columella ($3.03\% \rightarrow 7.57\%$)---while trichoblasts contracted fivefold ($19.48\% \rightarrow 3.84\%$).
+
+Both module scoring of the conserved cross-species core (Up = 20 genes, Down = 34 genes with $|\overline{\log_2\text{FC}}| \ge 0.50$) and independent cell-type-level Spearman correlations against \texttt{CRA028515} converged on the same signaling niche (Figure~\ref{fig:niche}a):
+\begin{itemize}[nosep]
+  \item \textbf{Quiescent center (QC), LRC, and atrichoblasts} showed the strongest positive induction of \texttt{Conserved\_RPM\_Up1} ($\Delta = +0.110$, $+0.080$, and $+0.078$, respectively; all $p_{\text{adj}} < 10^{-300}$) and the highest cell-type LFC correlations with bulk \texttt{CRA028515} ($\rho = +0.321$, $+0.304$, and $+0.280$).
+  \item \textbf{Trichoblasts and vascular/pericycle lineages} showed inverted or repressed scores (\texttt{Conserved\_RPM\_Down1} $\Delta = -0.031$ in trichoblasts, $p_{\text{adj}} = 3.8 \times 10^{-45}$; \texttt{Conserved\_RPM\_Up1} $\Delta = -0.038$ in vascular and $-0.026$ in pericycle; \texttt{CRA028515} trichoblast $\rho = -0.021$).
+\end{itemize}
+
+Counterfactual pseudobulk partitioning (validated anatomically on \texttt{OSD-208} microdissected root zones \cite{krishnamurthy2018zones}, where NNLS deconvolution recovered distal tip exclusively in 0.5~mm Zone~I at $10.5\%$ vs.\ $0.0\%$ in Zone~II) demonstrated that compositional remodeling explains \textbf{16.7\%--25.0\%} of concordant bulk DEGs (\texttt{CRA028515}: $17.5\%$; \texttt{OSD-565} root: $16.7\%$; \texttt{OSD-193}: $25.0\%$), leaving \textbf{75\%--83\%} driven by genuine cell-intrinsic transcriptional reprogramming. Within the gravity-sensing columella, \texttt{CRA032965} directly corroborated bulk \texttt{OSD-120} CARA Col-0 Dark repression of the auxin efflux carriers {\it PIN3} and {\it PIN7} (linear fold-change parameter $\texttt{pin37} = 0.52$ in single-cell columella vs.\ $0.59$ in bulk CARA; {\it PIN7} $\log_2\text{FC} = -1.63$) \cite{kleinevehn2010pin3,barker2026cara_awg}.
+
+At the same time, cross-platform auditing resolved a major technical discrepancy: {\it HSP17} small heat-shock chaperones and core hypoxia genes ({\it ADH1}, {\it PDC1}, {\it SUS1}) were strongly \emph{down-regulated} in \texttt{Col\_3D} protoplasts ($-1.87$ to $-2.50~\log_2\text{FC}$), opposite to intact snap-frozen CARA spaceflight root tips \cite{shahbazi2024roottip,seo2024glare} (Figure~\ref{fig:niche}b), and \texttt{AT\_Stress\_Space} decoding \cite{esfahani2021physiospace} registered negative \textit{Wounding}, \textit{Osmotic}, and \textit{Hypoxia} scores in protoplasted cells relative to positive scores in intact flight roots. Thus, enzymatic protoplasting masks acute stress/chaperone polarity even while preserving cell-type identity and auxin-carrier trends.
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.95\textwidth]{../docs/assets/fig1_atlas_and_markers.png}
+  \caption{\textbf{Integrated \texttt{CRA032965} \textit{Arabidopsis} root-tip single-cell atlas (27{,}653 cells, nine annotated lineages).} UMAP projection split by \texttt{Col\_CK} ($1g$ control, 13{,}696 cells) and \texttt{Col\_3D} (3D clinostat, 13{,}957 cells) alongside canonical root-lineage marker specificity.}
+  \label{fig:atlas}
+\end{figure}
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.49\textwidth]{../docs/assets/fig12_cross_species_module_scores.png}
+  \hfill
+  \includegraphics[width=0.49\textwidth]{../docs/assets/fig3_hsp17_yuc_protoplasting_audit.png}
+  \caption{\textbf{Root-cap/QC niche enrichment and protoplasting polarity audit.} \textbf{a}, Mean module score shifts ($\Delta = \text{Col\_3D} - \text{Col\_CK}$) of the cross-species conserved signature across all nine \texttt{CRA032965} cell types, peaking in QC, LRC, and atrichoblasts. \textbf{b}, Cross-platform polarity comparison showing opposite signs for {\it HSP17} and hypoxia transcripts between protoplasted single cells and intact snap-frozen CARA (\texttt{OSD-120}) spaceflight root tips.}
+  \label{fig:niche}
+\end{figure}
+
+\subsection*{Post-clinorotation kinetics drive a monotonic transcriptional sign flip modulated by root-angle genetics}
+Reprocessing all 25 paired-end runs of rice root-tip RNA-seq (\texttt{DRA013338}; 87.82--94.31\% uniquely mapped to \texttt{IRGSP-1.0}; 24{,}381 genes tested) revealed a rapid relaxation trajectory upon return to $1g$: pooled DEGs declined monotonically from \textbf{8{,}147} at \texttt{SMG0h} (1{,}565 mapped 1:1 to \textit{Arabidopsis}) and \textbf{7{,}875} at \texttt{SMG0.5h} (1{,}603 1:1) to \textbf{4{,}363} at \texttt{SMG1.5h} (947 1:1) and \textbf{3{,}678} at \texttt{SMG3h} (841 1:1).
+
+When each rice time point was compared against \texttt{CRA032965} global \texttt{3D vs.\ CK} DEGs across 998 shared 1:1 orthologs, we observed a striking \textbf{monotonic sign flip} (Figure~\ref{fig:synthesis}a, Table~\ref{tab:concordance}). Immediately after stopping the 3D clinostat (\texttt{SMG0h}), rice orthologs were \emph{anti-correlated} with \texttt{CRA032965} ($\rho = -0.205$, $p = 6.3 \times 10^{-11}$, $30.6\%$ same-direction DEGs). Correlation remained negative at \texttt{SMG0.5h} ($\rho = -0.175$), crossed zero at \texttt{SMG1.5h} ($\rho = +0.076$, $52.6\%$), and became strongly \emph{positive} by \texttt{SMG3h} ($\rho = +0.159$, $p = 4.6 \times 10^{-7}$, $67.1\%$ same-direction). Crucially, the root-angle near-isogenic line \textit{qsor1}-NIL---which carries a functional {\it qSOR1} ({\it DRO1}-family) allele altering root growth angle \cite{kitomi2020qsor1,uga2013dro1}---reached \textbf{$\rho = +0.204$ ($76.1\%$ same-direction DEGs)} at \texttt{3\,h}, outperforming its recurrent parent \textit{Sasanishiki} ($\rho = +0.062$, $59.0\%$). Because scRNA-seq protoplasting introduces $\sim 1$--$2$~h of enzymatic digestion and handling, \texttt{CRA032965} aligns more closely with the \texttt{1.5--3\,h} post-clinorotation state than with instantaneous \texttt{0\,h} fixation.
+
+\begin{table}[h!]
+\centering
+\small
+\caption{\textbf{Cross-study Spearman $\log_2\text{FC}$ concordance against \texttt{CRA032965} scRNA-seq global \texttt{3D vs.\ CK} DEGs.} Same-direction percentage is computed among genes significant in both datasets.}
+\label{tab:concordance}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Study $|$ Contrast $|$ Layer} & \textbf{Shared} & \textbf{Spearman $\rho$} & \textbf{$p$-value} & \textbf{Both sig.} & \textbf{Same dir.} \\
+\midrule
+\texttt{OSD-193 $|$ Col0\_Root\_8d\_FLT\_vs\_GC $|$ RNA} & 5{,}231 & $+0.347$ & $4.4\times 10^{-148}$ & 160 & 75.0\% \\
+\texttt{OSD-565 $|$ ROOT\_clino4min\_vs\_static $|$ RNA} & 5{,}221 & $+0.316$ & $2.3\times 10^{-121}$ & 90 & 88.9\% \\
+\texttt{CRA028515 $|$ ROOT\_clino3D\_vs\_1g $|$ RNA} & 5{,}200 & $+0.316$ & $6.4\times 10^{-121}$ & 1{,}438 & 73.6\% \\
+\texttt{CRA028542 $|$ ROOT\_clino3D\_vs\_1g $|$ RIBO} & 5{,}200 & $+0.089$ & $1.1\times 10^{-10}$ & 265 & 59.6\% \\
+\texttt{OSD-251 $|$ FLT\_uG\_vs\_FLT\_1G $|$ RNA} & 5{,}217 & $+0.080$ & $8.0\times 10^{-9}$ & 3 & 0.0\% \\
+\texttt{OSD-565 $|$ LEAF\_clino4min\_vs\_static $|$ RNA} & 5{,}221 & $-0.044$ & $1.6\times 10^{-3}$ & 125 & 57.6\% \\
+\texttt{OSD-120 $|$ CARA\_Col0\_Light\_FLT\_vs\_GC $|$ RNA} & 5{,}225 & $+0.010$ & $0.479$ & 92 & 40.2\% \\
+\texttt{OSD-120 $|$ CARA\_Col0\_Dark\_FLT\_vs\_GC $|$ RNA} & 5{,}225 & $-0.235$ & $2.2\times 10^{-66}$ & 18 & 38.9\% \\
+\midrule
+\texttt{DRA013338 $|$ pooled\_SMG0h\_vs\_1g $|$ RNA} & 998 & $-0.205$ & $6.3\times 10^{-11}$ & 376 & 30.6\% \\
+\texttt{DRA013338 $|$ pooled\_SMG0.5h\_vs\_1g $|$ RNA} & 998 & $-0.175$ & $2.4\times 10^{-8}$ & 402 & 29.9\% \\
+\texttt{DRA013338 $|$ pooled\_SMG1.5h\_vs\_1g $|$ RNA} & 998 & $+0.076$ & $1.7\times 10^{-2}$ & 232 & 52.6\% \\
+\texttt{DRA013338 $|$ pooled\_SMG3h\_vs\_1g $|$ RNA} & 998 & $+0.159$ & $4.6\times 10^{-7}$ & 219 & 67.1\% \\
+\texttt{DRA013338 $|$ qsor1\_NIL\_SMG3h\_vs\_1g $|$ RNA} & 998 & $+0.204$ & $8.5\times 10^{-11}$ & 109 & 76.1\% \\
+\texttt{DRA013338 $|$ Sasanishiki\_SMG3h\_vs\_1g $|$ RNA} & 998 & $+0.062$ & $0.052$ & 105 & 59.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Orbital spaceflight adds a light-gated redox burden while calibrated root phenomics refute radial swelling}
+Comparing ground analogues directly against NASA OSDR orbital datasets underscored both the fidelity and the boundaries of clinostats (Table~\ref{tab:concordance}). Intact ISS roots (\texttt{OSD-193}, 8~d) matched \texttt{CRA032965} most strongly ($\rho = +0.347$, $p = 4.4 \times 10^{-148}$, $75.0\%$ same-direction DEGs), mirrored by \texttt{OSD-565} clinorotated roots ($\rho = +0.316$, $88.9\%$) and \texttt{CRA028515} ($\rho = +0.316$, $73.6\%$). By contrast, matched \texttt{OSD-565} leaf tissue sat near zero ($\rho = -0.044$), confirming root specificity, while whole-seedling fractional-gravity flight (\texttt{OSD-251}, $\mu g$ vs.\ onboard $1g$ centrifuge) yielded only 16 total DEGs ($\rho = +0.080$), illustrating how non-root tissues dilute root gravity signals.
+
+Two orbital features diverged sharply from ground clinostats. First, \texttt{Redox\_decoder} CVAE projection \cite{barker2026redoxdecoder} revealed that orbital flight imposes an oxidative-stress load not reproduced by clinorotation (Figure~\ref{fig:redox_phenomics}a): \texttt{OSD-120} CARA exhibited \textbf{2.9-fold} higher redox reconstruction error than ground controls ($0.385$ vs.\ $0.131$), true flight contrasts occupied the top four positions by Spearman rank ($\rho = +0.266$ to $+0.344$), and {\it APX2} swung by \textbf{7.4 $\log_2\text{FC}$} between CARA Dark ($+4.8$) and CARA Light ($-2.6$). Second, light regime governed CARA transcriptomes: CARA Col-0 Dark diverged from \texttt{CRA032965} ($\rho = -0.235$), whereas light exposure both shifted deconvolved pericycle ($p = 9.5 \times 10^{-7}$) and atrichoblast ($p = 3.2 \times 10^{-3}$) proportions and buffered redox disruption, consistent with light compensating for gravity-vector loss \cite{david2025light}.
+
+Finally, linking transcriptomic {\it PIN3}/{\it PIN7} repression ($\texttt{pin37} = 0.59$) into the cell-based Virtual Root auxin model \cite{barker2026cara_awg,barker2026virtualroot} and validating against calibrated CARA-lineage phenomics (\texttt{OSD-121}, ABRS, RootNav RSML) refined the physical root phenotype (Figure~\ref{fig:redox_phenomics}b). Flight roots robustly lost directional guidance (\texttt{OSD-121} angle dispersion $51.2^\circ$ vs.\ $45.3^\circ$, $p < 10^{-4}$) and showed modest shortening, but \textbf{refuted the canonical ``short-fat'' radial swelling hypothesis}: roots were actually thinner in 4 of 6 RootNav conditions, with diameter controlled by genotype $\times$ light interactions rather than gravity loss alone.
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.49\textwidth]{../docs/assets/fig9_redox_decoder_root_response.png}
+  \hfill
+  \includegraphics[width=0.49\textwidth]{../docs/assets/fig7_auxin_pin37_and_phenomics.png}
+  \caption{\textbf{Orbital redox divergence and calibrated root phenomics.} \textbf{a}, \texttt{Redox\_decoder} CVAE analysis showing 2.9-fold elevated reconstruction error in CARA orbital flight, top-4 ranking of true spaceflight contrasts, and light-gated {\it APX2} reversal. \textbf{b}, {\it PIN3}/{\it PIN7} repression in \texttt{CRA032965} columella and CARA bulk roots paired with \texttt{OSD-121} angle dispersion and RootNav length/diameter validation.}
+  \label{fig:redox_phenomics}
+\end{figure}
+
+\section*{Discussion}
+
+\subsection*{An integrated molecular--cellular--physical model of plant microgravity adaptation}
+Synthesizing these multi-scale datasets resolves how plant roots reorganize across biological levels when gravity cues vanish. At the \textbf{molecular} level, roots across monocots and eudicots suppress morning/evening circadian oscillators ({\it CIR1}/{\it RVE2}, {\it CCA1}, {\it RVE1}), remodel cell-wall xyloglucan networks ({\it XTH31}, {\it EXO}), and prime chaperone proteostasis ({\it HSP70-9}), while ribosome profiling buffers acute mRNA excursions so only selective stress and signaling proteins undergo translational amplification. At the \textbf{cellular} level, this program is anchored in the root-cap and epidermal niche (QC, LRC, atrichoblasts), where intrinsic reprogramming ($75$--$83\%$) co-occurs with lineage plasticity ($17$--$25\%$) and columella {\it PIN3}/{\it PIN7} repression. At the \textbf{physical} level, reduced polar auxin export randomizes root growth direction without triggering obligate radial swelling, while re-exposure to $1g$ initiates a rapid, genotype-dependent transcriptional recovery curve modulated by root-angle alleles such as {\it qSOR1}.
+
+\subsection*{Ground analogues versus orbital flight: a fidelity matrix}
+Table~\ref{tab:fidelity} summarizes which biological axes are faithfully captured by 2D/3D clinostats and RPMs versus where orbital spaceflight remains irreplaceable. Ground analogues accurately reproduce root-niche transcriptional identity ($\rho = +0.316$), {\it PIN3}/{\it PIN7} repression, loss of directional root growth, and core circadian/cell-wall/chaperone remodeling. However, they do not replicate the microgravity fluid/gas boundary layer that drives orbital redox load (2.9-fold CVAE error) and light-gated {\it APX2} induction, nor spaceflight ionizing radiation.
+
+\begin{table}[h!]
+\centering
+\small
+\caption{\textbf{Ground analogue (RPM/clinostat) vs.\ orbital spaceflight fidelity matrix for plant roots.}}
+\label{tab:fidelity}
+\begin{tabular}{p{0.26\textwidth}p{0.24\textwidth}p{0.24\textwidth}p{0.18\textwidth}}
+\toprule
+\textbf{Biological Axis} & \textbf{Ground RPM / Clinostat} & \textbf{Orbital Spaceflight (ISS)} & \textbf{Fidelity} \\
+\midrule
+Root-tip core transcriptome & $\rho = +0.316$ (\texttt{CRA028515}, \texttt{OSD-565}) & $\rho = +0.347$ (\texttt{OSD-193} 8~d) & High (root-specific) \\
+Columella \textit{PIN3}/\textit{PIN7} & Repressed (\texttt{pin37} = 0.52) & Repressed (\texttt{pin37} = 0.59, Dark) & High \\
+Directional growth & Randomized ($\theta(t)$ dispersion) & Randomized ($51.2^\circ$ vs.\ $45.3^\circ$) & High \\
+Root radial diameter & No obligate swelling & Thinner in 4/6 RootNav conditions & High (refutes swelling) \\
+Translational buffering & Strong ($\rho: +0.316 \to +0.089$) & Inferred via \textit{GRP7}/\textit{ECT8} core & Moderate--High \\
+Redox / boundary-layer ROS & Low reconstruction error ($0.131$) & 2.9$\times$ error (\texttt{OSD-120}); \textit{APX2} flip & Low (flight-specific) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Implications for future space biology experimental design}
+Our cross-study synthesis yields four concrete design rules for future ground and flight campaigns:
+\begin{enumerate}[nosep]
+  \item \textbf{Control and log harvesting latency ($<2$~min):} Because rice roots reverse correlation polarity within 1.5--3.0~h after clinorotation, experiments must either snap-freeze within $<2$~min \cite{rutter2020issop} or explicitly sample recovery kinetics. Single-cell protoplasting adds 1--2~h of handling and reverses {\it HSP17}/hypoxia polarity, requiring matched intact bulk controls (such as \texttt{OSD-120} or \texttt{OSD-193}).
+  \item \textbf{Isolate root zones rather than whole seedlings:} Whole-seedling profiling (\texttt{OSD-251}, 16 DEGs) and leaf controls (\texttt{OSD-565} leaf, $\rho = -0.044$) dilute gravity signals that are crisp in microdissected root tips.
+  \item \textbf{Pair RNA-seq with Ribo-seq or proteomics:} Because $>80\%$ of acute clock and cell-wall mRNA shifts are buffered at translation, mRNA fold-changes alone overestimate functional proteome remodeling.
+  \item \textbf{Standardize light and OSDR/ISSOP metadata:} Recording directional PAR spectra, $\langle g \rangle$ IMU logs, and time-to-freeze in ISA-Tab checklists is essential because light regime reverses {\it APX2} and {\it PIN3}/{\it PIN7} polarity.
+\end{enumerate}
+
+\subsection*{Implications for space agronomy and BLSS crop engineering}
+For lunar ($0.16g$) and Martian ($0.38g$) greenhouses, these findings nominate three actionable crop-engineering and environmental-control levers: (i) deploying root-system-architecture alleles in the {\it DRO1}/{\it qSOR1} family \cite{uga2013dro1,kitomi2020qsor1}, which accelerate transcriptional alignment under altered gravity and enable tuned root-zone foraging without relying on $1g$ cues; (ii) integrating stationary directional blue/white LED gradients inside plant growth chambers to substitute for gravity-vector guidance \cite{david2025light} while suppressing dark-amplified oxidative stress ({\it APX2}); and (iii) targeting proteostasis ({\it HSP70-9}) and redox-buffering pathways to stabilize root-cap and epidermal function under reduced convective gas exchange.
+
+\subsection*{Methodological boundaries and caveats}
+Several transparent boundaries apply: rice \texttt{DRA013338} was quantified via native \texttt{STAR GeneCounts} rather than \texttt{RSEM} and restricted to 4{,}554 strict 1:1 Ensembl Compara orthologs for unbiased correlation; \texttt{CRA028515}/\texttt{CRA028542} statistics currently derive from the authors' genome-wide supplementary tables (\texttt{author\_supplement}) pending raw FASTQ reprocessing; and absolute cell-proportion shifts in scRNA-seq remain sensitive to tissue dissociation efficiency.
+
+\section*{Methods}
+
+\subsection*{Reprocessing of rice \texttt{DRA013338} and ortholog mapping}
+All 25 paired-end Illumina NovaSeq 6000 runs of \texttt{DRA013338} (\textit{qsor1}-NIL, $n=3$; \textit{Sasanishiki}, $n=2$ across $1g$, \texttt{0\,h}, \texttt{0.5\,h}, \texttt{1.5\,h}, and \texttt{3.0\,h} post-SMG) were retrieved from NCBI Open Data S3, verified with \texttt{vdb-validate}, extracted with \texttt{fasterq-dump~v3.4.1}, quality-checked with \texttt{FastQC~v0.11.9}, trimmed with \texttt{cutadapt~v5.2} (Illumina universal adapter, $Q \ge 20$, length $\ge 20$~bp), and aligned to Ensembl Plants release-59 \texttt{IRGSP-1.0} using \texttt{STAR~v2.7.11b} \cite{dobin2013star} (\texttt{--quantMode GeneCounts}, reverse-strandedness verified across all 25 runs). Differential expression used \texttt{DESeq2} \cite{love2014deseq2} ($\ge 10$ counts in $\ge 2$ runs; 24{,}381 genes) under both additive ($\sim \text{genotype} + \text{timepoint}$) and group ($\sim \text{group}$) models. Rice-to-\textit{Arabidopsis} orthologs were frozen from Ensembl Plants release-59 Compara 112 (\texttt{Compara.112.protein\_default.homologies.tsv.gz}; 29{,}076 pairs, 4{,}554 strict 1:1).
+
+\subsection*{Standardization, meta-analysis, and scRNA-seq integration}
+NASA OSDR contrasts (\texttt{OSD-120}, \texttt{OSD-193}, \texttt{OSD-208}, \texttt{OSD-251}, \texttt{OSD-565}) and Zhang et~al.\ (2026) genome-wide RNA/Ribo-seq tables (\texttt{CRA028515}/\texttt{CRA028542}) were standardized to altered-gravity vs.\ $1g$ control on TAIR10 IDs. Signed Stouffer $Z$-scores (\texttt{qnorm(p\_clamped/2, lower.tail = FALSE)}, clamped to $[10^{-300}, 1]$) combined one representative root/seedling RNA contrast per independent study, with Benjamini--Hochberg FDR $< 0.05$, 100\% sign agreement, and nominal $p < 0.05$ in $\ge 2$ studies. GO BP enrichment used \texttt{clusterProfiler} (\texttt{org.At.tair.db}). Reprocessing of \texttt{CRA032965} (688.3M reads; \texttt{STARsolo~v2.7.11b} \cite{kaminow2021starsolo}; \texttt{Seurat} integration \cite{hao2024seurat}; 27{,}653 cells), \texttt{AddModuleScore} projection, NNLS deconvolution, counterfactual variance partitioning, Plant \texttt{PhysioSpace} \cite{esfahani2021physiospace}, Virtual Root/RootNav phenomics \cite{barker2026cara_awg}, and \texttt{Redox\_decoder} CVAE projection \cite{barker2026redoxdecoder} followed previously established pipelines archived in the repository.
+
+\section*{Data availability}
+All raw sequencing accessions are publicly available under DDBJ \texttt{DRA013338}, NGDC GSA \texttt{CRA028515}, \texttt{CRA028542}, and \texttt{CRA032965}, and NASA OSDR \texttt{OSD-120}, \texttt{OSD-193}, \texttt{OSD-208}, \texttt{OSD-251}, \texttt{OSD-565}, and \texttt{OSD-121}. Harmonized count matrices, frozen Compara 112 ortholog tables, standardized contrasts, meta-analysis outputs, and SHA-256 checksums (\texttt{MANIFEST.sha256}) are archived in the \texttt{RPM\_omics} repository.
+
+\section*{Code availability}
+All pipeline scripts, R/Python environments, and figure generators (\texttt{integration/09\_npj\_synthesis\_figures.R}) are available under the MIT License at \url{https://github.com/dr-richard-barker/RPM_omics} (interactive companion site: \url{https://dr-richard-barker.github.io/RPM_omics/}).
+
+\section*{Acknowledgements}
+[Insert acknowledgements and funding sources.]
+
+\section*{Author contributions}
+[Insert CRediT author contributions.]
+
+\section*{Competing interests}
+R.J.B.\ is the founder of Collaborative Science Environment (CoSE), which develops the SciSpinner hardware platform.
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\end{document}

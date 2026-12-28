@@ -60,3 +60,11 @@ latex_scrnaseq/*.out
 latex_scrnaseq/*.toc
 latex_scrnaseq/*.fdb_latexmk
 latex_scrnaseq/*.fls
+latex_npj_microgravity/*.aux
+latex_npj_microgravity/*.bbl
+latex_npj_microgravity/*.blg
+latex_npj_microgravity/*.log
+latex_npj_microgravity/*.out
+latex_npj_microgravity/*.toc
+latex_npj_microgravity/*.fdb_latexmk
+latex_npj_microgravity/*.fls
