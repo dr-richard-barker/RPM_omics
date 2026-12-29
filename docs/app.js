@@ -73,6 +73,16 @@ const FIGURES = [
     src: "assets/graphical_abstract_npj.png",
     title: "Graphical Abstract. Tissue-Specific Multi-Scale Root Model (npj Microgravity)",
     caption: "Integrative model linking 1g, RPM/clinostat, and ISS regimes to root-tip niche adaptation (QC, LRC, Atrichoblast, Columella PIN3/7), rice 0h->3h recovery (qsor1-NIL), conserved 127-gene core, ribosome buffering, and BLSS space agronomy."
+  },
+  {
+    src: "assets/fig14_pathway_venn_3way.png",
+    title: "Figure 14. Three-Way Area-Proportional GO:BP Pathway Venns (ISS vs. Ground RPM vs. Rice)",
+    caption: "Uniform fgseaMultilevel (1,741 GO:BP sets, BH padj < 0.05): 24/37 induced rice pathways (64.9%) are shared across Arabidopsis clinostats and ISS flight (ribosome/rRNA biogenesis), while ISS uniquely induces oxidative/immune stress (191) and represses DNA repair/chromatin/cell cycle (390)."
+  },
+  {
+    src: "assets/fig15_pathway_venn_2way_montage.png",
+    title: "Figure 15. Two-Way Area-Proportional Pathway Venn Montage (npj Microgravity)",
+    caption: "2x2 montage: (a) Ground RPM vs. ISS Induced (135 shared, J=0.329); (b) Ground RPM vs. ISS Repressed (129 shared, J=0.203); (c) 3D Clinostat RNA-seq vs. Ribo-seq (47 shared, J=0.490; ion homeostasis buffered vs. lipid modification amplified); (d) Bulk vs. scRNA-seq (62 shared, 67.4% of scRNA)."
   }
 ];
 
