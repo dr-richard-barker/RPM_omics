@@ -83,6 +83,16 @@ const FIGURES = [
     src: "assets/fig15_pathway_venn_2way_montage.png",
     title: "Figure 15. Two-Way Area-Proportional Pathway Venn Montage (npj Microgravity)",
     caption: "2x2 montage: (a) Ground RPM vs. ISS Induced (135 shared, J=0.329); (b) Ground RPM vs. ISS Repressed (129 shared, J=0.203); (c) 3D Clinostat RNA-seq vs. Ribo-seq (47 shared, J=0.490; ion homeostasis buffered vs. lipid modification amplified); (d) Bulk vs. scRNA-seq (62 shared, 67.4% of scRNA)."
+  },
+  {
+    src: "assets/fig16_gene_venn_3way.png",
+    title: "Figure 16. Three-Way Area-Proportional Gene Venns (Rice-Arabidopsis Orthologs)",
+    caption: "Across the 14,154-gene collapsed Ensembl Compara 112 ortholog universe: 189 induced (48 strict 1:1; SAP1, AtPMEI11, EDF3, ATERDJ3B) and 150 repressed (20 strict 1:1; APX1, HRU1, GAMMA-TIP, PIP2;2, HSP70-3) DEGs are conserved across ISS flight, Arabidopsis ground RPMs, and rice DRA013338."
+  },
+  {
+    src: "assets/fig17_gene_venn_2way_montage.png",
+    title: "Figure 17. Two-Way Area-Proportional Gene Venn Montage (Arabidopsis Roots)",
+    caption: "Full TAIR10 genome DEGs: (a) Ground RPM vs. ISS Induced (943 shared, 49.8% of ISS, J=0.151); (b) Repressed (748 shared, J=0.160); (c) 3D Clinostat RNA vs. Ribo-seq (705 shared, 80.1% of Ribo, 84.8% of RNA buffered); (d) Bulk vs. scRNA-seq (1,504 shared, J=0.190)."
   }
 ];
 

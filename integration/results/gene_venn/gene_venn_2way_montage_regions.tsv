@@ -1,0 +1,5 @@
+panel	title	setA_label	setB_label	n_onlyA	n_onlyB	n_both	jaccard	top_onlyA	top_both	top_onlyB
+a	Ground RPM/Clinostat vs. Orbital Flight (Induced DEGs)	Ground RPM/Clinostat (Arabidopsis)	Orbital Spaceflight (ISS)	4338	952	943	0.151	ATLOX3, HUP35, AtCRT1a, ATLOX4, JAZ2, ERD14	SAP1, GAT, TPS22, LEA7, ZW9, ATWRKY40	HUP32, HUP26, AHP1, Hop3, ATHS83, PRX35
+b	Ground RPM/Clinostat vs. Orbital Flight (Repressed DEGs)	Ground RPM/Clinostat (Arabidopsis)	Orbital Spaceflight (ISS)	2274	1654	748	0.16	AthCYSTM1, HSP17.8, MT1C, SNIPER1, GAT, HSP70-5	APX1, ATEXP7, AtCOR47, EXT15, PER7, ATH5	AtAUX1, eL41y, SKS6, ACP2, ACP3, AIF4
+c	3D Clinostat Bulk RNA-seq vs. Ribo-seq (Translational Buffering)	CRA028515 RNA-seq	CRA028542 Ribo-seq	3934	175	705	0.146	LAC8, ATDGK2, FRK1, AZF2, EMB2797, ATPUMP5	ATLOX3, ATLOX4, JAZ2, ATWRKY40, JAS1, AtDTX50	AtFBA2, BETA, NOI3, PSAD-2, cfbp1, sks9
+d	Intact Bulk Clinostat vs. Protoplasted scRNA-seq (CRA032965)	Intact Bulk Clinostat (CRA028515 + OSD-565)	Protoplasted scRNA-seq (CRA032965)	3350	3053	1504	0.19	ATLOX3, ATLOX4, JAZ2, JAS1, AtDTX50, JMJ21	SAP1, AthCYSTM1, MT1C, ATEXP7, SNIPER1, GAT	HSP17.8, APX1, HSP70-5, ATVHA-C2, AtCOR47, ATEXT3
