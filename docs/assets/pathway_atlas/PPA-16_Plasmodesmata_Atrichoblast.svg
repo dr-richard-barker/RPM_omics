@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 920 724" width="920" height="724" data-theme="light" data-map-id="PPA-16" data-base-width="920" data-illustrations="off"><defs><style>
+:root {
+  --ppa-bg: #ffffff;
+  --ppa-ink: #0f172a;
+  --ppa-ink-soft: #475569;
+  --ppa-node-fill: #f8fafc;
+  --ppa-node-stroke: #1e293b;
+  --ppa-hairline: #cbd5e1;
+  --ppa-edge: #475569;
+  --ppa-compartment-fill: rgba(15, 23, 42, 0.035);
+  --ppa-compartment-stroke: rgba(15, 23, 42, 0.22);
+  --ppa-accent: #0284c7;
+  --ppa-up: #D55E00;
+  --ppa-down: #0072B2;
+  --ppa-illust-panel-fill: rgba(15, 23, 42, 0.025);
+  --ppa-illust-panel-stroke: rgba(15, 23, 42, 0.18);
+  --ppa-illust-stroke: #334155;
+  --ppa-illust-membrane: #cbd5e1;
+  --ppa-illust-protein: #e2e8f0;
+  --ppa-illust-accent: #0284c7;
+  --ppa-illust-green: #059669;
+  --ppa-illust-chloroplast: rgba(5, 150, 105, 0.14);
+  --ppa-illust-amber: #b45309;
+  --ppa-illust-mito: rgba(217, 119, 6, 0.14);
+  --ppa-illust-mito-inner: rgba(255, 255, 255, 0.55);
+  --ppa-illust-purple: #7e22ce;
+  --ppa-illust-purple-fill: rgba(126, 34, 206, 0.12);
+  --ppa-illust-blue: #1d4ed8;
+  --ppa-illust-blue-fill: rgba(29, 78, 216, 0.12);
+}
+:root[data-theme="dark"] {
+  --ppa-bg: #0b0f17;
+  --ppa-ink: #f1f5f9;
+  --ppa-ink-soft: #94a3b8;
+  --ppa-node-fill: #151c28;
+  --ppa-node-stroke: #cbd5e1;
+  --ppa-hairline: #334155;
+  --ppa-edge: #94a3b8;
+  --ppa-compartment-fill: rgba(255, 255, 255, 0.04);
+  --ppa-compartment-stroke: rgba(255, 255, 255, 0.25);
+  --ppa-accent: #38bdf8;
+  --ppa-up: #ea580c;
+  --ppa-down: #38bdf8;
+  --ppa-illust-panel-fill: rgba(255, 255, 255, 0.03);
+  --ppa-illust-panel-stroke: rgba(255, 255, 255, 0.2);
+  --ppa-illust-stroke: #94a3b8;
+  --ppa-illust-membrane: #475569;
+  --ppa-illust-protein: #1e293b;
+  --ppa-illust-accent: #38bdf8;
+  --ppa-illust-green: #34d399;
+  --ppa-illust-chloroplast: rgba(52, 211, 153, 0.15);
+  --ppa-illust-amber: #fbbf24;
+  --ppa-illust-mito: rgba(251, 191, 36, 0.14);
+  --ppa-illust-mito-inner: rgba(15, 23, 42, 0.55);
+  --ppa-illust-purple: #c084fc;
+  --ppa-illust-purple-fill: rgba(192, 132, 252, 0.14);
+  --ppa-illust-blue: #60a5fa;
+  --ppa-illust-blue-fill: rgba(96, 165, 250, 0.15);
+}
+
+.ppa-canvas { fill: var(--ppa-bg, #ffffff); }
+text { font-family: 'DejaVu Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: var(--ppa-ink); }
+.ppa-title { font-size: 20.0px; font-weight: 700; fill: var(--ppa-ink); }
+.ppa-subtitle { font-size: 12.0px; fill: var(--ppa-ink-soft); }
+.ppa-caption { font-size: 11.0px; fill: var(--ppa-ink-soft); line-height: 1.4; }
+.ppa-label { font-size: 12.0px; font-weight: 600; text-anchor: middle; }
+.ppa-sub { font-size: 9.5px; fill: var(--ppa-ink-soft); font-weight: 400; text-anchor: middle; }
+.ppa-subunit-text { font-size: 8.5px; font-weight: 600; fill: var(--ppa-ink); text-anchor: middle; }
+.ppa-edge-label {
+  font-size: 9.5px;
+  fill: var(--ppa-ink-soft);
+  font-weight: 500;
+  text-anchor: middle;
+  paint-order: stroke fill;
+  stroke: var(--ppa-bg, #ffffff);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+.ppa-compartment-band {
+  fill: var(--ppa-compartment-fill);
+  stroke: var(--ppa-compartment-stroke);
+  stroke-width: 1.5px;
+  stroke-dasharray: 6 3;
+  rx: 10px;
+}
+.ppa-compartment-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+}
+
+.ppa-node {
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+.ppa-node:hover {
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.15));
+}
+.ppa-node rect, .ppa-node circle, .ppa-node path {
+  stroke: var(--ppa-node-stroke);
+  stroke-width: 1.5px;
+  transition: fill 0.25s ease, stroke 0.25s ease;
+}
+.ppa-node.significant rect {
+  stroke-width: 2.5px;
+  stroke: var(--ppa-ink);
+}
+.ppa-node.non-significant rect {
+  stroke-width: 1.0px;
+  stroke-dasharray: 3 2;
+  stroke: var(--ppa-hairline);
+}
+.ppa-illustration-layer {
+  pointer-events: none;
+}
+.ppa-illust-caption {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+.ppa-illust-micro {
+  font-size: 8px;
+  font-weight: 600;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+svg[data-illustrations="off"] .ppa-illustration-layer,
+svg.ppa-no-illustrations .ppa-illustration-layer {
+  display: none;
+}
+</style>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ppa-edge)" /></marker>
+<marker id="inhibit" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><line x1="5" y1="1" x2="5" y2="9" stroke="var(--ppa-edge)" stroke-width="2" /></marker>
+</defs>
+<rect class="ppa-canvas" width="920" height="724" />
+<text class="ppa-title" x="40.0" y="36.0">Plasmodesmata Gating &amp; Intercellular Signaling</text>
+<text class="ppa-subtitle" x="40.0" y="56.0">Callose neck constriction, symplastic mobile factors, peptide receptors, and electrical waves</text>
+<rect class="ppa-compartment-band" x="24.2" y="62.0" width="770.4" height="141.9" />
+<text class="ppa-compartment-title" x="38.2" y="80.0">Plasmodesmata Neck</text>
+<rect class="ppa-compartment-band" x="17.1" y="221.9" width="784.7" height="133.6" />
+<text class="ppa-compartment-title" x="31.1" y="239.9">Symplastic Cytoplasmic Sleeve</text>
+<rect class="ppa-compartment-band" x="44.0" y="373.6" width="730.8" height="133.6" />
+<text class="ppa-compartment-title" x="58.0" y="391.6">Apoplast Plasma Membrane</text>
+<rect class="ppa-compartment-band" x="14.0" y="525.2" width="790.8" height="129.6" />
+<text class="ppa-compartment-title" x="28.0" y="543.2">Plasma Membrane Calcium</text>
+<path d="M 217.8 177.9 L 355.2 261.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="286.5" y="215.9">Pore Constriction (Restricts SEL)</text>
+<path d="M 402.2 173.8 L 410.5 261.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="406.3" y="213.9">Pore Dilation (Increases SEL)</text>
+<path d="M 297.6 295.8 L 265.6 295.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="281.6" y="291.8">Target Gene Activation</text>
+<path d="M 70.0 447.4 C 3.1 447.4, 3.1 295.8, 43.1 295.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="-0.9" y="371.6">Negative Feedback Loop</text>
+<path d="M 311.7 447.4 C 10.2 447.4, 10.2 140.0, 50.2 140.0" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="6.2" y="293.7">Wall Strain Sensing</text>
+<path d="M 279.2 597.1 L 311.2 597.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="295.2" y="593.1">Depolarization -&gt; Ca2+ Wave</text>
+<path d="M 521.1 597.1 L 553.1 597.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="537.1" y="593.1">Intercellular Wavefront</text>
+<g class="ppa-node family non-significant" id="node-CALLOSE_SYNTHASES_CALS" data-node-id="CALLOSE_SYNTHASES_CALS" data-loci="AT1G05570,AT2G36850,AT2G13680" data-bin="29.1.5">
+<rect x="50.2" y="102.0" width="210.9" height="75.9" rx="8" ry="8" fill="#f8e7d9" />
+<text class="ppa-label" x="155.7" y="120.0">Callose Synthases (CalS)</text>
+<text class="ppa-sub" x="155.7" y="135.4">BIN 29.1.5 CalS1 / CalS8 / CalS10 Pore</text>
+<text class="ppa-sub" x="155.7" y="147.5">Closure</text>
+<rect class="ppa-family-tile" x="137.7" y="161.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="149.7" y="161.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="161.7" y="161.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node complex significant" id="node-GLUCANASES_PDCB" data-node-id="GLUCANASES_PDCB" data-loci="AT5G61130,AT1G19430" data-bin="29.1.6">
+<rect x="293.1" y="106.1" width="218.0" height="67.6" rx="8" ry="8" fill="#f9eade" />
+<text class="ppa-label" x="402.2" y="124.1">beta-1,3-Glucanases (PDCB)</text>
+<text class="ppa-sub" x="402.2" y="139.5">BIN 29.1.6 PDCB1 / PDCB2 Pore Dilation</text>
+<g class="ppa-subunit" data-locus="AT5G61130"><rect x="357.7" y="153.8" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="378.9" y="164.3">PDCB1</text></g>
+<g class="ppa-subunit" data-locus="AT1G19430"><rect x="404.2" y="153.8" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="425.4" y="164.3">PDCB2</text></g>
+</g>
+<g class="ppa-node family " id="node-PDLP_IMMUNE_SENSORS" data-node-id="PDLP_IMMUNE_SENSORS" data-loci="AT5G43980,AT1G70690" data-bin="30.1.7">
+<rect x="543.2" y="108.1" width="225.5" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="655.9" y="126.1">PDLP Receptors (PDLP1/5)</text>
+<text class="ppa-sub" x="655.9" y="141.5">BIN 30.1.7 Immune Symplastic Lockdown</text>
+<rect class="ppa-family-tile" x="643.9" y="155.8" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="655.9" y="155.8" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node simple " id="node-WUS_APICAL_ORGANIZER" data-node-id="WUS_APICAL_ORGANIZER" data-loci="AT2G17950" data-bin="33.1.3">
+<rect x="43.1" y="266.8" width="222.5" height="57.9" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="154.3" y="284.8">WUSCHEL Stem Cell Factor</text>
+<text class="ppa-sub" x="154.3" y="300.2">BIN 33.1.3 Organizing Center Symplastic</text>
+<text class="ppa-sub" x="154.3" y="312.3">Movement</text>
+</g>
+<g class="ppa-node complex " id="node-MOBILE_SHR_SCR_AXIS" data-node-id="MOBILE_SHR_SCR_AXIS" data-loci="AT4G37650,AT3G54220" data-bin="33.1.2">
+<rect x="297.6" y="261.9" width="225.8" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="410.5" y="279.9">SHORT-ROOT / SCR Axis</text>
+<text class="ppa-sub" x="410.5" y="295.3">BIN 33.1.2 Stele-to-Endodermis Migration</text>
+<g class="ppa-subunit" data-locus="AT4G37650"><rect x="379.0" y="309.6" width="29.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="393.8" y="320.1">SHR</text></g>
+<g class="ppa-subunit" data-locus="AT3G54220"><rect x="412.5" y="309.6" width="29.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="427.3" y="320.1">SCR</text></g>
+</g>
+<g class="ppa-node family " id="node-MOBILE_SMALL_RNAS" data-node-id="MOBILE_SMALL_RNAS" data-loci="AT1G31280,AT4G00885" data-bin="30.7.1">
+<rect x="555.4" y="263.9" width="220.4" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="665.6" y="281.9">Non-Cell-Autonomous sRNAs</text>
+<text class="ppa-sub" x="665.6" y="297.3">BIN 30.7.1 miR165 / miR166 / tasiRNAs</text>
+<rect class="ppa-family-tile" x="653.6" y="311.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="665.6" y="311.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node complex significant" id="node-CLV3_CLV1_STEM_NICHE" data-node-id="CLV3_CLV1_STEM_NICHE" data-loci="AT2G27250,AT1G75820,AT5G65700" data-bin="30.1.8">
+<rect x="70.0" y="413.6" width="209.7" height="67.6" rx="8" ry="8" fill="#f6decb" />
+<text class="ppa-label" x="174.9" y="431.6">CLV3 Peptide &amp; CLV1/BAM1</text>
+<text class="ppa-sub" x="174.9" y="446.9">BIN 30.1.8 Apical LRR-RLK Feedback</text>
+<g class="ppa-subunit" data-locus="AT2G27250"><rect x="116.9" y="461.2" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="134.9" y="471.7">CLV3</text></g>
+<g class="ppa-subunit" data-locus="AT1G75820"><rect x="156.9" y="461.2" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="174.9" y="471.7">CLV1</text></g>
+<g class="ppa-subunit" data-locus="AT5G65700"><rect x="196.9" y="461.2" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="214.9" y="471.7">BAM1</text></g>
+</g>
+<g class="ppa-node complex significant" id="node-RALF_FERONIA_EXPANSION" data-node-id="RALF_FERONIA_EXPANSION" data-loci="AT1G02900,AT3G51550" data-bin="30.1.9">
+<rect x="311.7" y="413.6" width="205.3" height="67.6" rx="8" ry="8" fill="#b1d4e7" />
+<text class="ppa-label" x="414.3" y="431.6">RALF1 &amp; FERONIA RLK</text>
+<text class="ppa-sub" x="414.3" y="446.9">BIN 30.1.9 Cell Wall Integrity Sensing</text>
+<g class="ppa-subunit" data-locus="AT1G02900"><rect x="363.3" y="461.2" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="384.6" y="471.7">RALF1</text></g>
+<g class="ppa-subunit" data-locus="AT3G51550"><rect x="409.8" y="461.2" width="55.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="437.6" y="471.7">FERONIA</text></g>
+</g>
+<g class="ppa-node complex " id="node-IDA_HAE_ABSCISSION" data-node-id="IDA_HAE_ABSCISSION" data-loci="AT1G68765,AT4G28490" data-bin="30.1.10">
+<rect x="549.0" y="413.6" width="199.8" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="648.9" y="431.6">IDA Peptide &amp; HAESA</text>
+<text class="ppa-sub" x="648.9" y="446.9">BIN 30.1.10 Floral Organ Separation</text>
+<g class="ppa-subunit" data-locus="AT1G68765"><rect x="610.9" y="461.2" width="29.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="625.6" y="471.7">IDA</text></g>
+<g class="ppa-subunit" data-locus="AT4G28490"><rect x="644.4" y="461.2" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="665.6" y="471.7">HAESA</text></g>
+</g>
+<g class="ppa-node family " id="node-GLR_GLUTAMATE_CHANNELS" data-node-id="GLR_GLUTAMATE_CHANNELS" data-loci="AT1G42540,AT3G51480" data-bin="34.2.4">
+<rect x="40.0" y="565.2" width="239.2" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="159.6" y="583.2">Glutamate Channels (GLR3.3/6)</text>
+<text class="ppa-sub" x="159.6" y="598.6">BIN 34.2.4 Systemic Action Potentials</text>
+<rect class="ppa-family-tile" x="147.6" y="612.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="159.6" y="612.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node simple " id="node-TPC1_VACUOLAR_CALCIUM" data-node-id="TPC1_VACUOLAR_CALCIUM" data-loci="AT4G03560" data-bin="34.2.5">
+<rect x="311.2" y="574.2" width="210.0" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="416.1" y="592.2">Two-Pore Channel 1 (TPC1)</text>
+<text class="ppa-sub" x="416.1" y="607.6">BIN 34.2.5 Slow Vacuolar Ca2+ Wave</text>
+</g>
+<g class="ppa-node simple " id="node-SYSTEMIC_WAVE_PROPAGATION" data-node-id="SYSTEMIC_WAVE_PROPAGATION" data-loci="AT1G42540" data-bin="30.6.1">
+<rect x="553.1" y="568.1" width="225.7" height="57.9" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="666.0" y="586.1">Organ-to-Organ Relay</text>
+<text class="ppa-sub" x="666.0" y="601.4">BIN 30.6.1 Wound &amp; Touch Long-Distance</text>
+<text class="ppa-sub" x="666.0" y="613.6">Signal</text>
+</g>
+<text class="ppa-caption" x="40.0" y="698.9">Spatial regulation of symplastic connectivity and short-to-long distance cell-to-cell communication. Transport through</text>
+<text class="ppa-caption" x="40.0" y="713.7">plasmodesmata (PD) cytoplasmic sleeves is governed by dynamic callose deposition: callose synthases (CalS1/8/10) constrict the</text>
+<text class="ppa-caption" x="40.0" y="728.6">pore to restrict the size exclusion limit (SEL), while beta-1,3-glucanases (PDCB1/2) degrade callose to permit passage of mobile</text>
+<text class="ppa-caption" x="40.0" y="743.4">transcription factors (SHR, WUS) and non-cell-autonomous small RNAs. Apoplastic peptide hormones (CLV3, RALF1) signal via LRR</text>
+<text class="ppa-caption" x="40.0" y="758.3">receptor-like kinases (CLV1, FERONIA) to coordinate stem-cell niches and cell expansion, while systemic electrical and calcium</text>
+<text class="ppa-caption" x="40.0" y="773.1">waves propagate through glutamate receptor-like channels (GLR3.3/3.6) and vacuolar TPC1.</text>
+</svg>

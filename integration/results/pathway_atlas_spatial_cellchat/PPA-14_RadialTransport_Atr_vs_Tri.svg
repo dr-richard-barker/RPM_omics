@@ -1,0 +1,265 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1072 680" width="1072" height="680" data-theme="light" data-map-id="PPA-14" data-base-width="1072" data-illustrations="off"><defs><style>
+:root {
+  --ppa-bg: #ffffff;
+  --ppa-ink: #0f172a;
+  --ppa-ink-soft: #475569;
+  --ppa-node-fill: #f8fafc;
+  --ppa-node-stroke: #1e293b;
+  --ppa-hairline: #cbd5e1;
+  --ppa-edge: #475569;
+  --ppa-compartment-fill: rgba(15, 23, 42, 0.035);
+  --ppa-compartment-stroke: rgba(15, 23, 42, 0.22);
+  --ppa-accent: #0284c7;
+  --ppa-up: #D55E00;
+  --ppa-down: #0072B2;
+  --ppa-illust-panel-fill: rgba(15, 23, 42, 0.025);
+  --ppa-illust-panel-stroke: rgba(15, 23, 42, 0.18);
+  --ppa-illust-stroke: #334155;
+  --ppa-illust-membrane: #cbd5e1;
+  --ppa-illust-protein: #e2e8f0;
+  --ppa-illust-accent: #0284c7;
+  --ppa-illust-green: #059669;
+  --ppa-illust-chloroplast: rgba(5, 150, 105, 0.14);
+  --ppa-illust-amber: #b45309;
+  --ppa-illust-mito: rgba(217, 119, 6, 0.14);
+  --ppa-illust-mito-inner: rgba(255, 255, 255, 0.55);
+  --ppa-illust-purple: #7e22ce;
+  --ppa-illust-purple-fill: rgba(126, 34, 206, 0.12);
+  --ppa-illust-blue: #1d4ed8;
+  --ppa-illust-blue-fill: rgba(29, 78, 216, 0.12);
+}
+:root[data-theme="dark"] {
+  --ppa-bg: #0b0f17;
+  --ppa-ink: #f1f5f9;
+  --ppa-ink-soft: #94a3b8;
+  --ppa-node-fill: #151c28;
+  --ppa-node-stroke: #cbd5e1;
+  --ppa-hairline: #334155;
+  --ppa-edge: #94a3b8;
+  --ppa-compartment-fill: rgba(255, 255, 255, 0.04);
+  --ppa-compartment-stroke: rgba(255, 255, 255, 0.25);
+  --ppa-accent: #38bdf8;
+  --ppa-up: #ea580c;
+  --ppa-down: #38bdf8;
+  --ppa-illust-panel-fill: rgba(255, 255, 255, 0.03);
+  --ppa-illust-panel-stroke: rgba(255, 255, 255, 0.2);
+  --ppa-illust-stroke: #94a3b8;
+  --ppa-illust-membrane: #475569;
+  --ppa-illust-protein: #1e293b;
+  --ppa-illust-accent: #38bdf8;
+  --ppa-illust-green: #34d399;
+  --ppa-illust-chloroplast: rgba(52, 211, 153, 0.15);
+  --ppa-illust-amber: #fbbf24;
+  --ppa-illust-mito: rgba(251, 191, 36, 0.14);
+  --ppa-illust-mito-inner: rgba(15, 23, 42, 0.55);
+  --ppa-illust-purple: #c084fc;
+  --ppa-illust-purple-fill: rgba(192, 132, 252, 0.14);
+  --ppa-illust-blue: #60a5fa;
+  --ppa-illust-blue-fill: rgba(96, 165, 250, 0.15);
+}
+
+.ppa-canvas { fill: var(--ppa-bg, #ffffff); }
+text { font-family: 'DejaVu Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: var(--ppa-ink); }
+.ppa-title { font-size: 20.0px; font-weight: 700; fill: var(--ppa-ink); }
+.ppa-subtitle { font-size: 12.0px; fill: var(--ppa-ink-soft); }
+.ppa-caption { font-size: 11.0px; fill: var(--ppa-ink-soft); line-height: 1.4; }
+.ppa-label { font-size: 12.0px; font-weight: 600; text-anchor: middle; }
+.ppa-sub { font-size: 9.5px; fill: var(--ppa-ink-soft); font-weight: 400; text-anchor: middle; }
+.ppa-subunit-text { font-size: 8.5px; font-weight: 600; fill: var(--ppa-ink); text-anchor: middle; }
+.ppa-edge-label {
+  font-size: 9.5px;
+  fill: var(--ppa-ink-soft);
+  font-weight: 500;
+  text-anchor: middle;
+  paint-order: stroke fill;
+  stroke: var(--ppa-bg, #ffffff);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+.ppa-compartment-band {
+  fill: var(--ppa-compartment-fill);
+  stroke: var(--ppa-compartment-stroke);
+  stroke-width: 1.5px;
+  stroke-dasharray: 6 3;
+  rx: 10px;
+}
+.ppa-compartment-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+}
+
+.ppa-node {
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+.ppa-node:hover {
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.15));
+}
+.ppa-node rect, .ppa-node circle, .ppa-node path {
+  stroke: var(--ppa-node-stroke);
+  stroke-width: 1.5px;
+  transition: fill 0.25s ease, stroke 0.25s ease;
+}
+.ppa-node.significant rect {
+  stroke-width: 2.5px;
+  stroke: var(--ppa-ink);
+}
+.ppa-node.non-significant rect {
+  stroke-width: 1.0px;
+  stroke-dasharray: 3 2;
+  stroke: var(--ppa-hairline);
+}
+.ppa-illustration-layer {
+  pointer-events: none;
+}
+.ppa-illust-caption {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+.ppa-illust-micro {
+  font-size: 8px;
+  font-weight: 600;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+svg[data-illustrations="off"] .ppa-illustration-layer,
+svg.ppa-no-illustrations .ppa-illustration-layer {
+  display: none;
+}
+</style>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ppa-edge)" /></marker>
+<marker id="inhibit" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><line x1="5" y1="1" x2="5" y2="9" stroke="var(--ppa-edge)" stroke-width="2" /></marker>
+</defs>
+<rect class="ppa-canvas" width="1072" height="680" />
+<text class="ppa-title" x="40.0" y="36.0">Root Radial Transport &amp; Casparian Strip Barrier</text>
+<text class="ppa-subtitle" x="40.0" y="56.0">Radial nutrient uptake from soil through cortex and endodermis into ascending xylem stream</text>
+<rect class="ppa-compartment-band" x="14.0" y="62.0" width="1008.9" height="241.3" />
+<text class="ppa-compartment-title" x="28.0" y="80.0">Root Epidermis Cortex</text>
+<rect class="ppa-compartment-band" x="119.9" y="321.3" width="797.0" height="129.6" />
+<text class="ppa-compartment-title" x="133.9" y="339.3">Root Endodermis Casparian</text>
+<rect class="ppa-compartment-band" x="17.4" y="468.9" width="1002.1" height="111.6" />
+<text class="ppa-compartment-title" x="31.4" y="486.9">Root Stele Xylem</text>
+<path d="M 256.7 135.8 L 288.7 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="272.7" y="131.8">Proton Motive Force</text>
+<path d="M 148.4 102.0 C 148.4 78.0, 640.4 78.0, 640.4 104.0" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<path d="M 148.4 102.0 C 148.4 78.0, 894.2 78.0, 894.2 113.0" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="521.3" y="74.0">Membrane Hyperpolarization</text>
+<path d="M 256.7 167.6 L 394.6 208.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<path d="M 182.2 169.6 L 222.1 209.6" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<path d="M 371.4 169.6 L 272.0 361.3" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="321.7" y="261.5">Radial Symplastic Flow</text>
+<path d="M 837.5 158.6 L 334.5 361.3" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<path d="M 667.6 275.0 L 365.0 361.7" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="516.3" y="314.4">Transcellular Water</text>
+<path d="M 397.0 393.1 L 365.0 393.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="381.0" y="389.1">Endodermal Seal Check</text>
+<path d="M 774.0 370.3 C 774.0 337.3, 255.5 337.3, 255.5 361.3" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="514.7" y="333.3">Lignin Barrier</text>
+<path d="M 231.1 424.9 L 166.7 508.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="198.9" y="462.9">Endodermis to Stele</text>
+<path d="M 286.8 424.9 L 369.4 508.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<path d="M 341.8 424.9 L 569.7 508.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="455.8" y="462.9">Root-to-Shoot Xylem Stream</text>
+<path d="M 365.0 417.4 L 766.6 506.6" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<g class="ppa-node complex significant" id="node-ROOT_PM_PROTON_PUMPS" data-node-id="ROOT_PM_PROTON_PUMPS" data-loci="AT2G18960,AT4G30190" data-bin="34.3.1">
+<rect x="40.0" y="102.0" width="216.7" height="67.6" rx="8" ry="8" fill="#83bad9" />
+<text class="ppa-label" x="148.4" y="120.0">Root H+-ATPase (AHA1/2)</text>
+<text class="ppa-sub" x="148.4" y="135.4">BIN 34.3.1 -160mV Membrane Potential</text>
+<g class="ppa-subunit" data-locus="AT2G18960"><rect x="110.4" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="128.4" y="160.1">AHA1</text></g>
+<g class="ppa-subunit" data-locus="AT4G30190"><rect x="150.4" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="168.4" y="160.1">AHA2</text></g>
+</g>
+<g class="ppa-node complex significant" id="node-NITRATE_UPTAKE_NRT" data-node-id="NITRATE_UPTAKE_NRT" data-loci="AT1G12110,AT1G08090,AT5G50200" data-bin="34.4.1">
+<rect x="288.7" y="102.0" width="200.5" height="67.6" rx="8" ry="8" fill="#fdfefe" />
+<text class="ppa-label" x="389.0" y="120.0">Nitrate Influx Systems</text>
+<text class="ppa-sub" x="389.0" y="135.4">BIN 34.4.1 NRT1.1 &amp; NRT2.1/NAR2.1</text>
+<g class="ppa-subunit" data-locus="AT1G12110"><rect x="311.5" y="149.6" width="49.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="336.0" y="160.1">NRT1.1</text></g>
+<g class="ppa-subunit" data-locus="AT1G08090"><rect x="364.5" y="149.6" width="49.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="389.0" y="160.1">NRT2.1</text></g>
+<g class="ppa-subunit" data-locus="AT5G50200"><rect x="417.5" y="149.6" width="49.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="442.0" y="160.1">NAR2.1</text></g>
+</g>
+<g class="ppa-node family significant" id="node-PHOSPHATE_UPTAKE_PHT" data-node-id="PHOSPHATE_UPTAKE_PHT" data-loci="AT5G43350,AT2G38940" data-bin="34.4.2">
+<rect x="521.2" y="104.0" width="238.3" height="63.6" rx="8" ry="8" fill="#5da5ce" />
+<text class="ppa-label" x="640.4" y="122.0">Phosphate-H+ Symporters</text>
+<text class="ppa-sub" x="640.4" y="137.4">BIN 34.4.2 PHT1;1 / PHT1;4 PHR1-Regulated</text>
+<rect class="ppa-family-tile" x="628.4" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="640.4" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node simple significant" id="node-POTASSIUM_UPTAKE_AKT" data-node-id="POTASSIUM_UPTAKE_AKT" data-loci="AT2G26650" data-bin="34.2.1">
+<rect x="791.5" y="113.0" width="205.3" height="45.6" rx="8" ry="8" fill="#faede3" />
+<text class="ppa-label" x="894.2" y="131.0">Inward K+ Channel (AKT1)</text>
+<text class="ppa-sub" x="894.2" y="146.4">BIN 34.2.1 CBL1/9-CIPK23 Activated</text>
+</g>
+<g class="ppa-node complex non-significant" id="node-IRON_REDUCTION_IRT1" data-node-id="IRON_REDUCTION_IRT1" data-loci="AT1G01580,AT4G19690" data-bin="34.4.3">
+<rect x="149.2" y="209.6" width="213.4" height="67.6" rx="8" ry="8" fill="#f9e9dd" />
+<text class="ppa-label" x="255.9" y="227.6">Iron Uptake (FRO2 / IRT1)</text>
+<text class="ppa-sub" x="255.9" y="243.0">BIN 34.4.3 Strategy I Fe2+ Transporter</text>
+<g class="ppa-subunit" data-locus="AT1G01580"><rect x="217.9" y="257.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="235.9" y="267.8">FRO2</text></g>
+<g class="ppa-subunit" data-locus="AT4G19690"><rect x="257.9" y="257.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="275.9" y="267.8">IRT1</text></g>
+</g>
+<g class="ppa-node simple " id="node-HIGH_AFFINITY_K_HAK5" data-node-id="HIGH_AFFINITY_K_HAK5" data-loci="AT4G13420" data-bin="34.2.2">
+<rect x="394.6" y="220.6" width="241.0" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="515.1" y="238.6">High-Affinity K+ (HAK5)</text>
+<text class="ppa-sub" x="515.1" y="254.0">BIN 34.2.2 K+/H+ Symport Under Starvation</text>
+</g>
+<g class="ppa-node family significant" id="node-TRANSCELLULAR_AQUAPORINS" data-node-id="TRANSCELLULAR_AQUAPORINS" data-loci="AT2G45960,AT3G53420" data-bin="34.1.1">
+<rect x="667.6" y="211.6" width="220.1" height="63.6" rx="8" ry="8" fill="#90c1dd" />
+<text class="ppa-label" x="777.6" y="229.6">Aquaporins (PIP1;2 / PIP2;1)</text>
+<text class="ppa-sub" x="777.6" y="245.0">BIN 34.1.1 Transcellular Water Transport</text>
+<rect class="ppa-family-tile" x="765.6" y="259.3" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="777.6" y="259.3" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node family significant" id="node-CASP_MEMBRANE_SCAFFOLDS" data-node-id="CASP_MEMBRANE_SCAFFOLDS" data-loci="AT2G36100,AT2G36110,AT2G36120,AT2G36130,AT3G53380" data-bin="33.2.1">
+<rect x="145.9" y="361.3" width="219.1" height="63.6" rx="8" ry="8" fill="#afd3e7" />
+<text class="ppa-label" x="255.5" y="379.3">Casparian Strip Scaffolds</text>
+<text class="ppa-sub" x="255.5" y="394.7">BIN 33.2.1 CASP1–CASP5 Lignin Domain</text>
+<rect class="ppa-family-tile" x="225.5" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="237.5" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="249.5" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="261.5" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="273.5" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node simple " id="node-SGN3_RECEPTOR_INTEGRITY" data-node-id="SGN3_RECEPTOR_INTEGRITY" data-loci="AT4G20140" data-bin="30.1.4">
+<rect x="397.0" y="370.3" width="228.0" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="511.0" y="388.3">SGN3 / GSO1 Receptor Kinase</text>
+<text class="ppa-sub" x="511.0" y="403.7">BIN 30.1.4 CIF1/2 Peptide Sensing</text>
+</g>
+<g class="ppa-node simple significant" id="node-PRX64_LIGNIN_PEROXIDASE" data-node-id="PRX64_LIGNIN_PEROXIDASE" data-loci="AT5G42180" data-bin="16.2.4">
+<rect x="657.1" y="370.3" width="233.9" height="45.6" rx="8" ry="8" fill="#f2ceb2" />
+<text class="ppa-label" x="774.0" y="388.3">Peroxidase 64 (PRX64)</text>
+<text class="ppa-sub" x="774.0" y="403.7">BIN 16.2.4 Targeted Casparian Lignification</text>
+</g>
+<g class="ppa-node simple " id="node-XYLEM_POTASSIUM_SKOR" data-node-id="XYLEM_POTASSIUM_SKOR" data-loci="AT3G02850" data-bin="34.2.3">
+<rect x="43.4" y="508.9" width="211.6" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="149.2" y="526.9">Stelar K+ Outward Channel</text>
+<text class="ppa-sub" x="149.2" y="542.3">BIN 34.2.3 SKOR Xylem Loading</text>
+</g>
+<g class="ppa-node simple " id="node-XYLEM_PHOSPHATE_PHO1" data-node-id="XYLEM_PHOSPHATE_PHO1" data-loci="AT3G23430" data-bin="34.4.4">
+<rect x="287.0" y="508.9" width="209.6" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="391.8" y="526.9">SPX-EXS Pi Loader (PHO1)</text>
+<text class="ppa-sub" x="391.8" y="542.3">BIN 34.4.4 Stelar Phosphate Secretion</text>
+</g>
+<g class="ppa-node simple " id="node-XYLEM_NITRATE_NRT15" data-node-id="XYLEM_NITRATE_NRT15" data-loci="AT1G32450" data-bin="34.4.5">
+<rect x="528.6" y="508.9" width="206.0" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="631.6" y="526.9">Nitrate Exporter (NRT1.5)</text>
+<text class="ppa-sub" x="631.6" y="542.3">BIN 34.4.5 NPF7.3 Root-to-Shoot Flux</text>
+</g>
+<g class="ppa-node simple significant" id="node-XYLEM_BORON_BOR1" data-node-id="XYLEM_BORON_BOR1" data-loci="AT2G47160" data-bin="34.4.6">
+<rect x="766.6" y="508.9" width="226.9" height="45.6" rx="8" ry="8" fill="#dfedf5" />
+<text class="ppa-label" x="880.0" y="526.9">Polar Boric Acid Exporter</text>
+<text class="ppa-sub" x="880.0" y="542.3">BIN 34.4.6 BOR1 Inward Stele Polar Efflux</text>
+</g>
+<text class="ppa-caption" x="40.0" y="654.0">Radial passage of water and essential mineral ions from the root rhizosphere through epidermis, cortex, the endodermal Casparian</text>
+<text class="ppa-caption" x="40.0" y="668.9">strip barrier, and into the ascending xylem transpirational stream (PMM-12). In outer root tissues, the plasma membrane H+-ATPases</text>
+<text class="ppa-caption" x="40.0" y="683.7">(AHA1/AHA2) generate a -160 mV potential that powers influx of nitrate (NRT1.1, NRT2.1/NAR2.1), phosphate (PHT1;1/PHT1;4),</text>
+<text class="ppa-caption" x="40.0" y="698.6">potassium (AKT1, HAK5), and iron (FRO2/IRT1). Apoplastic solutes are halted at the endodermis by the Casparian strip, an</text>
+<text class="ppa-caption" x="40.0" y="713.4">impermeable ring of lignin organized by CASP1-5 scaffolds, SGN3/GSO1 receptor kinase, and PRX64 peroxidase. Water flows</text>
+<text class="ppa-caption" x="40.0" y="728.3">transcellularly via PIP1;2/PIP2;1. In the central stele, minerals are loaded into xylem vessels by specialized efflux transporters</text>
+<text class="ppa-caption" x="40.0" y="743.1">(SKOR, PHO1, NRT1.5, BOR1).</text>
+</svg>

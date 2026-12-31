@@ -1,0 +1,173 @@
+# PPA-17 — Root-Tip Intercellular Signaling & CellChat Network
+# Declarative pathway source conforming to dr-richard-barker/plant-pathway-atlas schema.
+
+id: PPA-17
+title: Root-Tip Intercellular Signaling & CellChat Network
+subtitle: Gravity-sensing auxin/BR relay, LRC-Atrichoblast DAMP/JA loop, peptide CWI/immune tone, and radial coupling
+derived_from: CellChat_4_plants (CRA032965), PlantPhoneDB (Xu et al. 2022), MapMan4 BIN 17 & BIN 30
+species_anchor: arabidopsis_thaliana
+
+caption: >-
+  Intercellular signaling architecture of the Arabidopsis root apex under 1g control versus
+  3D-clinostat simulated microgravity inferred by CellChat_4_plants. Polar auxin synthesis
+  (YUC8/9, TAA1) and efflux/influx carriers (PIN2/3/7, AUX1) form an amplified LRC-Atrichoblast
+  signaling loop alongside brassinosteroid (DWF4, BRI1, BAK1), jasmonate (LOX3/4, AOC3, JAR1,
+  JAZ1/2), mechano-DAMP (PROPEP1-3, PEPR1/2), and apoplastic ROS/eATP (RBOHD/F, DORN1, HPCA1)
+  modules. Concurrently, CLE12-14/BAM1 and PSK4/PSKR1 modulate niche growth while cell-wall
+  integrity (RALF1/23-FER/LLG1) and PAMP-induced immune peptide (PIP1/2-RLK7) tone decline
+  relative to 1g controls, decoupled from endodermal CIF/GSO1 and IDA/HAE root-cap sloughing.
+
+lanes:
+  - id: gravity_auxin_br_axis
+    compartment: columella_lrc_apoplast
+    node_width: 225
+    nodes: [AUXIN_SYNTHESIS_YUC, AUXIN_EFFLUX_PIN, AUXIN_INFLUX_PERCEPTION, BR_SIGNALING_AXIS]
+
+  - id: lrc_atrichoblast_stress_loop
+    compartment: lrc_atrichoblast_interface
+    node_width: 225
+    nodes: [JA_SIGNALING_LOOP, PEP_DAMP_PEPTIDES, ROS_EATP_RELAY]
+
+  - id: peptide_cwi_immune_tone
+    compartment: epidermal_cell_wall
+    node_width: 225
+    nodes: [CLE_BAM_NICHE, PSK_GROWTH_AXIS, RALF_FER_CWI, PIP_IMMUNE_TONE]
+
+  - id: radial_barrier_sloughing
+    compartment: endodermis_cap_boundary
+    node_width: 225
+    nodes: [CIF_CASPARIAN_AXIS, IDA_LRC_SLOUGHING]
+
+nodes:
+  - id: AUXIN_SYNTHESIS_YUC
+    label: "Auxin Synthesis (YUC8/9, TAA1)"
+    sublabel: "BIN 17.1.1 IPyA Local Auxin Source"
+    kind: "family"
+    mapman_bin: "17.1.1"
+    loci: ["AT4G28720", "AT1G04180", "AT1G70560"]
+
+  - id: AUXIN_EFFLUX_PIN
+    label: "Auxin Efflux (PIN2/3/7)"
+    sublabel: "BIN 17.1.2 Polar Lateral Auxin Export"
+    kind: "family"
+    mapman_bin: "17.1.2"
+    loci: ["AT5G57090", "AT1G70940", "AT1G23080"]
+
+  - id: AUXIN_INFLUX_PERCEPTION
+    label: "Auxin Influx & TIR1/AFB1"
+    sublabel: "BIN 17.1.3 AUX1 Uptake & Nuclear Relay"
+    kind: "complex"
+    mapman_bin: "17.1.3"
+    loci: ["AT2G38120", "AT3G62980", "AT4G03190"]
+
+  - id: BR_SIGNALING_AXIS
+    label: "Brassinosteroid (BRI1/BAK1)"
+    sublabel: "BIN 17.3.1 DWF4 -> BRI1/BAK1 Kinase"
+    kind: "complex"
+    mapman_bin: "17.3.1"
+    loci: ["AT3G50660", "AT4G39400", "AT4G33430"]
+
+  - id: JA_SIGNALING_LOOP
+    label: "Jasmonate (LOX/AOC/JAR1-JAZ)"
+    sublabel: "BIN 17.7.1 Mechano-Oxylipin Relay"
+    kind: "family"
+    mapman_bin: "17.7.1"
+    loci: ["AT1G17420", "AT1G72520", "AT3G25780", "AT2G06050", "AT2G46370", "AT1G19180", "AT1G74950"]
+
+  - id: PEP_DAMP_PEPTIDES
+    label: "Mechano-DAMP (PROPEP-PEPR)"
+    sublabel: "BIN 30.2.1 PROPEP1-3 -> PEPR1/2"
+    kind: "complex"
+    mapman_bin: "30.2.1"
+    loci: ["AT5G64900", "AT5G64890", "AT5G64905", "AT1G73080", "AT1G17750"]
+
+  - id: ROS_EATP_RELAY
+    label: "Apoplastic ROS & eATP"
+    sublabel: "BIN 21.1 RBOHD/F -> DORN1 / HPCA1"
+    kind: "complex"
+    mapman_bin: "21.1"
+    loci: ["AT5G47910", "AT1G64060", "AT5G60300", "AT5G49760"]
+
+  - id: CLE_BAM_NICHE
+    label: "CLE Peptides (CLE12-14/BAM1)"
+    sublabel: "BIN 30.2.2 Root Niche Maintenance"
+    kind: "complex"
+    mapman_bin: "30.2.2"
+    loci: ["AT1G68795", "AT1G73965", "AT1G63245", "AT3G23920", "AT1G75820"]
+
+  - id: PSK_GROWTH_AXIS
+    label: "Phytosulfokine (PSK4-PSKR1)"
+    sublabel: "BIN 30.2.3 Cell Elongation Peptide"
+    kind: "complex"
+    mapman_bin: "30.2.3"
+    loci: ["AT3G49780", "AT2G02220"]
+
+  - id: RALF_FER_CWI
+    label: "Cell-Wall Integrity (RALF-FER)"
+    sublabel: "BIN 30.2.4 RALF1/23 -> FER / LLG1 / THE1"
+    kind: "complex"
+    mapman_bin: "30.2.4"
+    loci: ["AT1G02900", "AT3G16570", "AT3G51550", "AT5G56170", "AT5G54380"]
+
+  - id: PIP_IMMUNE_TONE
+    label: "Immune Peptides (PIP1/2-RLK7)"
+    sublabel: "BIN 30.2.5 PAMP-Induced Immune Tone"
+    kind: "complex"
+    mapman_bin: "30.2.5"
+    loci: ["AT3G61430", "AT3G53420", "AT1G09970"]
+
+  - id: CIF_CASPARIAN_AXIS
+    label: "Casparian Strip (CIF1/2-GSO1)"
+    sublabel: "BIN 30.2.6 Stele-to-Endodermis Barrier"
+    kind: "complex"
+    mapman_bin: "30.2.6"
+    loci: ["AT1G47960", "AT4G34600", "AT4G20140"]
+
+  - id: IDA_LRC_SLOUGHING
+    label: "Root-Cap Sloughing (IDA-HAE)"
+    sublabel: "BIN 30.2.7 IDA/IDL1 -> HAE / HSL2"
+    kind: "complex"
+    mapman_bin: "30.2.7"
+    loci: ["AT1G68765", "AT3G25655", "AT4G28490", "AT5G65710"]
+
+edges:
+  - from: AUXIN_SYNTHESIS_YUC
+    to: AUXIN_EFFLUX_PIN
+    class: flux
+    label: "Local IAA Supply"
+  - from: AUXIN_EFFLUX_PIN
+    to: AUXIN_INFLUX_PERCEPTION
+    class: flux
+    label: "LRC <-> Atrichoblast Relay"
+  - from: AUXIN_INFLUX_PERCEPTION
+    to: BR_SIGNALING_AXIS
+    class: flux
+    label: "Growth Co-Activation"
+  - from: AUXIN_EFFLUX_PIN
+    to: JA_SIGNALING_LOOP
+    class: flux
+    label: "Mechano-Auxin Crosstalk"
+  - from: JA_SIGNALING_LOOP
+    to: PEP_DAMP_PEPTIDES
+    class: flux
+    label: "DAMP Amplification"
+  - from: PEP_DAMP_PEPTIDES
+    to: ROS_EATP_RELAY
+    class: flux
+    label: "De Novo ROS/eATP Wave"
+  - from: AUXIN_INFLUX_PERCEPTION
+    to: CLE_BAM_NICHE
+    class: flux
+    label: "Meristem Patterning"
+  - from: RALF_FER_CWI
+    to: PIP_IMMUNE_TONE
+    class: flux
+    label: "CWI-Immune Attenuation"
+  - from: CLE_BAM_NICHE
+    to: CIF_CASPARIAN_AXIS
+    class: flux
+    label: "Radial Boundary"
+  - from: RALF_FER_CWI
+    to: IDA_LRC_SLOUGHING
+    class: flux
+    label: "LRC Turnover"

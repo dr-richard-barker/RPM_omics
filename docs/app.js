@@ -108,6 +108,11 @@ const FIGURES = [
     src: "assets/fig20_cellchat_root_communication.png",
     title: "Figure 20. Comparative Root-Tip Cell-Cell Communication (CellChat_4_plants)",
     caption: "CellChat v2 across 973 TAIR10 Arabidopsis L-R pairs (17 pathways): 3D clinorotation surges total interactions +52.0% (1,724 -> 2,621) and weight +21.8% (0.252 -> 0.307), driven by a reciprocal LRC <-> Atrichoblast hotspot (5.17x; PIN2-AUX1, YUC9-AUX1, JAR1-JAZ1), with 4.28x AUXIN_Transport, 23.8x BR_Signaling, de novo ROS_eATP, and suppressed PIP_Immune/RALF."
+  },
+  {
+    src: "assets/fig21_ppa_cellchat_spatial.png",
+    title: "Figure 21. Plant Pathway Atlas Projection of CellChat & Spatial Root Niches (PPA-01..PPA-17)",
+    caption: "Declarative plantpath projections: (a) native PPA-17 Root Intercellular Signaling (YUC/PIN/AUX1 +2.18 to +3.07 log2 flow, PEP_DAMP +1.32, ROS_eATP +0.79 vs. PIP_Immune -0.85, IDA -1.06); (b) PPA-12 Transportome epidermal dichotomy (TIP -1.85, PIP -1.51, AHA -1.46, V-ATPase -0.97); (c) PPA-16 Plasmodesmata (RALF/FER -0.91 vs. CLV3/CLV1 +0.61, PDCB +0.39); (d) 17-map x 7-context spatial-niche heatmap."
   }
 ];
 
@@ -131,6 +136,21 @@ const PATHWAY_MAPS = [
     src: "assets/pathway_atlas/PPA-05_CARA_Col0_Dark.svg",
     title: "PPA-05: ROS & Redox Homeostasis (13/13 addressable nodes)",
     caption: "RBOH, SOD, Foyer-Halliwell-Asada cycle, catalases, and thioredoxins in CARA Col-0 Dark Flight vs. Ground."
+  },
+  {
+    src: "assets/pathway_atlas/PPA-17_CellChat_3D_vs_1g.svg",
+    title: "PPA-17: Root-Tip Intercellular Signaling (CellChat_4_plants 3D vs. 1g)",
+    caption: "Native declarative PPA map of CellChat differential signaling flow across auxin (PIN/AUX1/YUC), BR, JA, PEP-DAMP, ROS/eATP, CLE, RALF, PIP immune, CIF, and IDA axes."
+  },
+  {
+    src: "assets/pathway_atlas/PPA-12_Transportome_Atr_vs_Tri.svg",
+    title: "PPA-12: Plant Transportome (Atrichoblast - Trichoblast Dichotomy)",
+    caption: "Epidermal divergence showing trichoblast preservation of TIP/PIP aquaporins and AHA/V-ATPase proton pumps versus atrichoblast downregulation."
+  },
+  {
+    src: "assets/pathway_atlas/PPA-16_Plasmodesmata_Atrichoblast.svg",
+    title: "PPA-16: Plasmodesmata Gating & Apoplastic Peptides (Atrichoblast 3D vs. 1g)",
+    caption: "Coordinated apoplastic (RALF-FERONIA repression, CLV3/CLV1 induction) and symplastic (PDCB pore-dilation glucanase induction) remodeling in atrichoblasts."
   }
 ];
 

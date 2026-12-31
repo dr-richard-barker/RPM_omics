@@ -1,0 +1,120 @@
+map_id	map_label	context	mean_lfc	n_nodes_measured	n_nodes_sig
+PPA-01	PPA-01: Central Metabolism Over...	QC	0.3053247302308544	11	7
+PPA-01	PPA-01: Central Metabolism Over...	Columella	0.11374483584474065	11	7
+PPA-01	PPA-01: Central Metabolism Over...	LRC	0.35173246986826523	7	7
+PPA-01	PPA-01: Central Metabolism Over...	Atrichoblast	-0.06940032245134486	9	9
+PPA-01	PPA-01: Central Metabolism Over...	Trichoblast	-0.037569168107731844	7	7
+PPA-01	PPA-01: Central Metabolism Over...	OSD-565 Root	-0.26053679154922665	12	1
+PPA-01	PPA-01: Central Metabolism Over...	OSD-565 Leaf	0.08667178562040988	12	1
+PPA-02	PPA-02: Photosynthesis	QC	-1.0086540711284775	8	0
+PPA-02	PPA-02: Photosynthesis	Columella	0.8942188200142402	2	1
+PPA-02	PPA-02: Photosynthesis	LRC		0	0
+PPA-02	PPA-02: Photosynthesis	Atrichoblast	-0.433730705421053	1	1
+PPA-02	PPA-02: Photosynthesis	Trichoblast	-1.2355011043758366	1	1
+PPA-02	PPA-02: Photosynthesis	OSD-565 Root	0.033002791857601056	10	1
+PPA-02	PPA-02: Photosynthesis	OSD-565 Leaf	0.11992727650019133	10	0
+PPA-03	PPA-03: Calvin-Benson Cycle	QC	0.661721179893374	5	3
+PPA-03	PPA-03: Calvin-Benson Cycle	Columella	0.12341106004315751	3	1
+PPA-03	PPA-03: Calvin-Benson Cycle	LRC	-0.02354898500782948	3	3
+PPA-03	PPA-03: Calvin-Benson Cycle	Atrichoblast	-0.6605250974138565	2	2
+PPA-03	PPA-03: Calvin-Benson Cycle	Trichoblast	-0.2949498854695736	3	2
+PPA-03	PPA-03: Calvin-Benson Cycle	OSD-565 Root	-0.06678389763538961	12	0
+PPA-03	PPA-03: Calvin-Benson Cycle	OSD-565 Leaf	-0.12099844072094613	12	0
+PPA-04	PPA-04: Cellular Respiration	QC	0.20073464471584446	12	9
+PPA-04	PPA-04: Cellular Respiration	Columella	0.0909056962979295	11	7
+PPA-04	PPA-04: Cellular Respiration	LRC	-0.014293263391840727	8	8
+PPA-04	PPA-04: Cellular Respiration	Atrichoblast	-0.16671477722985945	10	7
+PPA-04	PPA-04: Cellular Respiration	Trichoblast	0.488343803038229	12	12
+PPA-04	PPA-04: Cellular Respiration	OSD-565 Root	-0.23237050638876022	15	1
+PPA-04	PPA-04: Cellular Respiration	OSD-565 Leaf	0.20658823477197158	15	0
+PPA-05	PPA-05: Reactive Oxygen Species...	QC	0.00885226437105131	10	3
+PPA-05	PPA-05: Reactive Oxygen Species...	Columella	0.05295424628161911	10	7
+PPA-05	PPA-05: Reactive Oxygen Species...	LRC	-0.05967905426886076	8	7
+PPA-05	PPA-05: Reactive Oxygen Species...	Atrichoblast	-0.6021468475409628	10	7
+PPA-05	PPA-05: Reactive Oxygen Species...	Trichoblast	-0.5422135853097799	9	8
+PPA-05	PPA-05: Reactive Oxygen Species...	OSD-565 Root	0.015443690655203547	13	0
+PPA-05	PPA-05: Reactive Oxygen Species...	OSD-565 Leaf	-0.024157178455589127	13	1
+PPA-06	PPA-06: Lipid Metabolism	QC	0.22023709548349124	9	5
+PPA-06	PPA-06: Lipid Metabolism	Columella	0.042153353088574666	10	5
+PPA-06	PPA-06: Lipid Metabolism	LRC	0.2636553454508046	8	5
+PPA-06	PPA-06: Lipid Metabolism	Atrichoblast	0.3851568094436362	6	5
+PPA-06	PPA-06: Lipid Metabolism	Trichoblast	-0.33733933208847555	8	8
+PPA-06	PPA-06: Lipid Metabolism	OSD-565 Root	-0.12389506070507023	12	0
+PPA-06	PPA-06: Lipid Metabolism	OSD-565 Leaf	-0.05664043535735225	12	0
+PPA-07	PPA-07: Nitrogen	QC	0.4657921072990163	10	6
+PPA-07	PPA-07: Nitrogen	Columella	0.08994825806079222	7	5
+PPA-07	PPA-07: Nitrogen	LRC	-0.04773367210899175	8	6
+PPA-07	PPA-07: Nitrogen	Atrichoblast	-0.245363122196389	6	3
+PPA-07	PPA-07: Nitrogen	Trichoblast	0.1427156891173158	9	7
+PPA-07	PPA-07: Nitrogen	OSD-565 Root	-0.13229467044659418	12	0
+PPA-07	PPA-07: Nitrogen	OSD-565 Leaf	-0.20304670374502762	12	1
+PPA-08	PPA-08: Specialized	QC	-0.15343492765721095	5	3
+PPA-08	PPA-08: Specialized	Columella	-0.27625118084947764	4	4
+PPA-08	PPA-08: Specialized	LRC	-0.9709689439455199	3	3
+PPA-08	PPA-08: Specialized	Atrichoblast	-1.4232677587979456	4	3
+PPA-08	PPA-08: Specialized	Trichoblast	-1.3869598592995127	5	3
+PPA-08	PPA-08: Specialized	OSD-565 Root	-0.1811719804038812	12	2
+PPA-08	PPA-08: Specialized	OSD-565 Leaf	0.10396625555842143	12	0
+PPA-09	PPA-09: Phytohormone Networks	QC	0.19885426591784439	9	5
+PPA-09	PPA-09: Phytohormone Networks	Columella	0.47319777402379914	7	3
+PPA-09	PPA-09: Phytohormone Networks	LRC	0.15714272514452723	9	7
+PPA-09	PPA-09: Phytohormone Networks	Atrichoblast	0.31954139590687036	8	8
+PPA-09	PPA-09: Phytohormone Networks	Trichoblast	-0.1284139067278895	10	8
+PPA-09	PPA-09: Phytohormone Networks	OSD-565 Root	-0.11553505527371903	12	0
+PPA-09	PPA-09: Phytohormone Networks	OSD-565 Leaf	-0.07895374050496987	12	1
+PPA-10	PPA-10: Biotic	QC	-0.6027432129244696	8	3
+PPA-10	PPA-10: Biotic	Columella	-1.049100152678437	5	3
+PPA-10	PPA-10: Biotic	LRC	-0.7963378955504078	9	6
+PPA-10	PPA-10: Biotic	Atrichoblast	-0.7551061776761712	8	6
+PPA-10	PPA-10: Biotic	Trichoblast	-1.540633640613148	7	7
+PPA-10	PPA-10: Biotic	OSD-565 Root	-0.06638660417154592	12	0
+PPA-10	PPA-10: Biotic	OSD-565 Leaf	0.06835114516514586	12	0
+PPA-11	PPA-11: Protein Quality Control	QC	0.028474530572899042	6	2
+PPA-11	PPA-11: Protein Quality Control	Columella	0.5345581545445265	9	2
+PPA-11	PPA-11: Protein Quality Control	LRC	0.37677114793037836	6	4
+PPA-11	PPA-11: Protein Quality Control	Atrichoblast	0.006330478696627862	5	5
+PPA-11	PPA-11: Protein Quality Control	Trichoblast	-0.17238093472447197	10	10
+PPA-11	PPA-11: Protein Quality Control	OSD-565 Root	-0.14353719247087243	12	0
+PPA-11	PPA-11: Protein Quality Control	OSD-565 Leaf	0.009614180697501836	12	1
+PPA-12	PPA-12: Plant Transportome	QC	0.28499749479766395	7	5
+PPA-12	PPA-12: Plant Transportome	Columella	0.2914914933104696	6	3
+PPA-12	PPA-12: Plant Transportome	LRC	-0.2685678929092432	6	5
+PPA-12	PPA-12: Plant Transportome	Atrichoblast	-0.5201418289055283	6	5
+PPA-12	PPA-12: Plant Transportome	Trichoblast	0.3285187532767165	8	8
+PPA-12	PPA-12: Plant Transportome	OSD-565 Root	0.15455649060010632	12	0
+PPA-12	PPA-12: Plant Transportome	OSD-565 Leaf	0.019596992243179356	12	0
+PPA-13	PPA-13: Phloem Vasculature Sucrose	QC	-0.3478277084706651	4	3
+PPA-13	PPA-13: Phloem Vasculature Sucrose	Columella	0.12905050834906026	6	3
+PPA-13	PPA-13: Phloem Vasculature Sucrose	LRC	-0.543199026956599	6	6
+PPA-13	PPA-13: Phloem Vasculature Sucrose	Atrichoblast	-0.3455321980498197	7	5
+PPA-13	PPA-13: Phloem Vasculature Sucrose	Trichoblast	-0.3914811913585083	6	6
+PPA-13	PPA-13: Phloem Vasculature Sucrose	OSD-565 Root	-0.16024726974407302	13	1
+PPA-13	PPA-13: Phloem Vasculature Sucrose	OSD-565 Leaf	-0.08176134549954425	13	0
+PPA-14	PPA-14: Root Radial Transport	QC	-0.9266316777540284	7	4
+PPA-14	PPA-14: Root Radial Transport	Columella	0.258291059156189	6	3
+PPA-14	PPA-14: Root Radial Transport	LRC	-0.46668367296760294	4	4
+PPA-14	PPA-14: Root Radial Transport	Atrichoblast	-0.8577086790104609	7	6
+PPA-14	PPA-14: Root Radial Transport	Trichoblast	-0.5009671422985552	8	8
+PPA-14	PPA-14: Root Radial Transport	OSD-565 Root	-0.18910914807467122	14	0
+PPA-14	PPA-14: Root Radial Transport	OSD-565 Leaf	-1.0037941319546386	14	3
+PPA-15	PPA-15: Stomata Guard Cell Osmo...	QC	-0.0016915285453497234	7	1
+PPA-15	PPA-15: Stomata Guard Cell Osmo...	Columella	0.5654239161657447	5	2
+PPA-15	PPA-15: Stomata Guard Cell Osmo...	LRC	-0.2931135601142764	7	6
+PPA-15	PPA-15: Stomata Guard Cell Osmo...	Atrichoblast	-0.7300580547354691	6	4
+PPA-15	PPA-15: Stomata Guard Cell Osmo...	Trichoblast	0.3111178543796377	6	6
+PPA-15	PPA-15: Stomata Guard Cell Osmo...	OSD-565 Root	-0.15354744263907727	13	0
+PPA-15	PPA-15: Stomata Guard Cell Osmo...	OSD-565 Leaf	-0.051871748053655346	13	0
+PPA-16	PPA-16: Plasmodesmata Gating	QC	0.2708603896523787	6	4
+PPA-16	PPA-16: Plasmodesmata Gating	Columella	0.014918067185465012	4	2
+PPA-16	PPA-16: Plasmodesmata Gating	LRC	-0.799874416561768	3	2
+PPA-16	PPA-16: Plasmodesmata Gating	Atrichoblast	0.13068679808200923	4	3
+PPA-16	PPA-16: Plasmodesmata Gating	Trichoblast	-0.016422007679576994	4	4
+PPA-16	PPA-16: Plasmodesmata Gating	OSD-565 Root	-0.006510767958136589	12	0
+PPA-16	PPA-16: Plasmodesmata Gating	OSD-565 Leaf	-0.39889782570286636	12	0
+PPA-17	PPA-17: Root-Tip Intercellular ...	QC	0.023094506208817898	13	7
+PPA-17	PPA-17: Root-Tip Intercellular ...	Columella	0.1928078596031904	10	6
+PPA-17	PPA-17: Root-Tip Intercellular ...	LRC	-0.344457242066968	11	10
+PPA-17	PPA-17: Root-Tip Intercellular ...	Atrichoblast	-0.08131032243242782	12	11
+PPA-17	PPA-17: Root-Tip Intercellular ...	Trichoblast	0.08172365953812538	11	11
+PPA-17	PPA-17: Root-Tip Intercellular ...	OSD-565 Root	-0.16059848842680646	13	0
+PPA-17	PPA-17: Root-Tip Intercellular ...	OSD-565 Leaf	0.02226916677409703	13	2

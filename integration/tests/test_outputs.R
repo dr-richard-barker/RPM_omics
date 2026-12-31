@@ -48,4 +48,14 @@ if (file.exists(cc_glob) && file.exists(cc_flow)) {
   stopifnot(nrow(cf) >= 10, all(c("pathway_name", "flow_ck", "flow_3d", "wilcox_padj") %in% colnames(cf)))
 }
 
+# Verify Plant Pathway Atlas CellChat + Spatial outputs
+ppa_mat <- file.path(integ_dir, "results", "pathway_atlas_spatial_cellchat", "ppa_16map_spatial_niche_matrix.tsv")
+ppa_nod <- file.path(integ_dir, "results", "pathway_atlas_spatial_cellchat", "ppa_projected_nodes_detail.tsv")
+if (file.exists(ppa_mat) && file.exists(ppa_nod)) {
+  pm <- read.delim(ppa_mat, sep = "\t", stringsAsFactors = FALSE)
+  pn <- read.delim(ppa_nod, sep = "\t", stringsAsFactors = FALSE)
+  stopifnot(nrow(pm) >= 100, length(unique(pm$map_id)) >= 17)
+  stopifnot(nrow(pn) >= 40, "PPA-17" %in% pn$map_id)
+}
+
 message("[Tests] All automated integration checks passed.")
