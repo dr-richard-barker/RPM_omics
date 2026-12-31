@@ -1,14 +1,22 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-31",
   "kpis": {
     "total_reads": 688263558,
     "qc_cells": 27653,
     "col_ck_cells": 13696,
     "col_3d_cells": 13957,
     "cell_types": 9,
-    "concordant_meta_genes": 138,
+    "concordant_meta_genes": 127,
     "cara_samples_deconvolved": 36,
-    "physiospace_axes": 20
+    "physiospace_axes": 20,
+    "main_figures": 13,
+    "supplementary_figures": 20,
+    "ppa_svg_maps": 11,
+    "cellchat_interactions_1g": 1724,
+    "cellchat_interactions_3d": 2621,
+    "spoke_kg_nodes": 67,
+    "spoke_kg_edges": 87,
+    "abai_qc_verdict": "clear"
   },
   "celltype_proportions": [
     {

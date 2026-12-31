@@ -161,7 +161,7 @@ const SUPP_FIGURES = [
     category: "scrnaseq",
     src: "assets/supplementary/umap_clusters_by_condition.png",
     title: "Figure S8. Unsupervised Seurat SNN Cluster Embedding (Resolution 0.8) by Condition",
-    caption: "Unsupervised Louvain/SNN clustering (integrated_snn_res.0.8) of CRA032965 split by control versus simulated microgravity prior to biological lineage annotation, confirming clean batch integration across conditions without condition-specific technical clusters."
+    caption: "Unsupervised Louvain shared-nearest-neighbor (SNN) clustering (integrated_snn_res.0.8; 30 principal components, Seurat v6 CCA/RPCA integration) of all 27,653 QC-filtered CRA032965 Arabidopsis root-tip cells split by condition (Col_CK 1g control, n = 13,696 vs. Col_3D 3D clinostat, n = 13,957) prior to biological lineage annotation. Every unsupervised cluster contains cells from both conditions, verifying clean cross-sample integration without batch-specific artifacts."
   },
   {
     badge: "Figure S9",
@@ -175,7 +175,7 @@ const SUPP_FIGURES = [
     category: "scrnaseq",
     src: "assets/supplementary/dotplot_canonical_markers.png",
     title: "Figure S10. Canonical Root Lineage Marker Specificity Dotplot",
-    caption: "Dotplot displaying percentage of expressing cells (dot size) and Z-scaled average expression (color intensity) for canonical Arabidopsis root-tip lineage markers across all nine annotated cell types in CRA032965."
+    caption: "Seurat DotPlot displaying percentage of expressing cells (circle diameter) and Z-scaled average log-normalized expression (color scale) for canonical Arabidopsis thaliana root-tip lineage markers (WOX5 for QC, PIN3/PIN7 for Columella, SMB/BEARSKIN for LRC, GL2/WER for Atrichoblast, CPC/RHD6 for Trichoblast, CO2 for Cortex, SCR/MYB36 for Endodermis, WOL/APL for Pericycle and Vascular stele) across all 27,653 cells of CRA032965, validating lineage identity against Denyer et al. (2019) and Shahan et al. (2022)."
   },
   {
     badge: "Figure S11",
@@ -196,49 +196,49 @@ const SUPP_FIGURES = [
     category: "scrnaseq",
     src: "assets/supplementary/go_enrichment_bp_dotplot.png",
     title: "Figure S13. Global CRA032965 GO Biological Process Enrichment (3D Clinostat vs. 1g)",
-    caption: "Over-representation analysis (clusterProfiler, org.At.tair.db GO:BP, BH padj < 0.05) of global pseudobulk/all-cell DEGs between 3D clinostat and 1g control in CRA032965, highlighting ribosome biogenesis, hypoxia/oxygen levels, heat acclimation, and cell-wall organization."
+    caption: "Over-representation analysis (clusterProfiler::enrichGO, org.At.tair.db GO Biological Process, Benjamini-Hochberg padj < 0.05) of global CRA032965 differential expression (Col_3D vs. Col_CK; n = 27,653 cells; Wilcoxon test, |avg_log2FC| >= 0.25, padj < 0.05). Dot size encodes gene count, x-axis shows GeneRatio, and color encodes BH-adjusted p-value, highlighting conserved ribosome/rRNA biogenesis alongside protoplast-sensitive hypoxia, heat acclimation, and cell-wall organization terms."
   },
   {
     badge: "Figure S14",
     category: "scrnaseq",
     src: "assets/supplementary/go_enrichment_bp_LRC_dotplot.png",
     title: "Figure S14. Lateral Root Cap (LRC)-Specific GO Biological Process Enrichment",
-    caption: "Lineage-specific GO:BP over-representation analysis (BH padj < 0.05) restricted to Lateral Root Cap (LRC) DEGs (n = 7,276 cells), showing concentrated enrichment of translational machinery, oxidative stress buffering, and root-cap secretory remodeling."
+    caption: "Lineage-specific GO:BP over-representation analysis (clusterProfiler, org.At.tair.db, BH padj < 0.05) restricted to Lateral Root Cap (LRC) DEGs between 3D clinostat (n = 4,575 cells) and 1g control (n = 2,701 cells; total n = 7,276 LRC cells in CRA032965). Demonstrates concentrated LRC enrichment of cytoplasmic translation, ribosome assembly, oxidative stress buffering, and secretory cell-wall remodeling consistent with the expanding LRC signaling hub identified by ggPlantmap and CellChat_4_plants."
   },
   {
     badge: "Figure S15",
     category: "scrnaseq",
     src: "assets/supplementary/pseudotime_LRC_Columella_by_condition.png",
     title: "Figure S15. Slingshot Pseudotime Trajectory Density Along the QC-Columella-LRC Lineage",
-    caption: "Condition-stratified Slingshot pseudotime density distributions across Quiescent Center, Columella, and Lateral Root Cap trajectories in CRA032965, showing accelerated distal root-cap maturation and accumulation of mature LRC states under 3D clinorotation."
+    caption: "Condition-stratified Slingshot differentiation pseudotime density distributions anchored at the Quiescent Center (QC) and extending distally through Columella statocytes and Lateral Root Cap (LRC) cells in CRA032965 (Col_CK 1g control vs. Col_3D 3D clinostat). Illustrates accelerated distal cap maturation and accumulation of late-pseudotime LRC states under 3D clinorotation, corroborating the 19.72% -> 32.78% LRC expansion and counterfactual compositional partitioning."
   },
   {
     badge: "Figure S16",
     category: "biophysics",
     src: "assets/supplementary/fig1a_gravity_series.png",
     title: "Figure S16. Virtual Root Auxin Distribution Across Fractional Gravity Regimes (0g to 1g)",
-    caption: "Cell-based Virtual Root biophysical simulations (CARA_GeneLab_AWG, CC0-1.0) illustrating steady-state auxin concentration fields across the Arabidopsis root apex from orbital microgravity (0g) through lunar (0.16g), Martian (0.38g), and terrestrial (1.0g) gravity vectors."
+    caption: "Cell-based Virtual Root biophysical auxin-transport simulations (CARA_GeneLab_AWG, CC0-1.0; Grieneisen et al. / Barker et al. open model) mapping steady-state indole-3-acetic acid (IAA) concentration fields across the Arabidopsis root apex from orbital microgravity (0g) through lunar (0.16g), Martian (0.38g), and terrestrial (1.0g) gravity vectors. Demonstrates progressive collapse of lateral epidermal auxin asymmetry as gravitational acceleration decreases below 0.3g."
   },
   {
     badge: "Figure S17",
     category: "biophysics",
     src: "assets/supplementary/fig1b_asymmetry_curve.png",
     title: "Figure S17. Gravity-Response Lateral Auxin Asymmetry Dose-Response Curve",
-    caption: "Quantitative Virtual Root dose-response curve plotting lateral epidermal auxin asymmetry index as a function of gravitational acceleration g, establishing the physical sensitivity threshold below which directional gravitropic bias collapses."
+    caption: "Quantitative Virtual Root dose-response curve (CARA_GeneLab_AWG, CC0-1.0) plotting the lateral epidermal auxin asymmetry index across continuous gravitational acceleration (0g to 1.0g). Defines the nonlinear physical sensitivity threshold below which directional gravitropic auxin bias vanishes, contextualizing why orbital flight (0g) and 3D clinorotation (<1e-3 g) produce randomized root growth angles (OSD-121: 51.2 deg vs. 45.3 deg, p < 1e-4)."
   },
   {
     badge: "Figure S18",
     category: "biophysics",
     src: "assets/supplementary/fig2_auxin_carriers.png",
     title: "Figure S18. CARA (OSD-120) Auxin Carrier Transcriptional Parameterization (PIN/AUX1/LAX)",
-    caption: "Differential expression profile of polar auxin efflux (PIN1-PIN7), influx (AUX1, LAX1-LAX3), and ABCB transporter families in intact CARA (OSD-120) spaceflight root tips used to parameterize the Virtual Root pin37 = 0.59 (Col-0 Dark) biophysical model."
+    caption: "Transcriptional fold-change profile of polar auxin efflux carriers (PIN1, PIN2, PIN3, PIN4, PIN7), influx symporters (AUX1, LAX1-LAX3), and ABCB transporters in intact snap-frozen CARA (OSD-120) ISS spaceflight root tips (Col-0 Dark and Light regimes). Empirically anchors the Virtual Root pin37 = 0.59 (Col-0 Dark) efflux scaling parameter, independently corroborated by CRA032965 single-cell Columella PIN3/PIN7 repression (pin37 = 0.52; PIN7 log2FC = -1.63)."
   },
   {
     badge: "Figure S19",
     category: "biophysics",
     src: "assets/fig3_model_ground_vs_flight.png",
     title: "Figure S19. Virtual Root 1g Ground vs. Orbital Microgravity Auxin Confinement",
-    caption: "Direct comparison of Virtual Root auxin fields at 1g (pin37 = 1.0) versus orbital microgravity parameterized with empirical CARA Col-0 Dark PIN3/PIN7 repression (pin37 = 0.59), showing loss of lateral redistribution bias and heightened QC/columella auxin confinement."
+    caption: "Side-by-side Virtual Root steady-state auxin simulations comparing terrestrial 1g reference (pin37 = 1.0) against orbital microgravity parameterized with empirical CARA Col-0 Dark PIN3/PIN7 repression (pin37 = 0.59; CARA_GeneLab_AWG, CC0-1.0). Shows loss of lateral auxin redistribution bias alongside heightened auxin confinement within the QC and columella stem-cell niche, linking transcriptional carrier downregulation directly to observed physical phenotypes."
   },
   {
     badge: "Figure S20",
@@ -255,77 +255,77 @@ const PATHWAY_MAPS = [
     category: "cellchat",
     src: "assets/pathway_atlas/PPA-17_CellChat_3D_vs_1g.svg",
     title: "PPA-17: Root-Tip Intercellular Signaling (CellChat_4_plants 3D vs. 1g)",
-    caption: "Native declarative Plant Pathway Atlas map of CellChat differential signaling flow (log2 ratio, 3D clinostat vs. 1g) across polar auxin (YUC/PIN/AUX1), BR, JA, PEP-DAMP, de novo ROS/eATP, CLE, PSK, RALF-FERONIA, PIP immune, CIF, and IDA axes."
+    caption: "Native declarative Plant Pathway Atlas map (studies/pathway_atlas/maps/PPA-17_root_cellchat_signaling.yaml) projected with per-gene CellChat_4_plants differential signaling flow (log2[(sum_prob_3D + 1e-4) / (sum_prob_1g + 1e-4)] across 973 expressed TAIR10 L-R pairs in CRA032965). Highlights intense activation of polar auxin (AUXIN_EFFLUX_PIN +3.07, AUXIN_INFLUX_PERCEPTION +2.54, AUXIN_SYNTHESIS_YUC +2.18), PEP_DAMP_PEPTIDES (+1.32), de novo ROS_EATP_RELAY (+0.79), and BR_SIGNALING_AXIS (+0.60) alongside suppression of PIP_IMMUNE_TONE (-0.85) and IDA_LRC_SLOUGHING (-1.06)."
   },
   {
     badge: "PPA-12 (SVG)",
     category: "epidermal",
     src: "assets/pathway_atlas/PPA-12_Transportome_Atr_vs_Tri.svg",
     title: "PPA-12: Plant Transportome (Atrichoblast - Trichoblast Dichotomy)",
-    caption: "Epidermal divergence (Atrichoblast minus Trichoblast Delta log2FC) revealing trichoblast preservation of tonoplast TIP (-1.85), plasma-membrane PIP (-1.51) aquaporins, and AHA (-1.46) / V-ATPase (-0.97) proton pumps required for tip-growing root-hair turgor."
+    caption: "Official Plant Pathway Atlas Transportome map (PPA-12; capturing 5 of 20 curated loci in the 3-way conserved 111 gene core) colored by the CRA032965 epidermal contrast (Atrichoblast minus Trichoblast Delta log2FC). Pinpoints tonoplast TIP1;1/TIP2;1 aquaporins (-1.85), plasma-membrane PIP1;1/PIP2;1 aquaporins (-1.51), PM H+-ATPase AHA1/2 (-1.46), and vacuolar V-ATPase (-0.97) proton pumps as the exact turgor machinery selectively preserved in tip-growing root-hair trichoblasts versus downregulated in non-hair atrichoblasts."
   },
   {
     badge: "PPA-16 (SVG)",
     category: "cellchat",
     src: "assets/pathway_atlas/PPA-16_Plasmodesmata_Atrichoblast.svg",
     title: "PPA-16: Plasmodesmata Gating & Apoplastic Peptides (Atrichoblast 3D vs. 1g)",
-    caption: "Coordinated apoplastic and symplastic signaling in atrichoblasts: repressed RALF-FERONIA cell-wall expansion (-0.91) paired with induced CLV3/CLV1 (+0.61) and callose-degrading PDCB glucanases (+0.39) that dilate plasmodesmata."
+    caption: "Official Plant Pathway Atlas Plasmodesmata & Intercellular Signaling map (PPA-16) projected with CRA032965 Atrichoblast 3D-clinostat vs. 1g log2FC (n = 3,496 Atrichoblast cells). Links apoplastic peptide remodeling (repressed RALF-FERONIA cell-wall integrity sensor -0.91; induced CLV3/CLV1 stem-niche feedback +0.61) directly to symplastic plasmodesmata pore-dilation beta-1,3-glucanases (PDCB1/2 +0.39), demonstrating coordinated apoplastic and symplastic adaptation."
   },
   {
     badge: "PPA-09 (SVG)",
     category: "cellchat",
     src: "assets/pathway_atlas/PPA-09_Phytohormones_CellChat.svg",
     title: "PPA-09: Phytohormone Networks (CellChat_4_plants Signaling Flow)",
-    caption: "Official Plant Pathway Atlas phytohormone crosstalk map colored by CellChat_4_plants differential signaling flow under 3D clinorotation, highlighting coordinated Auxin, Brassinosteroid, and Jasmonate amplification."
+    caption: "Official Plant Pathway Atlas Phytohormone Networks & Crosstalk map (PPA-09; 12 curated hormone biosynthesis/perception nodes across 25 TAIR10 loci) projected with CellChat_4_plants differential signaling flow (3D clinostat vs. 1g control in CRA032965). Visualizes coordinated amplification of the Auxin (4.28x, BH padj = 1.06e-7), Brassinosteroid (23.8x, padj = 1.21e-5), and Jasmonate oxylipin relay along the reciprocal LRC <-> Atrichoblast signaling axis."
   },
   {
     badge: "PPA-14 (SVG)",
     category: "epidermal",
     src: "assets/pathway_atlas/PPA-14_RadialTransport_Atr_vs_Tri.svg",
     title: "PPA-14: Root Radial Transport (Atrichoblast - Trichoblast Dichotomy)",
-    caption: "Radial solute uptake and Casparian strip barrier map colored by Atrichoblast minus Trichoblast Delta log2FC, contrasting outer epidermal transport divergence against stele-endodermis coupling."
+    caption: "Official Plant Pathway Atlas Root Radial Transport & Casparian Strip Barrier map (PPA-14; 14 nodes, 24 curated TAIR10 loci overlapping 10 Atrichoblast and 11 Trichoblast DEGs) colored by Atrichoblast minus Trichoblast Delta log2FC in CRA032965. Contrasts outer epidermal solute/water transport divergence against inner endodermal Casparian barrier homeostasis and weakened Pericycle -> Endodermis CellChat coupling."
   },
   {
     badge: "PPA-06 (SVG)",
     category: "epidermal",
     src: "assets/pathway_atlas/PPA-06_Lipid_Atrichoblast.svg",
     title: "PPA-06: Lipid Metabolism & Oxylipin Flux (Atrichoblast 3D vs. 1g)",
-    caption: "Lipid remodeling and fatty-acid/jasmonate precursor nodes projected with Atrichoblast 3D-clinostat shifts (+0.39 map mean vs. -0.34 in Trichoblasts), dissecting the ground-clinostat lipid/JA signature."
+    caption: "Official Plant Pathway Atlas Lipid Metabolism map (PPA-06; 12 nodes, 25 loci overlapping 9 Ground-RPM-only 010 genes) projected with CRA032965 Atrichoblast 3D-clinostat vs. 1g log2FC. Atrichoblasts exhibit a strong positive lipid/oxylipin shift (+0.39 map mean vs. -0.34 in Trichoblasts), mechanistically linking ground clinorotation to fatty-acid remodeling, jasmonate precursor flux, and Ribo-seq translation-exclusive lipid pathways."
   },
   {
     badge: "PPA-11 (SVG)",
     category: "epidermal",
     src: "assets/pathway_atlas/PPA-11_ProteinQC_Atr_vs_Tri.svg",
     title: "PPA-11: Protein Quality Control & ER Proteostasis (Atrichoblast - Trichoblast)",
-    caption: "Chaperone folding, ERAD, and ubiquitin-proteasome nodes colored by epidermal divergence, complementing the 3-way conserved proteostasis and Ribo-seq translational buffering findings."
+    caption: "Official Plant Pathway Atlas Protein Quality Control map (PPA-11; 12 nodes covering ER folding chaperones, unfolded protein response, ERAD, and ubiquitin-proteasome turnover; 6 Atrichoblast / 11 Trichoblast DEGs) colored by Atrichoblast minus Trichoblast Delta log2FC. Complements the conserved 127-gene chaperone priming (HSP70-9) and >80% CRA028542 Ribo-seq translational buffering findings."
   },
   {
     badge: "PPA-09 (CARA)",
     category: "cara",
     src: "assets/pathway_atlas/PPA-09_CARA_Col0_Dark.svg",
     title: "PPA-09: Phytohormone Networks (CARA Col-0 Dark Orbital Flight vs. Ground)",
-    caption: "Auxin, ABA, JA, GA, and ethylene modules colored by intact ISS CARA (OSD-120) Col-0 Dark Flight vs. Ground mean log2FC."
+    caption: "Official Plant Pathway Atlas Phytohormone Networks & Crosstalk map (PPA-09; 12/12 addressable nodes covered) projected with intact ISS orbital spaceflight RNA-seq from CARA (NASA OSDR OSD-120, Col-0 Dark Flight vs. Ground Control, mean node log2FC, Okabe-Ito diverging scale). Captures orbital auxin efflux repression (PIN3/PIN7 pin37 = 0.59) alongside ABA, jasmonate, gibberellin, and ethylene crosstalk in snap-frozen root tips."
   },
   {
     badge: "PPA-14 (CARA)",
     category: "cara",
     src: "assets/pathway_atlas/PPA-14_CARA_Col0_Dark.svg",
     title: "PPA-14: Root Radial Transport (CARA Col-0 Dark Orbital Flight vs. Ground)",
-    caption: "Radial solute uptake from epidermis through cortex and endodermis to xylem under intact ISS CARA Col-0 Dark Flight vs. Ground."
+    caption: "Official Plant Pathway Atlas Root Radial Transport & Casparian Strip map (PPA-14; 14/14 addressable nodes covered) projected with intact ISS orbital CARA (OSD-120) Col-0 Dark Flight vs. Ground Control mean log2FC. Traces radial water, nutrient, and hormone transport from outer epidermis through cortex and endodermal Casparian strip to vascular xylem under true orbital microgravity."
   },
   {
     badge: "PPA-10 (CARA)",
     category: "cara",
     src: "assets/pathway_atlas/PPA-10_CARA_Col0_Dark.svg",
     title: "PPA-10: Biotic & Abiotic Stress Signaling (CARA Col-0 Dark Orbital Flight)",
-    caption: "Heat shock factors, CBF/DREB regulon, MAPK cascades, and PTI immune signaling in intact ISS CARA Col-0 Dark Flight vs. Ground."
+    caption: "Official Plant Pathway Atlas Biotic & Abiotic Stress Signaling map (PPA-10; 12/12 addressable nodes covered) projected with intact ISS orbital CARA (OSD-120) Col-0 Dark Flight vs. Ground Control mean log2FC. Highlights heat-shock factor (HSF), CBF/DREB, MAPK cascade, and PTI immune signaling modules that diverge sharply between intact orbital flight roots and protoplasted ground clinostat cells."
   },
   {
     badge: "PPA-05 (CARA)",
     category: "cara",
     src: "assets/pathway_atlas/PPA-05_CARA_Col0_Dark.svg",
     title: "PPA-05: ROS & Redox Homeostasis (CARA Col-0 Dark Orbital Flight)",
-    caption: "RBOH, SOD, Foyer-Halliwell-Asada cycle, catalases, and thioredoxins in intact ISS CARA Col-0 Dark Flight vs. Ground, corroborating the 2.9x Redox_decoder orbital redox load."
+    caption: "Official Plant Pathway Atlas ROS & Redox Homeostasis map (PPA-05; 13/13 addressable nodes covered) projected with intact ISS orbital CARA (OSD-120) Col-0 Dark Flight vs. Ground Control mean log2FC. Maps NADPH oxidase (RBOH), superoxide dismutase (SOD), Foyer-Halliwell-Asada ascorbate-glutathione cycle (including APX2 +4.8 log2FC in Dark vs. -2.6 in Light), catalases, and thioredoxins, corroborating the 2.9-fold Redox_decoder orbital redox load."
   }
 ];
 

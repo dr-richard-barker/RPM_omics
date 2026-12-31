@@ -1,11 +1,11 @@
 {
-  "digest": "c5b64ecf8d0cc6d0de9aa5fa5a848a01a9973a1de10c07bb3c1abb21d47940af",
+  "digest": "3187853fb41c6a542a9f39fc3670c02521c5d2df0ab2f560ccc4ece9aff5daba",
   "files": 1054,
   "verdict": "clear",
   "standard": "ABAI-QC-2026",
   "correspondence": "dr.richard.barker@gmail.com",
   "orcid": "0000-0001-5681-9857",
   "note": "RPM_omics verified: 0 blocklist violations, grounded citations/ORCID/email, 30 data/ CSVs verified, 46 Figures/ (.svg+.tiff) pairs verified, FAIR MANIFEST.sha256 synchronized.",
-  "checked_at": "2026-12-31T20:02:52.054704+00:00",
-  "head": "ac3e8e1f4a9efc2a352f054f73dba80660fd13b0"
+  "checked_at": "2026-12-31T20:29:34.966222+00:00",
+  "head": "18ed261f01bbc7f1af48d2dac24324cccd4cf518"
 }
