@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 920 680" width="920" height="680" data-theme="light" data-map-id="PPA-10" data-base-width="920" data-illustrations="off"><defs><style>
+:root {
+  --ppa-bg: #ffffff;
+  --ppa-ink: #0f172a;
+  --ppa-ink-soft: #475569;
+  --ppa-node-fill: #f8fafc;
+  --ppa-node-stroke: #1e293b;
+  --ppa-hairline: #cbd5e1;
+  --ppa-edge: #475569;
+  --ppa-compartment-fill: rgba(15, 23, 42, 0.035);
+  --ppa-compartment-stroke: rgba(15, 23, 42, 0.22);
+  --ppa-accent: #0284c7;
+  --ppa-up: #D55E00;
+  --ppa-down: #0072B2;
+  --ppa-illust-panel-fill: rgba(15, 23, 42, 0.025);
+  --ppa-illust-panel-stroke: rgba(15, 23, 42, 0.18);
+  --ppa-illust-stroke: #334155;
+  --ppa-illust-membrane: #cbd5e1;
+  --ppa-illust-protein: #e2e8f0;
+  --ppa-illust-accent: #0284c7;
+  --ppa-illust-green: #059669;
+  --ppa-illust-chloroplast: rgba(5, 150, 105, 0.14);
+  --ppa-illust-amber: #b45309;
+  --ppa-illust-mito: rgba(217, 119, 6, 0.14);
+  --ppa-illust-mito-inner: rgba(255, 255, 255, 0.55);
+  --ppa-illust-purple: #7e22ce;
+  --ppa-illust-purple-fill: rgba(126, 34, 206, 0.12);
+  --ppa-illust-blue: #1d4ed8;
+  --ppa-illust-blue-fill: rgba(29, 78, 216, 0.12);
+}
+:root[data-theme="dark"] {
+  --ppa-bg: #0b0f17;
+  --ppa-ink: #f1f5f9;
+  --ppa-ink-soft: #94a3b8;
+  --ppa-node-fill: #151c28;
+  --ppa-node-stroke: #cbd5e1;
+  --ppa-hairline: #334155;
+  --ppa-edge: #94a3b8;
+  --ppa-compartment-fill: rgba(255, 255, 255, 0.04);
+  --ppa-compartment-stroke: rgba(255, 255, 255, 0.25);
+  --ppa-accent: #38bdf8;
+  --ppa-up: #ea580c;
+  --ppa-down: #38bdf8;
+  --ppa-illust-panel-fill: rgba(255, 255, 255, 0.03);
+  --ppa-illust-panel-stroke: rgba(255, 255, 255, 0.2);
+  --ppa-illust-stroke: #94a3b8;
+  --ppa-illust-membrane: #475569;
+  --ppa-illust-protein: #1e293b;
+  --ppa-illust-accent: #38bdf8;
+  --ppa-illust-green: #34d399;
+  --ppa-illust-chloroplast: rgba(52, 211, 153, 0.15);
+  --ppa-illust-amber: #fbbf24;
+  --ppa-illust-mito: rgba(251, 191, 36, 0.14);
+  --ppa-illust-mito-inner: rgba(15, 23, 42, 0.55);
+  --ppa-illust-purple: #c084fc;
+  --ppa-illust-purple-fill: rgba(192, 132, 252, 0.14);
+  --ppa-illust-blue: #60a5fa;
+  --ppa-illust-blue-fill: rgba(96, 165, 250, 0.15);
+}
+
+.ppa-canvas { fill: var(--ppa-bg, #ffffff); }
+text { font-family: 'DejaVu Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: var(--ppa-ink); }
+.ppa-title { font-size: 20.0px; font-weight: 700; fill: var(--ppa-ink); }
+.ppa-subtitle { font-size: 12.0px; fill: var(--ppa-ink-soft); }
+.ppa-caption { font-size: 11.0px; fill: var(--ppa-ink-soft); line-height: 1.4; }
+.ppa-label { font-size: 12.0px; font-weight: 600; text-anchor: middle; }
+.ppa-sub { font-size: 9.5px; fill: var(--ppa-ink-soft); font-weight: 400; text-anchor: middle; }
+.ppa-subunit-text { font-size: 8.5px; font-weight: 600; fill: var(--ppa-ink); text-anchor: middle; }
+.ppa-edge-label {
+  font-size: 9.5px;
+  fill: var(--ppa-ink-soft);
+  font-weight: 500;
+  text-anchor: middle;
+  paint-order: stroke fill;
+  stroke: var(--ppa-bg, #ffffff);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+.ppa-compartment-band {
+  fill: var(--ppa-compartment-fill);
+  stroke: var(--ppa-compartment-stroke);
+  stroke-width: 1.5px;
+  stroke-dasharray: 6 3;
+  rx: 10px;
+}
+.ppa-compartment-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+}
+
+.ppa-node {
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+.ppa-node:hover {
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.15));
+}
+.ppa-node rect, .ppa-node circle, .ppa-node path {
+  stroke: var(--ppa-node-stroke);
+  stroke-width: 1.5px;
+  transition: fill 0.25s ease, stroke 0.25s ease;
+}
+.ppa-node.significant rect {
+  stroke-width: 2.5px;
+  stroke: var(--ppa-ink);
+}
+.ppa-node.non-significant rect {
+  stroke-width: 1.0px;
+  stroke-dasharray: 3 2;
+  stroke: var(--ppa-hairline);
+}
+.ppa-illustration-layer {
+  pointer-events: none;
+}
+.ppa-illust-caption {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+.ppa-illust-micro {
+  font-size: 8px;
+  font-weight: 600;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+svg[data-illustrations="off"] .ppa-illustration-layer,
+svg.ppa-no-illustrations .ppa-illustration-layer {
+  display: none;
+}
+</style>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ppa-edge)" /></marker>
+<marker id="inhibit" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><line x1="5" y1="1" x2="5" y2="9" stroke="var(--ppa-edge)" stroke-width="2" /></marker>
+</defs>
+<rect class="ppa-canvas" width="920" height="680" />
+<text class="ppa-title" x="40.0" y="36.0">Biotic &amp; Abiotic Stress Pathways</text>
+<text class="ppa-subtitle" x="40.0" y="56.0">Pattern-triggered immunity (PTI), MAPK cascades, CBF/DREB regulon, and heat shock factors</text>
+<rect class="ppa-compartment-band" x="38.7" y="62.0" width="697.0" height="133.6" />
+<text class="ppa-compartment-title" x="52.7" y="80.0">Plasma Membrane</text>
+<rect class="ppa-compartment-band" x="14.0" y="213.6" width="746.4" height="237.3" />
+<text class="ppa-compartment-title" x="28.0" y="231.6">Cytosol</text>
+<rect class="ppa-compartment-band" x="23.8" y="468.9" width="726.8" height="129.6" />
+<text class="ppa-compartment-title" x="37.8" y="486.9">Nucleus</text>
+<path d="M 273.3 135.8 L 305.3 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="289.3" y="131.8">flg22 Perception</text>
+<path d="M 492.2 135.8 L 524.2 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="508.2" y="131.8">Phosphorylation</text>
+<path d="M 363.8 158.6 L 218.5 253.6" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<path d="M 266.5 287.5 L 298.5 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="282.5" y="283.5">Cascade Activation</text>
+<path d="M 356.4 321.3 L 163.9 517.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="260.2" y="415.6">Transcriptional Activation</text>
+<path d="M 450.4 540.8 C 774.4 540.8, 774.4 393.1, 734.4 393.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="778.4" y="466.9">CRT/DRE Elements</text>
+<path d="M 265.4 540.8 C 225.4 540.8, 225.4 393.1, 286.0 393.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<path d="M 724.6 540.8 C 764.6 540.8, 764.6 287.5, 707.2 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="768.6" y="414.1">HSE Promoters</text>
+<path d="M 482.4 540.8 C 0.0 540.8, 0.0 393.1, 40.0 393.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<g class="ppa-node complex non-significant" id="node-PRR_FLS2_BAK1" data-node-id="PRR_FLS2_BAK1" data-loci="AT5G46330,AT4G33430" data-bin="20.1.1">
+<rect x="64.7" y="102.0" width="208.6" height="67.6" rx="8" ry="8" fill="#d0e5f0" />
+<text class="ppa-label" x="169.0" y="120.0">FLS2 / BAK1 Receptor Core</text>
+<text class="ppa-sub" x="169.0" y="135.4">BIN 20.1.1 PAMP Perception</text>
+<g class="ppa-subunit" data-locus="AT5G46330"><rect x="131.0" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="149.0" y="160.1">FLS2</text></g>
+<g class="ppa-subunit" data-locus="AT4G33430"><rect x="171.0" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="189.0" y="160.1">BAK1</text></g>
+</g>
+<g class="ppa-node simple non-significant" id="node-BIK1_RECEPTOR_KINASE" data-node-id="BIK1_RECEPTOR_KINASE" data-loci="AT2G39660" data-bin="20.1.2">
+<rect x="305.3" y="113.0" width="187.0" height="45.6" rx="8" ry="8" fill="#f8e4d4" />
+<text class="ppa-label" x="398.7" y="131.0">BIK1 / PBL Kinase Relay</text>
+<text class="ppa-sub" x="398.7" y="146.4">BIN 20.1.2 RLCK Phosphorylation</text>
+</g>
+<g class="ppa-node simple non-significant" id="node-RBOHD_BURST" data-node-id="RBOHD_BURST" data-loci="AT5G47910" data-bin="20.1.3">
+<rect x="524.2" y="113.0" width="185.4" height="45.6" rx="8" ry="8" fill="#f5dcc8" />
+<text class="ppa-label" x="617.0" y="131.0">RBOHD NADPH Oxidase</text>
+<text class="ppa-sub" x="617.0" y="146.4">BIN 20.1.3 Oxidative Burst</text>
+</g>
+<g class="ppa-node complex non-significant" id="node-MAPKKK_MAPKK_MODULE" data-node-id="MAPKKK_MAPKK_MODULE" data-loci="AT4G08500,AT1G51660,AT3G21220" data-bin="20.2.1">
+<rect x="67.1" y="253.6" width="199.4" height="67.6" rx="8" ry="8" fill="#f2f7fb" />
+<text class="ppa-label" x="166.8" y="271.6">MEKK1 &amp; MKK4 / MKK5</text>
+<text class="ppa-sub" x="166.8" y="287.0">BIN 20.2.1 Upstream Kinase Module</text>
+<g class="ppa-subunit" data-locus="AT4G08500"><rect x="105.6" y="301.3" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="126.8" y="311.8">MEKK1</text></g>
+<g class="ppa-subunit" data-locus="AT1G51660"><rect x="152.1" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="170.1" y="311.8">MKK4</text></g>
+<g class="ppa-subunit" data-locus="AT3G21220"><rect x="192.1" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="210.1" y="311.8">MKK5</text></g>
+</g>
+<g class="ppa-node complex non-significant" id="node-MPK3_MPK6_KINASES" data-node-id="MPK3_MPK6_KINASES" data-loci="AT3G45640,AT2G43790" data-bin="20.2.2">
+<rect x="298.5" y="253.6" width="182.1" height="67.6" rx="8" ry="8" fill="#f8e5d5" />
+<text class="ppa-label" x="389.5" y="271.6">MPK3 &amp; MPK6 Cascade</text>
+<text class="ppa-sub" x="389.5" y="287.0">BIN 20.2.2 Dual Phosphorylation</text>
+<g class="ppa-subunit" data-locus="AT3G45640"><rect x="351.5" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="369.5" y="311.8">MPK3</text></g>
+<g class="ppa-subunit" data-locus="AT2G43790"><rect x="391.5" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="409.5" y="311.8">MPK6</text></g>
+</g>
+<g class="ppa-node family non-significant" id="node-HSP70_CHAPERONE_CORE" data-node-id="HSP70_CHAPERONE_CORE" data-loci="AT3G12580,AT5G02500" data-bin="20.4.2">
+<rect x="512.6" y="255.6" width="194.7" height="63.6" rx="8" ry="8" fill="#f9eadd" />
+<text class="ppa-label" x="609.9" y="273.6">Hsp70 Chaperone Family</text>
+<text class="ppa-sub" x="609.9" y="289.0">BIN 20.4.2 Protein Refolding Core</text>
+<rect class="ppa-family-tile" x="597.9" y="303.3" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="609.9" y="303.3" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node family non-significant" id="node-HSP90_PROTEIN_COMPLEX" data-node-id="HSP90_PROTEIN_COMPLEX" data-loci="AT5G52640,AT5G56030" data-bin="20.4.3">
+<rect x="40.0" y="361.3" width="214.0" height="63.6" rx="8" ry="8" fill="#faede3" />
+<text class="ppa-label" x="147.0" y="379.3">Hsp90 Molecular Machinery</text>
+<text class="ppa-sub" x="147.0" y="394.7">BIN 20.4.3 Client Conformation</text>
+<rect class="ppa-family-tile" x="135.0" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="147.0" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node simple non-significant" id="node-PROLINE_OSMOPROTECTANTS" data-node-id="PROLINE_OSMOPROTECTANTS" data-loci="AT2G39800" data-bin="20.3.3">
+<rect x="286.0" y="370.3" width="198.9" height="45.6" rx="8" ry="8" fill="#fdf8f5" />
+<text class="ppa-label" x="385.4" y="388.3">Proline Synthase (P5CS1)</text>
+<text class="ppa-sub" x="385.4" y="403.7">BIN 20.3.3 Osmotic Adjustment</text>
+</g>
+<g class="ppa-node family non-significant" id="node-COR_GENE_EFFECTORS" data-node-id="COR_GENE_EFFECTORS" data-loci="AT2G42540,AT5G15960" data-bin="20.3.2">
+<rect x="516.9" y="361.3" width="217.5" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="625.6" y="379.3">COR15A &amp; KIN1 Effectors</text>
+<text class="ppa-sub" x="625.6" y="394.7">BIN 20.3.2 Cold-Regulated Polypeptides</text>
+<rect class="ppa-family-tile" x="613.6" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="625.6" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node simple non-significant" id="node-WRKY33_TF_HUB" data-node-id="WRKY33_TF_HUB" data-loci="AT2G38470" data-bin="20.2.3">
+<rect x="49.8" y="517.9" width="183.6" height="45.6" rx="8" ry="8" fill="#e18c49" />
+<text class="ppa-label" x="141.6" y="535.9">WRKY33 Immune Hub</text>
+<text class="ppa-sub" x="141.6" y="551.3">BIN 20.2.3 Camalexin &amp; Defense</text>
+</g>
+<g class="ppa-node family non-significant" id="node-CBF_DREB1_REGULON" data-node-id="CBF_DREB1_REGULON" data-loci="AT4G25490,AT4G25470,AT4G25480" data-bin="20.3.1">
+<rect x="265.4" y="508.9" width="185.0" height="63.6" rx="8" ry="8" fill="#f0c6a5" />
+<text class="ppa-label" x="357.9" y="526.9">CBF1 / CBF2 / CBF3</text>
+<text class="ppa-sub" x="357.9" y="542.3">BIN 20.3.1 AP2/ERF Cold Masters</text>
+<rect class="ppa-family-tile" x="339.9" y="556.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="351.9" y="556.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="363.9" y="556.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node family non-significant" id="node-HSFA_MASTER_FACTORS" data-node-id="HSFA_MASTER_FACTORS" data-loci="AT4G17750,AT2G26150" data-bin="20.4.1">
+<rect x="482.4" y="508.9" width="242.2" height="63.6" rx="8" ry="8" fill="#f0c6a5" />
+<text class="ppa-label" x="603.5" y="526.9">Heat Shock Factors (HSFs)</text>
+<text class="ppa-sub" x="603.5" y="542.3">BIN 20.4.1 HSFA1A / HSFA2 Thermotolerance</text>
+<rect class="ppa-family-tile" x="591.5" y="556.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="603.5" y="556.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<text class="ppa-caption" x="40.0" y="654.0">Integrated plant defense and acclimation pathways. Plasma membrane pattern recognition receptors (FLS2/BAK1) perceive bacterial</text>
+<text class="ppa-caption" x="40.0" y="668.9">flagellin (flg22), activating BIK1 transphosphorylation and triggering the canonical MPK3/MPK6 signaling cascade. Concurrently,</text>
+<text class="ppa-caption" x="40.0" y="683.7">environmental temperature and osmotic fluctuations activate the CBF1-3/DREB regulon for cold/freezing tolerance and HSFA1/HSFA2</text>
+<text class="ppa-caption" x="40.0" y="698.6">for heat shock protein (HSP70/90) chaperone induction. | Data: OSD-120 CARA (Col-0 Dark FLT vs GC) | Organism: Arabidopsis</text>
+<text class="ppa-caption" x="40.0" y="713.4">thaliana | Coverage: 12/12 nodes (100%) | Aggregator: mean</text>
+</svg>

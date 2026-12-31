@@ -2,7 +2,7 @@
 
 **Authors:** Richard J. Barker¹\* (ORCID: `0000-0001-5681-9857`) *[Add co-authors and affiliations]*  
 ¹Purdue University / Collaborative Science Environment (CoSE), West Lafayette, IN, USA  
-\*Correspondence: *[Insert corresponding email]*
+\*Correspondence: *dr.richard.barker@gmail.com*
 
 ---
 

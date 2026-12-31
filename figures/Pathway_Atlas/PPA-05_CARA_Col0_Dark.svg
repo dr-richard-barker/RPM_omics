@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 920 780" width="920" height="780" data-theme="light" data-map-id="PPA-05" data-base-width="920" data-illustrations="off"><defs><style>
+:root {
+  --ppa-bg: #ffffff;
+  --ppa-ink: #0f172a;
+  --ppa-ink-soft: #475569;
+  --ppa-node-fill: #f8fafc;
+  --ppa-node-stroke: #1e293b;
+  --ppa-hairline: #cbd5e1;
+  --ppa-edge: #475569;
+  --ppa-compartment-fill: rgba(15, 23, 42, 0.035);
+  --ppa-compartment-stroke: rgba(15, 23, 42, 0.22);
+  --ppa-accent: #0284c7;
+  --ppa-up: #D55E00;
+  --ppa-down: #0072B2;
+  --ppa-illust-panel-fill: rgba(15, 23, 42, 0.025);
+  --ppa-illust-panel-stroke: rgba(15, 23, 42, 0.18);
+  --ppa-illust-stroke: #334155;
+  --ppa-illust-membrane: #cbd5e1;
+  --ppa-illust-protein: #e2e8f0;
+  --ppa-illust-accent: #0284c7;
+  --ppa-illust-green: #059669;
+  --ppa-illust-chloroplast: rgba(5, 150, 105, 0.14);
+  --ppa-illust-amber: #b45309;
+  --ppa-illust-mito: rgba(217, 119, 6, 0.14);
+  --ppa-illust-mito-inner: rgba(255, 255, 255, 0.55);
+  --ppa-illust-purple: #7e22ce;
+  --ppa-illust-purple-fill: rgba(126, 34, 206, 0.12);
+  --ppa-illust-blue: #1d4ed8;
+  --ppa-illust-blue-fill: rgba(29, 78, 216, 0.12);
+}
+:root[data-theme="dark"] {
+  --ppa-bg: #0b0f17;
+  --ppa-ink: #f1f5f9;
+  --ppa-ink-soft: #94a3b8;
+  --ppa-node-fill: #151c28;
+  --ppa-node-stroke: #cbd5e1;
+  --ppa-hairline: #334155;
+  --ppa-edge: #94a3b8;
+  --ppa-compartment-fill: rgba(255, 255, 255, 0.04);
+  --ppa-compartment-stroke: rgba(255, 255, 255, 0.25);
+  --ppa-accent: #38bdf8;
+  --ppa-up: #ea580c;
+  --ppa-down: #38bdf8;
+  --ppa-illust-panel-fill: rgba(255, 255, 255, 0.03);
+  --ppa-illust-panel-stroke: rgba(255, 255, 255, 0.2);
+  --ppa-illust-stroke: #94a3b8;
+  --ppa-illust-membrane: #475569;
+  --ppa-illust-protein: #1e293b;
+  --ppa-illust-accent: #38bdf8;
+  --ppa-illust-green: #34d399;
+  --ppa-illust-chloroplast: rgba(52, 211, 153, 0.15);
+  --ppa-illust-amber: #fbbf24;
+  --ppa-illust-mito: rgba(251, 191, 36, 0.14);
+  --ppa-illust-mito-inner: rgba(15, 23, 42, 0.55);
+  --ppa-illust-purple: #c084fc;
+  --ppa-illust-purple-fill: rgba(192, 132, 252, 0.14);
+  --ppa-illust-blue: #60a5fa;
+  --ppa-illust-blue-fill: rgba(96, 165, 250, 0.15);
+}
+
+.ppa-canvas { fill: var(--ppa-bg, #ffffff); }
+text { font-family: 'DejaVu Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: var(--ppa-ink); }
+.ppa-title { font-size: 20.0px; font-weight: 700; fill: var(--ppa-ink); }
+.ppa-subtitle { font-size: 12.0px; fill: var(--ppa-ink-soft); }
+.ppa-caption { font-size: 11.0px; fill: var(--ppa-ink-soft); line-height: 1.4; }
+.ppa-label { font-size: 12.0px; font-weight: 600; text-anchor: middle; }
+.ppa-sub { font-size: 9.5px; fill: var(--ppa-ink-soft); font-weight: 400; text-anchor: middle; }
+.ppa-subunit-text { font-size: 8.5px; font-weight: 600; fill: var(--ppa-ink); text-anchor: middle; }
+.ppa-edge-label {
+  font-size: 9.5px;
+  fill: var(--ppa-ink-soft);
+  font-weight: 500;
+  text-anchor: middle;
+  paint-order: stroke fill;
+  stroke: var(--ppa-bg, #ffffff);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+.ppa-compartment-band {
+  fill: var(--ppa-compartment-fill);
+  stroke: var(--ppa-compartment-stroke);
+  stroke-width: 1.5px;
+  stroke-dasharray: 6 3;
+  rx: 10px;
+}
+.ppa-compartment-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+}
+
+.ppa-node {
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+.ppa-node:hover {
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.15));
+}
+.ppa-node rect, .ppa-node circle, .ppa-node path {
+  stroke: var(--ppa-node-stroke);
+  stroke-width: 1.5px;
+  transition: fill 0.25s ease, stroke 0.25s ease;
+}
+.ppa-node.significant rect {
+  stroke-width: 2.5px;
+  stroke: var(--ppa-ink);
+}
+.ppa-node.non-significant rect {
+  stroke-width: 1.0px;
+  stroke-dasharray: 3 2;
+  stroke: var(--ppa-hairline);
+}
+.ppa-illustration-layer {
+  pointer-events: none;
+}
+.ppa-illust-caption {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+.ppa-illust-micro {
+  font-size: 8px;
+  font-weight: 600;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+svg[data-illustrations="off"] .ppa-illustration-layer,
+svg.ppa-no-illustrations .ppa-illustration-layer {
+  display: none;
+}
+</style>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ppa-edge)" /></marker>
+<marker id="inhibit" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><line x1="5" y1="1" x2="5" y2="9" stroke="var(--ppa-edge)" stroke-width="2" /></marker>
+</defs>
+<rect class="ppa-canvas" width="920" height="780" />
+<text class="ppa-title" x="40.0" y="36.0">Reactive Oxygen Species (ROS) &amp; Redox Homeostasis</text>
+<text class="ppa-subtitle" x="40.0" y="56.0">Superoxide generation, dismutation, the Foyer-Halliwell-Asada cycle, catalases, and thioredoxin relays</text>
+<rect class="ppa-compartment-band" x="75.0" y="62.0" width="622.2" height="133.6" />
+<text class="ppa-compartment-title" x="89.0" y="80.0">Plasma Membrane</text>
+<rect class="ppa-compartment-band" x="14.6" y="213.6" width="742.9" height="241.3" />
+<text class="ppa-compartment-title" x="28.6" y="231.6">Chloroplast Stroma</text>
+<rect class="ppa-compartment-band" x="14.0" y="472.9" width="744.1" height="237.3" />
+<text class="ppa-compartment-title" x="28.0" y="490.9">Cytosol</text>
+<path d="M 294.1 135.8 L 326.1 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="310.1" y="131.8">Superoxide -&gt; H2O2</text>
+<path d="M 560.1 158.6 L 186.7 512.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<path d="M 520.1 158.6 L 222.6 264.6" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<path d="M 573.7 158.6 L 406.2 523.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<path d="M 257.8 287.5 L 289.8 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="273.8" y="283.5">H2O2</text>
+<path d="M 40.0 546.8 C 0.0 546.8, 0.0 287.5, 289.8 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="-4.0" y="417.1">H2O2</text>
+<path d="M 315.1 321.3 L 208.6 364.6" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="261.9" y="339.0">MDHA</text>
+<path d="M 133.7 364.6 C 133.7 340.6, 371.6 340.6, 371.6 372.3" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="252.6" y="336.6">DHA</text>
+<path d="M 484.3 395.1 L 516.3 395.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="500.3" y="391.1">GSSG -&gt; GSH</text>
+<path d="M 506.6 287.5 L 538.6 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)" stroke-dasharray="4 3" />
+<path d="M 624.2 321.3 L 610.4 620.6" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="617.3" y="466.9">Disulfide exchange</text>
+<path d="M 609.0 620.6 C 609.0 596.6, 199.1 596.6, 199.1 629.6" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="404.0" y="592.6">Monomerization</text>
+<path d="M 586.7 158.6 L 626.9 512.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="606.8" y="331.8">Peroxisomal H2O2</text>
+<g class="ppa-node complex non-significant" id="node-RBOH_BURST" data-node-id="RBOH_BURST" data-loci="AT5G47910,AT1G64060" data-bin="21.4">
+<rect x="101.0" y="102.0" width="193.1" height="67.6" rx="8" ry="8" fill="#f6ddc9" />
+<text class="ppa-label" x="197.5" y="120.0">NADPH Oxidases (RBOH)</text>
+<text class="ppa-sub" x="197.5" y="135.4">BIN 21.4 Apoplastic Burst</text>
+<g class="ppa-subunit" data-locus="AT5G47910"><rect x="153.0" y="149.6" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="174.3" y="160.1">RBOHD</text></g>
+<g class="ppa-subunit" data-locus="AT1G64060"><rect x="199.5" y="149.6" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="220.8" y="160.1">RBOHF</text></g>
+</g>
+<g class="ppa-node metabolite " id="node-APOPLAST_H2O2" data-node-id="APOPLAST_H2O2" data-loci="" data-bin="">
+<rect x="326.1" y="113.0" width="139.0" height="45.6" rx="16" ry="16" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="395.6" y="131.0">Apoplastic H2O2</text>
+<text class="ppa-sub" x="395.6" y="146.4">Cell Wall Signaling Pool</text>
+</g>
+<g class="ppa-node metabolite " id="node-METABOLIC_ROS_LEAK" data-node-id="METABOLIC_ROS_LEAK" data-loci="" data-bin="">
+<rect x="497.1" y="113.0" width="174.0" height="45.6" rx="16" ry="16" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="584.1" y="131.0">Organellar ROS Leaks</text>
+<text class="ppa-sub" x="584.1" y="146.4">PSI / PSII / Complex I/III</text>
+</g>
+<g class="ppa-node simple non-significant" id="node-FSD_SOD_PLASTID" data-node-id="FSD_SOD_PLASTID" data-loci="AT4G25100,AT5G23310,AT5G51100" data-bin="21.1">
+<rect x="59.3" y="264.6" width="198.6" height="45.6" rx="8" ry="8" fill="#deedf5" />
+<text class="ppa-label" x="158.6" y="282.6">Fe Superoxide Dismutase</text>
+<text class="ppa-sub" x="158.6" y="298.0">FSD1 / FSD2 / FSD3 (Plastidial)</text>
+</g>
+<g class="ppa-node complex non-significant" id="node-ASCORBATE_PEROXIDASE" data-node-id="ASCORBATE_PEROXIDASE" data-loci="AT1G07890,AT3G09640,AT1G77490,AT4G08390" data-bin="21.2">
+<rect x="289.8" y="253.6" width="216.8" height="67.6" rx="8" ry="8" fill="#eab082" />
+<text class="ppa-label" x="398.2" y="271.6">Ascorbate Peroxidase (APX)</text>
+<text class="ppa-sub" x="398.2" y="287.0">BIN 21.2 Ascorbate Oxidation</text>
+<g class="ppa-subunit" data-locus="AT1G07890"><rect x="320.2" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="338.2" y="311.8">APX1</text></g>
+<g class="ppa-subunit" data-locus="AT3G09640"><rect x="360.2" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="378.2" y="311.8">APX2</text></g>
+<g class="ppa-subunit" data-locus="AT1G77490"><rect x="400.2" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="418.2" y="311.8">tAPX</text></g>
+<g class="ppa-subunit" data-locus="AT4G08390"><rect x="440.2" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="458.2" y="311.8">sAPX</text></g>
+</g>
+<g class="ppa-node complex non-significant" id="node-PEROXIREDOXINS" data-node-id="PEROXIREDOXINS" data-loci="AT3G11630,AT5G06290,AT3G26060" data-bin="21.2">
+<rect x="538.6" y="253.6" width="174.2" height="67.6" rx="8" ry="8" fill="#fefbf9" />
+<text class="ppa-label" x="625.7" y="271.6">Peroxiredoxins (Prx)</text>
+<text class="ppa-sub" x="625.7" y="287.0">2-Cys Prx A/B &amp; Prx Q</text>
+<g class="ppa-subunit" data-locus="AT3G11630"><rect x="541.7" y="301.3" width="62.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="572.7" y="311.8">2CysPrxA</text></g>
+<g class="ppa-subunit" data-locus="AT5G06290"><rect x="607.7" y="301.3" width="62.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="638.7" y="311.8">2CysPrxB</text></g>
+<g class="ppa-subunit" data-locus="AT3G26060"><rect x="673.7" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="691.7" y="311.8">PrxQ</text></g>
+</g>
+<g class="ppa-node simple non-significant" id="node-MDHAR_ENZYME" data-node-id="MDHAR_ENZYME" data-loci="AT1G63940,AT3G09940,AT5G03630" data-bin="21.2">
+<rect x="40.6" y="364.6" width="186.2" height="61.0" rx="8" ry="8" fill="#fbf0e8" />
+<text class="ppa-label" x="133.7" y="382.6">Monodehydroascorbate</text>
+<text class="ppa-label" x="133.7" y="398.0">Reductase</text>
+<text class="ppa-sub" x="133.7" y="413.3">MDHAR (NADH-dependent)</text>
+</g>
+<g class="ppa-node simple non-significant" id="node-DHAR_ENZYME" data-node-id="DHAR_ENZYME" data-loci="AT1G19570,AT1G75270,AT5G16710" data-bin="21.2">
+<rect x="258.8" y="372.3" width="225.5" height="45.6" rx="8" ry="8" fill="#faefe5" />
+<text class="ppa-label" x="371.6" y="390.3">Dehydroascorbate Reductase</text>
+<text class="ppa-sub" x="371.6" y="405.7">DHAR1 / DHAR2 / DHAR3</text>
+</g>
+<g class="ppa-node complex non-significant" id="node-GLUTATHIONE_REDUCTASE" data-node-id="GLUTATHIONE_REDUCTASE" data-loci="AT3G24170,AT3G54660" data-bin="21.2">
+<rect x="516.3" y="361.3" width="215.2" height="67.6" rx="8" ry="8" fill="#e7f1f7" />
+<text class="ppa-label" x="623.9" y="379.3">Glutathione Reductase (GR)</text>
+<text class="ppa-sub" x="623.9" y="394.7">GR1 (Cyt) / GR2 (Plastid/Mito)</text>
+<g class="ppa-subunit" data-locus="AT3G24170"><rect x="592.4" y="408.9" width="29.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="607.2" y="419.4">GR1</text></g>
+<g class="ppa-subunit" data-locus="AT3G54660"><rect x="625.9" y="408.9" width="29.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="640.7" y="419.4">GR2</text></g>
+</g>
+<g class="ppa-node complex non-significant" id="node-CSD_SOD_CYT" data-node-id="CSD_SOD_CYT" data-loci="AT1G08830,AT2G28190" data-bin="21.1">
+<rect x="40.0" y="512.9" width="222.2" height="67.6" rx="8" ry="8" fill="#f8e5d6" />
+<text class="ppa-label" x="151.1" y="530.9">Cu/Zn Superoxide Dismutase</text>
+<text class="ppa-sub" x="151.1" y="546.3">CSD1 (Cyt) / CSD2 (Plastid)</text>
+<g class="ppa-subunit" data-locus="AT1G08830"><rect x="113.1" y="560.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="131.1" y="571.1">CSD1</text></g>
+<g class="ppa-subunit" data-locus="AT2G28190"><rect x="153.1" y="560.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="171.1" y="571.1">CSD2</text></g>
+</g>
+<g class="ppa-node simple non-significant" id="node-MSD_SOD_MITO" data-node-id="MSD_SOD_MITO" data-loci="AT3G10920" data-bin="21.1">
+<rect x="294.2" y="523.9" width="203.2" height="45.6" rx="8" ry="8" fill="#f9eade" />
+<text class="ppa-label" x="395.8" y="541.9">Mn Superoxide Dismutase</text>
+<text class="ppa-sub" x="395.8" y="557.3">MSD1 (Mitochondrial Matrix)</text>
+</g>
+<g class="ppa-node complex non-significant" id="node-CATALASE_SCAVENGING" data-node-id="CATALASE_SCAVENGING" data-loci="AT1G20630,AT4G35090,AT1G20620" data-bin="21.3">
+<rect x="529.4" y="512.9" width="202.7" height="67.6" rx="8" ry="8" fill="#f5d8c2" />
+<text class="ppa-label" x="630.7" y="530.9">Catalases (CAT)</text>
+<text class="ppa-sub" x="630.7" y="546.3">BIN 21.3 Peroxisomal H2O2 Removal</text>
+<g class="ppa-subunit" data-locus="AT1G20630"><rect x="572.7" y="560.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="590.7" y="571.1">CAT1</text></g>
+<g class="ppa-subunit" data-locus="AT4G35090"><rect x="612.7" y="560.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="630.7" y="571.1">CAT2</text></g>
+<g class="ppa-subunit" data-locus="AT1G20620"><rect x="652.7" y="560.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="670.7" y="571.1">CAT3</text></g>
+</g>
+<g class="ppa-node simple non-significant" id="node-NPR1_TRANSLOCATION" data-node-id="NPR1_TRANSLOCATION" data-loci="AT1G64280" data-bin="20.1">
+<rect x="88.1" y="629.6" width="222.1" height="45.6" rx="8" ry="8" fill="#f4d4bc" />
+<text class="ppa-label" x="199.1" y="647.6">NPR1 Redox Monomerization</text>
+<text class="ppa-sub" x="199.1" y="663.0">Master Immune Transcriptional Hub</text>
+</g>
+<g class="ppa-node family non-significant" id="node-GLUTAREDOXIN_FAMILY" data-node-id="GLUTAREDOXIN_FAMILY" data-loci="AT2G30540,AT3G54900,AT4G15660,AT4G15680" data-bin="21.6">
+<rect x="342.1" y="620.6" width="159.8" height="63.6" rx="8" ry="8" fill="#f9ebe0" />
+<text class="ppa-label" x="422.0" y="638.6">Glutaredoxins (Grx)</text>
+<text class="ppa-sub" x="422.0" y="654.0">CC-type / CPYC / CGFS</text>
+<rect class="ppa-family-tile" x="398.0" y="668.2" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="410.0" y="668.2" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="422.0" y="668.2" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="434.0" y="668.2" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node family non-significant" id="node-THIOREDOXIN_FAMILY" data-node-id="THIOREDOXIN_FAMILY" data-loci="AT3G51030,AT5G39950,AT1G03680,AT3G06730,AT2G35010" data-bin="21.5">
+<rect x="533.9" y="620.6" width="150.1" height="63.6" rx="8" ry="8" fill="#fefcfb" />
+<text class="ppa-label" x="609.0" y="638.6">Thioredoxins (Trx)</text>
+<text class="ppa-sub" x="609.0" y="654.0">Trx-h / Trx-m / Trx-f</text>
+<rect class="ppa-family-tile" x="579.0" y="668.2" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="591.0" y="668.2" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="603.0" y="668.2" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="615.0" y="668.2" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="627.0" y="668.2" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<text class="ppa-caption" x="40.0" y="754.2">Spatial and biochemical architecture of plant reactive oxygen species (ROS) metabolism. Covers apoplastic oxidative bursts</text>
+<text class="ppa-caption" x="40.0" y="769.1">catalyzed by respiratory burst oxidase homologs (RBOHD/F), superoxide dismutation by compartment-specific SOD isoforms (Cu/Zn-SOD,</text>
+<text class="ppa-caption" x="40.0" y="783.9">Fe-SOD, Mn-SOD), peroxide detoxification via the ascorbate-glutathione cycle (APX, MDHAR, DHAR, GR) and peroxisomal catalases, and</text>
+<text class="ppa-caption" x="40.0" y="798.8">downstream thioredoxin/glutaredoxin redox switches. | Data: OSD-120 CARA (Col-0 Dark FLT vs GC) | Organism: Arabidopsis thaliana |</text>
+<text class="ppa-caption" x="40.0" y="813.6">Coverage: 13/13 nodes (100%) | Aggregator: mean</text>
+</svg>

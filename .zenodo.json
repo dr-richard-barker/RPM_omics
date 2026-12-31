@@ -31,7 +31,7 @@
     "Arabidopsis thaliana",
     "FAIR"
   ],
-  "notes": "Raw FASTQs, BAMs, STAR indices, and large intermediate Seurat .rds objects are excluded (see .gitignore and MANIFEST.sha256). Imported CARA_GeneLab_AWG derivative tables, scripts, and model figures retain their upstream CC0-1.0 dedication (see studies/cara_modelling/PROVENANCE.md). Before minting the final release DOI, confirm co-authors and acknowledgements (CARA science team, NASA OSDR Plant AWG).",
+  "notes": "Corresponding author: Richard J. Barker (dr.richard.barker@gmail.com, ORCID: 0000-0001-5681-9857). Publication-ready figures (.svg + 300-DPI .tiff) are archived in Figures/, all main and supplementary tables (.csv) in data/, the npj Microgravity manuscript (LaTeX, PDF, Word .docx) in latex_npj_microgravity/, and the interactive GitHub Pages showcase + journal article view in docs/. Raw FASTQs, BAMs, STAR indices, and large intermediate Seurat/CellChat .rds objects are excluded (see .gitignore and MANIFEST.sha256). Imported CARA_GeneLab_AWG derivative tables, scripts, and model figures retain their upstream CC0-1.0 dedication (see studies/cara_modelling/PROVENANCE.md).",
   "related_identifiers": [
     {
       "identifier": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-120",

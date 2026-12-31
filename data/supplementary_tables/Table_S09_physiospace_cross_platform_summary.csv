@@ -1,0 +1,21 @@
+context,platform,top_pos_stress,top_pos_score,top_neg_stress,top_neg_score,hypoxia_score,heat_score,osmotic_score,wounding_score
+Atrichoblast,scRNA-seq (CRA032965),Salt,308.0,Wounding,-204.49,2.38,-3.6,-42.59,-204.49
+Columella,scRNA-seq (CRA032965),LowPH,39.97,Wounding,-230.9,-24.7,-40.04,-139.72,-230.9
+Cortex,scRNA-seq (CRA032965),LowPH,19.94,Wounding,-106.6,-0.68,-0.04,-18.46,-106.6
+Endodermis,scRNA-seq (CRA032965),LowPH,17.56,Light,-110.12,-29.61,-73.15,-43.47,-78.98
+LRC,scRNA-seq (CRA032965),Salt,308.0,Wounding,-392.18,-43.04,-25.35,-266.53,-392.18
+Pericycle,scRNA-seq (CRA032965),LowPH,308.0,Wounding,-127.42,-23.43,-37.75,-33.14,-127.42
+QC,scRNA-seq (CRA032965),LowPH,308.0,Drought.Light,-323.71,-99.25,-111.13,-244.06,-173.47
+Trichoblast,scRNA-seq (CRA032965),Herbicide,23.16,Light,-193.08,-20.73,-42.95,-23.57,-58.73
+Vascular,scRNA-seq (CRA032965),Salt,308.0,Wounding,-168.0,-2.2,4.67,-13.89,-168.0
+CRA028515_Clino3D_Root,Intact Bulk,Salt,44.08,UV,-14.05,21.24,5.93,14.69,0.42
+CRA028542_Clino3D_Ribo,Intact Bulk,Salt,13.69,Biotic.Hormone,-25.6,7.43,-4.34,1.42,2.17
+OSD-565_Clino2D_Root,Intact Bulk,Salt,0.8,Drought.Light,-52.87,-6.89,-3.36,-35.19,-8.91
+OSD-565_Clino2D_Leaf,Intact Bulk,Hormone,35.3,Nitrogen,-11.65,18.53,20.48,31.9,-1.43
+OSD-120_CARA_Col0_Light,Intact Bulk,Biotic,308.0,Light,-15.64,33.83,10.03,308.0,308.0
+OSD-120_CARA_Col0_Dark,Intact Bulk,Hormone,308.0,FeDeficiency,-2.86,43.67,2.32,43.78,308.0
+OSD-193_ISS_Root_4d,Intact Bulk,Salt,308.0,Light,-69.64,23.12,29.51,25.51,6.49
+OSD-193_ISS_Root_8d,Intact Bulk,Biotic,20.02,Light,-21.35,-4.3,-0.73,-1.28,1.06
+OSD-251_ISS_uG_vs_1G,Intact Bulk,Nitrogen,2.91,Osmotic,-206.91,-32.17,-60.49,-206.91,-8.08
+OSD-120_CARA_Consol_Light,Intact Bulk,Biotic,308.0,Light,-53.4,25.58,9.29,47.75,37.34
+OSD-120_CARA_Consol_Dark,Intact Bulk,Osmotic,308.0,FeDeficiency,-13.29,24.59,0.37,308.0,308.0

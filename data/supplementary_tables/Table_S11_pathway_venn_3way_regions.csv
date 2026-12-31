@@ -1,0 +1,15 @@
+direction,region_code,n_pathways,top_terms
+Induced,100,191,defense response to other organism; response to oxidative stress; immune response; immune system process; protein phosphorylation; innate immune response
+Induced,10,74,"photosynthesis, light harvesting in photosystem I; jasmonic acid biosynthetic process; fatty acid biosynthetic process; stamen development; androecium development; jasmonic acid metabolic process"
+Induced,1,3,cellular response to heat; DNA replication initiation; tRNA wobble base modification
+Induced,110,111,cellular response to hypoxia; response to hypoxia; response to oxygen levels; response to decreased oxygen levels; cellular response to decreased oxygen levels; cellular response to oxygen levels
+Induced,101,7,negative regulation of gene expression; mitochondrial gene expression; response to heat; nucleic acid catabolic process; RNA catabolic process; cell division
+Induced,11,3,nucleic acid transport; RNA transport; establishment of RNA localization
+Induced,111,24,ribonucleoprotein complex biogenesis; ribosome biogenesis; rRNA metabolic process; rRNA processing; ribosomal small subunit biogenesis; ribosomal large subunit biogenesis
+Repressed,100,390,DNA damage response; chromatin organization; DNA repair; chromatin remodeling; mitotic cell cycle; epigenetic regulation of gene expression
+Repressed,10,113,response to reactive oxygen species; response to hydrogen peroxide; protein complex oligomerization; heat acclimation; ATP biosynthetic process; proton motive force-driven ATP synthesis
+Repressed,1,10,rRNA metabolic process; rRNA processing; response to endoplasmic reticulum stress; regulation of response to biotic stimulus; regulation of response to external stimulus; regulation of immune system process
+Repressed,110,128,cellular response to decreased oxygen levels; cellular response to oxygen levels; cellular response to hypoxia; response to hypoxia; response to decreased oxygen levels; response to oxygen levels
+Repressed,101,2,ribosome biogenesis; ribonucleoprotein complex biogenesis
+Repressed,11,1,protein folding
+Repressed,111,1,protein maturation
