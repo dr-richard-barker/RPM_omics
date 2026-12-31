@@ -19,6 +19,7 @@ main.docx: main.tex references.bib pdf_to_png.lua
 sync-docs: main.pdf main.docx
 	cp main.pdf ../docs/assets/npj_microgravity_manuscript.pdf
 	cp main.docx ../docs/assets/npj_microgravity_manuscript.docx
+	python3 ../integration/16_build_npj_html_article.py
 
 clean:
 	rm -f main.aux main.bbl main.blg main.log main.out main.toc main.fdb_latexmk main.fls

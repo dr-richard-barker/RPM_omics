@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 920 680" width="920" height="680" data-theme="light" data-map-id="PPA-11" data-base-width="920" data-illustrations="off"><defs><style>
+:root {
+  --ppa-bg: #ffffff;
+  --ppa-ink: #0f172a;
+  --ppa-ink-soft: #475569;
+  --ppa-node-fill: #f8fafc;
+  --ppa-node-stroke: #1e293b;
+  --ppa-hairline: #cbd5e1;
+  --ppa-edge: #475569;
+  --ppa-compartment-fill: rgba(15, 23, 42, 0.035);
+  --ppa-compartment-stroke: rgba(15, 23, 42, 0.22);
+  --ppa-accent: #0284c7;
+  --ppa-up: #D55E00;
+  --ppa-down: #0072B2;
+  --ppa-illust-panel-fill: rgba(15, 23, 42, 0.025);
+  --ppa-illust-panel-stroke: rgba(15, 23, 42, 0.18);
+  --ppa-illust-stroke: #334155;
+  --ppa-illust-membrane: #cbd5e1;
+  --ppa-illust-protein: #e2e8f0;
+  --ppa-illust-accent: #0284c7;
+  --ppa-illust-green: #059669;
+  --ppa-illust-chloroplast: rgba(5, 150, 105, 0.14);
+  --ppa-illust-amber: #b45309;
+  --ppa-illust-mito: rgba(217, 119, 6, 0.14);
+  --ppa-illust-mito-inner: rgba(255, 255, 255, 0.55);
+  --ppa-illust-purple: #7e22ce;
+  --ppa-illust-purple-fill: rgba(126, 34, 206, 0.12);
+  --ppa-illust-blue: #1d4ed8;
+  --ppa-illust-blue-fill: rgba(29, 78, 216, 0.12);
+}
+:root[data-theme="dark"] {
+  --ppa-bg: #0b0f17;
+  --ppa-ink: #f1f5f9;
+  --ppa-ink-soft: #94a3b8;
+  --ppa-node-fill: #151c28;
+  --ppa-node-stroke: #cbd5e1;
+  --ppa-hairline: #334155;
+  --ppa-edge: #94a3b8;
+  --ppa-compartment-fill: rgba(255, 255, 255, 0.04);
+  --ppa-compartment-stroke: rgba(255, 255, 255, 0.25);
+  --ppa-accent: #38bdf8;
+  --ppa-up: #ea580c;
+  --ppa-down: #38bdf8;
+  --ppa-illust-panel-fill: rgba(255, 255, 255, 0.03);
+  --ppa-illust-panel-stroke: rgba(255, 255, 255, 0.2);
+  --ppa-illust-stroke: #94a3b8;
+  --ppa-illust-membrane: #475569;
+  --ppa-illust-protein: #1e293b;
+  --ppa-illust-accent: #38bdf8;
+  --ppa-illust-green: #34d399;
+  --ppa-illust-chloroplast: rgba(52, 211, 153, 0.15);
+  --ppa-illust-amber: #fbbf24;
+  --ppa-illust-mito: rgba(251, 191, 36, 0.14);
+  --ppa-illust-mito-inner: rgba(15, 23, 42, 0.55);
+  --ppa-illust-purple: #c084fc;
+  --ppa-illust-purple-fill: rgba(192, 132, 252, 0.14);
+  --ppa-illust-blue: #60a5fa;
+  --ppa-illust-blue-fill: rgba(96, 165, 250, 0.15);
+}
+
+.ppa-canvas { fill: var(--ppa-bg, #ffffff); }
+text { font-family: 'DejaVu Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: var(--ppa-ink); }
+.ppa-title { font-size: 20.0px; font-weight: 700; fill: var(--ppa-ink); }
+.ppa-subtitle { font-size: 12.0px; fill: var(--ppa-ink-soft); }
+.ppa-caption { font-size: 11.0px; fill: var(--ppa-ink-soft); line-height: 1.4; }
+.ppa-label { font-size: 12.0px; font-weight: 600; text-anchor: middle; }
+.ppa-sub { font-size: 9.5px; fill: var(--ppa-ink-soft); font-weight: 400; text-anchor: middle; }
+.ppa-subunit-text { font-size: 8.5px; font-weight: 600; fill: var(--ppa-ink); text-anchor: middle; }
+.ppa-edge-label {
+  font-size: 9.5px;
+  fill: var(--ppa-ink-soft);
+  font-weight: 500;
+  text-anchor: middle;
+  paint-order: stroke fill;
+  stroke: var(--ppa-bg, #ffffff);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+.ppa-compartment-band {
+  fill: var(--ppa-compartment-fill);
+  stroke: var(--ppa-compartment-stroke);
+  stroke-width: 1.5px;
+  stroke-dasharray: 6 3;
+  rx: 10px;
+}
+.ppa-compartment-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+}
+
+.ppa-node {
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+.ppa-node:hover {
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.15));
+}
+.ppa-node rect, .ppa-node circle, .ppa-node path {
+  stroke: var(--ppa-node-stroke);
+  stroke-width: 1.5px;
+  transition: fill 0.25s ease, stroke 0.25s ease;
+}
+.ppa-node.significant rect {
+  stroke-width: 2.5px;
+  stroke: var(--ppa-ink);
+}
+.ppa-node.non-significant rect {
+  stroke-width: 1.0px;
+  stroke-dasharray: 3 2;
+  stroke: var(--ppa-hairline);
+}
+.ppa-illustration-layer {
+  pointer-events: none;
+}
+.ppa-illust-caption {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+.ppa-illust-micro {
+  font-size: 8px;
+  font-weight: 600;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+svg[data-illustrations="off"] .ppa-illustration-layer,
+svg.ppa-no-illustrations .ppa-illustration-layer {
+  display: none;
+}
+</style>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ppa-edge)" /></marker>
+<marker id="inhibit" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><line x1="5" y1="1" x2="5" y2="9" stroke="var(--ppa-edge)" stroke-width="2" /></marker>
+</defs>
+<rect class="ppa-canvas" width="920" height="680" />
+<text class="ppa-title" x="40.0" y="36.0">Protein Quality Control &amp; Turnover</text>
+<text class="ppa-subtitle" x="40.0" y="56.0">Endoplasmic reticulum folding, ubiquitin E1-E2-E3 conjugation, 26S proteasome, and autophagy</text>
+<rect class="ppa-compartment-band" x="44.6" y="62.0" width="741.6" height="133.6" />
+<text class="ppa-compartment-title" x="58.6" y="80.0">Endoplasmic Reticulum</text>
+<rect class="ppa-compartment-band" x="14.0" y="213.6" width="802.9" height="241.3" />
+<text class="ppa-compartment-title" x="28.0" y="231.6">Cytosol</text>
+<rect class="ppa-compartment-band" x="28.8" y="472.9" width="773.2" height="133.6" />
+<text class="ppa-compartment-title" x="42.8" y="490.9">Vacuole</text>
+<path d="M 264.5 135.8 L 296.5 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="280.5" y="131.8">Nascent Polypeptide</text>
+<path d="M 508.6 135.8 L 540.6 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="524.6" y="131.8">Assisted Folding</text>
+<path d="M 581.0 158.6 L 258.6 264.6" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="419.8" y="207.6">Terminally Misfolded (ERAD)</text>
+<path d="M 289.9 287.5 L 321.9 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="305.9" y="283.5">Ub-AMP</text>
+<path d="M 517.5 287.5 L 549.5 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="533.5" y="283.5">Ub-Thioester</text>
+<path d="M 654.2 321.3 L 663.9 361.3" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="659.0" y="337.3">Polyubiquitin-Tagged Target</text>
+<path d="M 553.3 395.1 L 521.3 395.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="537.3" y="391.1">Unfolded Peptide</text>
+<path d="M 672.1 361.3 C 672.1 337.3, 142.0 337.3, 142.0 363.3" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="407.0" y="333.3">Free Ubiquitin Recycling</text>
+<path d="M 153.2 523.9 C 153.2 488.9, 400.1 488.9, 400.1 512.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="276.7" y="484.9">Autophagosome Nucleation</text>
+<path d="M 516.5 546.8 L 548.5 546.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="532.5" y="542.8">Vacuolar Fusion</text>
+<g class="ppa-node complex significant" id="node-RIBOSOME_TRANSLATION" data-node-id="RIBOSOME_TRANSLATION" data-loci="AT4G31700,AT3G49010" data-bin="28.1">
+<rect x="70.6" y="102.0" width="193.8" height="67.6" rx="8" ry="8" fill="#f4d5bd" />
+<text class="ppa-label" x="167.6" y="120.0">Cytosolic Ribosome Core</text>
+<text class="ppa-sub" x="167.6" y="135.4">BIN 28.1 80S Translation</text>
+<g class="ppa-subunit" data-locus="AT4G31700"><rect x="119.8" y="149.6" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="141.1" y="160.1">RPS6A</text></g>
+<g class="ppa-subunit" data-locus="AT3G49010"><rect x="166.3" y="149.6" width="49.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="190.8" y="160.1">RPL13A</text></g>
+</g>
+<g class="ppa-node family significant" id="node-BIP_ER_CHAPERONES" data-node-id="BIP_ER_CHAPERONES" data-loci="AT5G28540,AT5G42020" data-bin="29.1.1">
+<rect x="296.5" y="104.0" width="212.1" height="63.6" rx="8" ry="8" fill="#e4f0f6" />
+<text class="ppa-label" x="402.5" y="122.0">ER Luminal BiP Chaperones</text>
+<text class="ppa-sub" x="402.5" y="137.4">BIN 29.1.1 BiP1 / BiP2 Hsp70</text>
+<rect class="ppa-family-tile" x="390.5" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="402.5" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node simple significant" id="node-PDI_DISULFIDE_ISOMERASE" data-node-id="PDI_DISULFIDE_ISOMERASE" data-loci="AT1G21750" data-bin="29.1.2">
+<rect x="540.6" y="113.0" width="219.7" height="45.6" rx="8" ry="8" fill="#fbfdfd" />
+<text class="ppa-label" x="650.4" y="131.0">Protein Disulfide Isomerase</text>
+<text class="ppa-sub" x="650.4" y="146.4">BIN 29.1.2 PDI1 / PDI2 Oxidative Folding</text>
+</g>
+<g class="ppa-node simple significant" id="node-UBIQUITIN_E1_ACTIVATING" data-node-id="UBIQUITIN_E1_ACTIVATING" data-loci="AT2G30110" data-bin="29.2.1">
+<rect x="88.4" y="264.6" width="201.5" height="45.6" rx="8" ry="8" fill="#faeee5" />
+<text class="ppa-label" x="189.1" y="282.6">Ubiquitin-Activating E1</text>
+<text class="ppa-sub" x="189.1" y="298.0">BIN 29.2.1 UBA1 / UBA2 Adenylation</text>
+</g>
+<g class="ppa-node family significant" id="node-UBIQUITIN_E2_CONJUGATING" data-node-id="UBIQUITIN_E2_CONJUGATING" data-loci="AT1G14400,AT2G36060" data-bin="29.2.2">
+<rect x="321.9" y="255.6" width="195.6" height="63.6" rx="8" ry="8" fill="#d6e8f2" />
+<text class="ppa-label" x="419.7" y="273.6">Ubiquitin-Conjugating E2</text>
+<text class="ppa-sub" x="419.7" y="289.0">BIN 29.2.2 UBC1 / UBC2 Thioester</text>
+<rect class="ppa-family-tile" x="407.7" y="303.3" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="419.7" y="303.3" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node complex significant" id="node-CULLIN_RING_E3_LIGASES" data-node-id="CULLIN_RING_E3_LIGASES" data-loci="AT4G02570,AT2G32950" data-bin="29.2.3">
+<rect x="549.5" y="253.6" width="193.0" height="67.6" rx="8" ry="8" fill="#faefe6" />
+<text class="ppa-label" x="646.0" y="271.6">Cullin-RING E3 Ligases</text>
+<text class="ppa-sub" x="646.0" y="287.0">BIN 29.2.3 CUL1 / RBX1 Specificity</text>
+<g class="ppa-subunit" data-locus="AT4G02570"><rect x="608.0" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="626.0" y="311.8">CUL1</text></g>
+<g class="ppa-subunit" data-locus="AT2G32950"><rect x="648.0" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="666.0" y="311.8">COP1</text></g>
+</g>
+<g class="ppa-node family significant" id="node-DEUBIQUITINATING_ENZYMES" data-node-id="DEUBIQUITINATING_ENZYMES" data-loci="AT5G06600,AT3G11910" data-bin="29.3.3">
+<rect x="40.0" y="363.3" width="203.9" height="63.6" rx="8" ry="8" fill="#f8e7d9" />
+<text class="ppa-label" x="142.0" y="381.3">Deubiquitinating Enzymes</text>
+<text class="ppa-sub" x="142.0" y="396.7">BIN 29.3.3 UBP12 / UBP13 Recycling</text>
+<rect class="ppa-family-tile" x="130.0" y="410.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="142.0" y="410.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node complex " id="node-PROTEASOME_20S_BARREL" data-node-id="PROTEASOME_20S_BARREL" data-loci="AT2G27020,AT4G31300" data-bin="29.3.2">
+<rect x="275.9" y="361.3" width="245.4" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="398.6" y="379.3">20S Proteolytic Barrel</text>
+<text class="ppa-sub" x="398.6" y="394.7">BIN 29.3.2 PAG1 / PBA1 Threonine Peptidases</text>
+<g class="ppa-subunit" data-locus="AT2G27020"><rect x="360.6" y="408.9" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="378.6" y="419.4">PAG1</text></g>
+<g class="ppa-subunit" data-locus="AT4G31300"><rect x="400.6" y="408.9" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="418.6" y="419.4">PBA1</text></g>
+</g>
+<g class="ppa-node complex significant" id="node-PROTEASOME_19S_LID" data-node-id="PROTEASOME_19S_LID" data-loci="AT2G20580,AT1G53750" data-bin="29.3.1">
+<rect x="553.3" y="361.3" width="237.5" height="67.6" rx="8" ry="8" fill="#f7e2d2" />
+<text class="ppa-label" x="672.1" y="379.3">19S Regulatory Particle</text>
+<text class="ppa-sub" x="672.1" y="394.7">BIN 29.3.1 RPN1 / RPT1 Substrate Unfolding</text>
+<g class="ppa-subunit" data-locus="AT2G20580"><rect x="627.6" y="408.9" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="648.8" y="419.4">RPN1A</text></g>
+<g class="ppa-subunit" data-locus="AT1G53750"><rect x="674.1" y="408.9" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="695.3" y="419.4">RPT1A</text></g>
+</g>
+<g class="ppa-node simple significant" id="node-ATG1_KINASE_INITIATION" data-node-id="ATG1_KINASE_INITIATION" data-loci="AT3G61960" data-bin="29.4.1">
+<rect x="54.8" y="523.9" width="196.8" height="45.6" rx="8" ry="8" fill="#f5dbc6" />
+<text class="ppa-label" x="153.2" y="541.9">ATG1 Kinase Complex</text>
+<text class="ppa-sub" x="153.2" y="557.3">BIN 29.4.1 Nutrient Sensing Trigger</text>
+</g>
+<g class="ppa-node complex significant" id="node-ATG8_AUTOPHAGOSOME" data-node-id="ATG8_AUTOPHAGOSOME" data-loci="AT4G21980,AT5G45900" data-bin="29.4.2">
+<rect x="283.7" y="512.9" width="232.8" height="67.6" rx="8" ry="8" fill="#f8fbfc" />
+<text class="ppa-label" x="400.1" y="530.9">ATG8 / ATG7 Core Lipidation</text>
+<text class="ppa-sub" x="400.1" y="546.3">BIN 29.4.2 PE Conjugation &amp; Sequestration</text>
+<g class="ppa-subunit" data-locus="AT4G21980"><rect x="358.8" y="560.6" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="380.1" y="571.1">ATG8A</text></g>
+<g class="ppa-subunit" data-locus="AT5G45900"><rect x="405.3" y="560.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="423.3" y="571.1">ATG7</text></g>
+</g>
+<g class="ppa-node simple significant" id="node-VACUOLAR_VPE_PROTEASES" data-node-id="VACUOLAR_VPE_PROTEASES" data-loci="AT4G32940" data-bin="29.4.3">
+<rect x="548.5" y="523.9" width="227.6" height="45.6" rx="8" ry="8" fill="#cfe4f0" />
+<text class="ppa-label" x="662.3" y="541.9">Vacuolar Processing Enzymes</text>
+<text class="ppa-sub" x="662.3" y="557.3">BIN 29.4.3 gamma-VPE Lytic Clearance</text>
+</g>
+<text class="ppa-caption" x="40.0" y="654.0">Cellular protein homeostasis, refolding, and degradation machinery. Nascent polypeptide chains are folded in the ER lumen by BiP</text>
+<text class="ppa-caption" x="40.0" y="668.9">chaperones, calreticulin, and protein disulfide isomerases (PDI). Misfolded or regulatory proteins undergo targeted ubiquitination</text>
+<text class="ppa-caption" x="40.0" y="683.7">via sequential E1-E2-E3 cascades (including cullin-RING E3 ligases) and are degraded by the ATP-dependent 26S proteasome. Large</text>
+<text class="ppa-caption" x="40.0" y="698.6">protein aggregates and damaged organelles are sequestered into autophagosomes via the ATG8 core conjugation machinery for vacuolar</text>
+<text class="ppa-caption" x="40.0" y="713.4">lytic turnover.</text>
+</svg>

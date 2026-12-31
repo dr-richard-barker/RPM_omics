@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 920 712" width="920" height="712" data-theme="light" data-map-id="PPA-06" data-base-width="920" data-illustrations="off"><defs><style>
+:root {
+  --ppa-bg: #ffffff;
+  --ppa-ink: #0f172a;
+  --ppa-ink-soft: #475569;
+  --ppa-node-fill: #f8fafc;
+  --ppa-node-stroke: #1e293b;
+  --ppa-hairline: #cbd5e1;
+  --ppa-edge: #475569;
+  --ppa-compartment-fill: rgba(15, 23, 42, 0.035);
+  --ppa-compartment-stroke: rgba(15, 23, 42, 0.22);
+  --ppa-accent: #0284c7;
+  --ppa-up: #D55E00;
+  --ppa-down: #0072B2;
+  --ppa-illust-panel-fill: rgba(15, 23, 42, 0.025);
+  --ppa-illust-panel-stroke: rgba(15, 23, 42, 0.18);
+  --ppa-illust-stroke: #334155;
+  --ppa-illust-membrane: #cbd5e1;
+  --ppa-illust-protein: #e2e8f0;
+  --ppa-illust-accent: #0284c7;
+  --ppa-illust-green: #059669;
+  --ppa-illust-chloroplast: rgba(5, 150, 105, 0.14);
+  --ppa-illust-amber: #b45309;
+  --ppa-illust-mito: rgba(217, 119, 6, 0.14);
+  --ppa-illust-mito-inner: rgba(255, 255, 255, 0.55);
+  --ppa-illust-purple: #7e22ce;
+  --ppa-illust-purple-fill: rgba(126, 34, 206, 0.12);
+  --ppa-illust-blue: #1d4ed8;
+  --ppa-illust-blue-fill: rgba(29, 78, 216, 0.12);
+}
+:root[data-theme="dark"] {
+  --ppa-bg: #0b0f17;
+  --ppa-ink: #f1f5f9;
+  --ppa-ink-soft: #94a3b8;
+  --ppa-node-fill: #151c28;
+  --ppa-node-stroke: #cbd5e1;
+  --ppa-hairline: #334155;
+  --ppa-edge: #94a3b8;
+  --ppa-compartment-fill: rgba(255, 255, 255, 0.04);
+  --ppa-compartment-stroke: rgba(255, 255, 255, 0.25);
+  --ppa-accent: #38bdf8;
+  --ppa-up: #ea580c;
+  --ppa-down: #38bdf8;
+  --ppa-illust-panel-fill: rgba(255, 255, 255, 0.03);
+  --ppa-illust-panel-stroke: rgba(255, 255, 255, 0.2);
+  --ppa-illust-stroke: #94a3b8;
+  --ppa-illust-membrane: #475569;
+  --ppa-illust-protein: #1e293b;
+  --ppa-illust-accent: #38bdf8;
+  --ppa-illust-green: #34d399;
+  --ppa-illust-chloroplast: rgba(52, 211, 153, 0.15);
+  --ppa-illust-amber: #fbbf24;
+  --ppa-illust-mito: rgba(251, 191, 36, 0.14);
+  --ppa-illust-mito-inner: rgba(15, 23, 42, 0.55);
+  --ppa-illust-purple: #c084fc;
+  --ppa-illust-purple-fill: rgba(192, 132, 252, 0.14);
+  --ppa-illust-blue: #60a5fa;
+  --ppa-illust-blue-fill: rgba(96, 165, 250, 0.15);
+}
+
+.ppa-canvas { fill: var(--ppa-bg, #ffffff); }
+text { font-family: 'DejaVu Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: var(--ppa-ink); }
+.ppa-title { font-size: 20.0px; font-weight: 700; fill: var(--ppa-ink); }
+.ppa-subtitle { font-size: 12.0px; fill: var(--ppa-ink-soft); }
+.ppa-caption { font-size: 11.0px; fill: var(--ppa-ink-soft); line-height: 1.4; }
+.ppa-label { font-size: 12.0px; font-weight: 600; text-anchor: middle; }
+.ppa-sub { font-size: 9.5px; fill: var(--ppa-ink-soft); font-weight: 400; text-anchor: middle; }
+.ppa-subunit-text { font-size: 8.5px; font-weight: 600; fill: var(--ppa-ink); text-anchor: middle; }
+.ppa-edge-label {
+  font-size: 9.5px;
+  fill: var(--ppa-ink-soft);
+  font-weight: 500;
+  text-anchor: middle;
+  paint-order: stroke fill;
+  stroke: var(--ppa-bg, #ffffff);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+.ppa-compartment-band {
+  fill: var(--ppa-compartment-fill);
+  stroke: var(--ppa-compartment-stroke);
+  stroke-width: 1.5px;
+  stroke-dasharray: 6 3;
+  rx: 10px;
+}
+.ppa-compartment-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+}
+
+.ppa-node {
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+.ppa-node:hover {
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.15));
+}
+.ppa-node rect, .ppa-node circle, .ppa-node path {
+  stroke: var(--ppa-node-stroke);
+  stroke-width: 1.5px;
+  transition: fill 0.25s ease, stroke 0.25s ease;
+}
+.ppa-node.significant rect {
+  stroke-width: 2.5px;
+  stroke: var(--ppa-ink);
+}
+.ppa-node.non-significant rect {
+  stroke-width: 1.0px;
+  stroke-dasharray: 3 2;
+  stroke: var(--ppa-hairline);
+}
+.ppa-illustration-layer {
+  pointer-events: none;
+}
+.ppa-illust-caption {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+.ppa-illust-micro {
+  font-size: 8px;
+  font-weight: 600;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+svg[data-illustrations="off"] .ppa-illustration-layer,
+svg.ppa-no-illustrations .ppa-illustration-layer {
+  display: none;
+}
+</style>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ppa-edge)" /></marker>
+<marker id="inhibit" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><line x1="5" y1="1" x2="5" y2="9" stroke="var(--ppa-edge)" stroke-width="2" /></marker>
+</defs>
+<rect class="ppa-canvas" width="920" height="712" />
+<text class="ppa-title" x="40.0" y="36.0">Lipid Metabolism &amp; Membrane Dynamics</text>
+<text class="ppa-subtitle" x="40.0" y="56.0">Plastid de novo fatty acid synthesis, ER eukaryotic Kennedy pathway, and peroxisomal beta-oxidation</text>
+<rect class="ppa-compartment-band" x="67.0" y="62.0" width="710.1" height="133.6" />
+<text class="ppa-compartment-title" x="81.0" y="80.0">Chloroplast Stroma</text>
+<rect class="ppa-compartment-band" x="14.0" y="213.6" width="816.0" height="133.6" />
+<text class="ppa-compartment-title" x="28.0" y="231.6">Endoplasmic Reticulum</text>
+<rect class="ppa-compartment-band" x="67.6" y="365.3" width="708.8" height="129.6" />
+<text class="ppa-compartment-title" x="81.6" y="383.3">Chloroplast Envelope</text>
+<rect class="ppa-compartment-band" x="77.8" y="512.9" width="688.4" height="129.6" />
+<text class="ppa-compartment-title" x="91.8" y="530.9">Peroxisome</text>
+<path d="M 299.4 135.8 L 331.4 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="315.4" y="131.8">Malonyl-CoA</text>
+<path d="M 532.2 135.8 L 564.2 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="548.2" y="131.8">16:0 / 18:1 ACP</text>
+<path d="M 564.2 164.0 L 269.4 252.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="416.8" y="204.4">Free Fatty Acids</text>
+<path d="M 269.4 287.5 L 301.4 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="285.4" y="283.5">LPA -&gt; PA</text>
+<path d="M 539.9 287.5 L 571.9 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="555.9" y="283.5">DAG -&gt; TAG</text>
+<path d="M 369.0 319.3 L 215.0 414.3" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="292.0" y="362.8">DAG -&gt; MGDG</text>
+<path d="M 178.0 414.3 C 178.0 381.3, 394.6 381.3, 394.6 405.3" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="286.3" y="377.3">MGDG -&gt; DGDG</text>
+<path d="M 495.0 437.1 L 527.0 437.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<path d="M 683.2 321.3 L 651.0 552.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="667.1" y="433.1">Acyl-CoA</text>
+<path d="M 553.0 584.8 L 521.0 584.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="537.0" y="580.8">Enoyl-CoA</text>
+<path d="M 326.2 584.8 L 294.2 584.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="310.2" y="580.8">Acetyl-CoA Export</text>
+<g class="ppa-node complex significant" id="node-PLASTID_ACCASE" data-node-id="PLASTID_ACCASE" data-loci="AT2G05990,AT5G16390,AT1G36160" data-bin="11.1.1">
+<rect x="93.0" y="102.0" width="206.4" height="67.6" rx="8" ry="8" fill="#f6deca" />
+<text class="ppa-label" x="196.2" y="120.0">Plastidial ACCase Complex</text>
+<text class="ppa-sub" x="196.2" y="135.4">BIN 11.1.1 Committed Step</text>
+<g class="ppa-subunit" data-locus="AT2G05990"><rect x="128.4" y="149.6" width="62.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="159.4" y="160.1">alpha-CT</text></g>
+<g class="ppa-subunit" data-locus="AT5G16390"><rect x="194.4" y="149.6" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="215.7" y="160.1">BCCP1</text></g>
+<g class="ppa-subunit" data-locus="AT1G36160"><rect x="240.9" y="149.6" width="23.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="252.4" y="160.1">BC</text></g>
+</g>
+<g class="ppa-node complex significant" id="node-FAS_ELONGATION" data-node-id="FAS_ELONGATION" data-loci="AT5G46290,AT1G74960,AT2G04540" data-bin="11.1.2">
+<rect x="331.4" y="102.0" width="200.8" height="67.6" rx="8" ry="8" fill="#f1ccaf" />
+<text class="ppa-label" x="431.8" y="120.0">Fatty Acid Synthase (FAS)</text>
+<text class="ppa-sub" x="431.8" y="135.4">BIN 11.1.2 KAS I/II/III Condensation</text>
+<g class="ppa-subunit" data-locus="AT5G46290"><rect x="373.8" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="391.8" y="160.1">KAS1</text></g>
+<g class="ppa-subunit" data-locus="AT1G74960"><rect x="413.8" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="431.8" y="160.1">KAS2</text></g>
+<g class="ppa-subunit" data-locus="AT2G04540"><rect x="453.8" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="471.8" y="160.1">KAS3</text></g>
+</g>
+<g class="ppa-node family significant" id="node-THIOESTERASE_EXPORT" data-node-id="THIOESTERASE_EXPORT" data-loci="AT1G08510,AT3G25110" data-bin="11.1.3">
+<rect x="564.2" y="104.0" width="186.9" height="63.6" rx="8" ry="8" fill="#f7e1cf" />
+<text class="ppa-label" x="657.6" y="122.0">Acyl-ACP Thioesterases</text>
+<text class="ppa-sub" x="657.6" y="137.4">BIN 11.1.3 FATB / FATA Hydrolysis</text>
+<rect class="ppa-family-tile" x="645.6" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="657.6" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node complex significant" id="node-GLYCEROL_ACYLATION_GPAT" data-node-id="GLYCEROL_ACYLATION_GPAT" data-loci="AT1G06520,AT3G57650" data-bin="11.2.1">
+<rect x="40.0" y="253.6" width="229.4" height="67.6" rx="8" ry="8" fill="#f7e1cf" />
+<text class="ppa-label" x="154.7" y="271.6">GPAT &amp; LPAT Acyltransferases</text>
+<text class="ppa-sub" x="154.7" y="287.0">BIN 11.2.1 Kennedy Pathway</text>
+<g class="ppa-subunit" data-locus="AT1G06520"><rect x="110.2" y="301.3" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="131.4" y="311.8">GPAT9</text></g>
+<g class="ppa-subunit" data-locus="AT3G57650"><rect x="156.7" y="301.3" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="177.9" y="311.8">LPAT2</text></g>
+</g>
+<g class="ppa-node family " id="node-PHOSPHATIDIC_ACID_POOL" data-node-id="PHOSPHATIDIC_ACID_POOL" data-loci="AT3G09560,AT5G42870" data-bin="11.2.2">
+<rect x="301.4" y="255.6" width="238.5" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="420.6" y="273.6">Phosphatidic Acid Phosphatase</text>
+<text class="ppa-sub" x="420.6" y="289.0">BIN 11.2.2 PAH1 / PAH2 (DAG Pool)</text>
+<rect class="ppa-family-tile" x="408.6" y="303.3" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="420.6" y="303.3" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node complex " id="node-TRIACYLGLYCEROL_DGAT" data-node-id="TRIACYLGLYCEROL_DGAT" data-loci="AT2G19450,AT3G51520" data-bin="11.2.3">
+<rect x="571.9" y="253.6" width="232.2" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="688.0" y="271.6">Diacylglycerol Acyltransferase</text>
+<text class="ppa-sub" x="688.0" y="287.0">BIN 11.2.3 DGAT1 / DGAT2 (TAG)</text>
+<g class="ppa-subunit" data-locus="AT2G19450"><rect x="643.5" y="301.3" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="664.7" y="311.8">DGAT1</text></g>
+<g class="ppa-subunit" data-locus="AT3G51520"><rect x="690.0" y="301.3" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="711.2" y="311.8">DGAT2</text></g>
+</g>
+<g class="ppa-node simple " id="node-MGDG_SYNTHASE_MGD1" data-node-id="MGDG_SYNTHASE_MGD1" data-loci="AT4G31780" data-bin="11.3.1">
+<rect x="93.6" y="414.3" width="168.7" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="178.0" y="432.3">MGDG Synthase</text>
+<text class="ppa-sub" x="178.0" y="447.7">BIN 11.3.1 MGD1 Galactolipid</text>
+</g>
+<g class="ppa-node family " id="node-DGDG_SYNTHASE_DGD1" data-node-id="DGDG_SYNTHASE_DGD1" data-loci="AT3G11670,AT4G00550" data-bin="11.3.2">
+<rect x="294.3" y="405.3" width="200.7" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="394.6" y="423.3">DGDG Synthase</text>
+<text class="ppa-sub" x="394.6" y="438.7">BIN 11.3.2 DGD1 / DGD2 Biogenesis</text>
+<rect class="ppa-family-tile" x="382.6" y="452.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="394.6" y="452.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node family significant" id="node-FATTY_ACID_DESATURASES" data-node-id="FATTY_ACID_DESATURASES" data-loci="AT3G12120,AT2G29980,AT3G11170" data-bin="11.3.3">
+<rect x="527.0" y="405.3" width="223.5" height="63.6" rx="8" ry="8" fill="#f9e8db" />
+<text class="ppa-label" x="638.7" y="423.3">Fatty Acid Desaturases (FAD)</text>
+<text class="ppa-sub" x="638.7" y="438.7">BIN 11.3.3 FAD2 / FAD3 / FAD7</text>
+<rect class="ppa-family-tile" x="620.7" y="452.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="632.7" y="452.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="644.7" y="452.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<g class="ppa-node simple " id="node-KETOACYL_THIOLASE_PED1" data-node-id="KETOACYL_THIOLASE_PED1" data-loci="AT2G33150" data-bin="11.4.3">
+<rect x="103.8" y="561.9" width="190.4" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="199.0" y="579.9">3-Ketoacyl-CoA Thiolase</text>
+<text class="ppa-sub" x="199.0" y="595.3">BIN 11.4.3 PED1 / KAT2 Cleavage</text>
+</g>
+<g class="ppa-node simple " id="node-MULTIFUNCTIONAL_MFP2" data-node-id="MULTIFUNCTIONAL_MFP2" data-loci="AT3G06860" data-bin="11.4.2">
+<rect x="326.2" y="561.9" width="194.8" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="423.6" y="579.9">Multifunctional Protein 2</text>
+<text class="ppa-sub" x="423.6" y="595.3">BIN 11.4.2 Hydratase &amp; DH (MFP2)</text>
+</g>
+<g class="ppa-node family non-significant" id="node-ACYL_COA_OXIDASE_ACX" data-node-id="ACYL_COA_OXIDASE_ACX" data-loci="AT4G16760,AT5G65110,AT1G06290" data-bin="11.4.1">
+<rect x="553.0" y="552.9" width="187.3" height="63.6" rx="8" ry="8" fill="#bddaeb" />
+<text class="ppa-label" x="646.6" y="570.9">Acyl-CoA Oxidase (ACX)</text>
+<text class="ppa-sub" x="646.6" y="586.3">BIN 11.4.1 Peroxisomal Oxidation</text>
+<rect class="ppa-family-tile" x="628.6" y="600.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="640.6" y="600.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="652.6" y="600.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+</g>
+<text class="ppa-caption" x="40.0" y="686.6">Integrated lipid biosynthesis, membrane remodeling, and turnover. De novo 16:0 and 18:0 fatty acids are synthesized by heteromeric</text>
+<text class="ppa-caption" x="40.0" y="701.4">ACCase and the FAS complex in plastids, followed by thioesterase hydrolysis (FATB/FATA). Free fatty acids export to the</text>
+<text class="ppa-caption" x="40.0" y="716.3">endoplasmic reticulum for incorporation into triacylglycerols (TAG storage) and structural galactolipids (MGDG/DGDG) by MGD1 and</text>
+<text class="ppa-caption" x="40.0" y="731.1">DGD1. Surplus or mobilizing lipids undergo peroxisomal beta-oxidation (ACX, MFP2, PED1/KAT2).</text>
+</svg>

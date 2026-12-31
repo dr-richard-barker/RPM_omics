@@ -13,15 +13,15 @@
     <div class="nav-inner">
       <a class="brand" href="#top">RPM_omics</a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#findings">Key Findings</a>
-        <a href="#figures">Figures</a>
+        <a href="manuscript.html">Article View</a>
+        <a href="#graphical-abstract">Graphical Abstract</a>
+        <a href="#figures">Main Figures (12)</a>
+        <a href="#supplementary-figures">Supplementary (20)</a>
+        <a href="#pathway-atlas">Pathway Atlas (11)</a>
         <a href="#physiospace">PhysioSpace</a>
         <a href="#auxin-phenomics">Auxin &amp; Phenomics</a>
-        <a href="#pathway-atlas">Pathway Atlas</a>
-        <a href="#redox-decoder">Redox Decoder</a>
-        <a href="#cross-species">Cross-Species Rice</a>
-        <a href="#concordance">Concordance</a>
-        <a href="#reproduce">Reproduce</a>
+        <a href="#redox-decoder">Redox</a>
+        <a href="#cross-species">Cross-Species</a>
       </nav>
     </div>
   </header>
@@ -39,19 +39,30 @@
         Richard J. Barker (ORCID: 0000-0001-5681-9857) &mdash; Purdue University / Collaborative Science Environment (CoSE)
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="assets/main.pdf" target="_blank" rel="noopener">Read Draft Manuscript (PDF)</a>
+        <a class="btn btn-crimson" href="manuscript.html">Read Interactive Article (<em>npj Microgravity</em> View)</a>
         <a class="btn btn-primary" href="assets/npj_microgravity_manuscript.pdf" target="_blank" rel="noopener">npj Microgravity Draft (PDF)</a>
-        <a class="btn" href="assets/npj_microgravity_manuscript.docx" download>npj Microgravity Draft (Word .docx)</a>
+        <a class="btn" href="assets/npj_microgravity_manuscript.docx" download>Word (.docx)</a>
+        <a class="btn" href="#supplementary-figures">Supplementary Showcase (20 Figures)</a>
         <a class="btn" href="assets/rpm_multiomics_meta.pdf" target="_blank" rel="noopener">Cross-Species Meta-Analysis (PDF)</a>
         <a class="btn" href="https://github.com/dr-richard-barker/RPM_omics" target="_blank" rel="noopener">GitHub Repository</a>
-        <a class="btn" href="#physiospace">Explore PhysioSpace Scores</a>
         <a class="btn" href="https://dr-richard-barker.github.io/virtual-root/#p=16&amp;a=42&amp;q=0.025&amp;k=0.0012&amp;c=0.59&amp;g=0&amp;m2=0&amp;m1=0&amp;d=0" target="_blank" rel="noopener">Open Virtual Root (&mu;G, pin37=0.59)</a>
       </div>
       <div class="kpi-grid" id="kpi-grid">
         <div class="kpi-card"><div class="kpi-value">27,653</div><div class="kpi-label">QC-Filtered Root Cells (9 Lineages)</div></div>
-        <div class="kpi-card"><div class="kpi-value">&lt;0.2%</div><div class="kpi-label">STARsolo vs. Cell Ranger Deviation</div></div>
-        <div class="kpi-card"><div class="kpi-value">36</div><div class="kpi-label">CARA (OSD-120) Samples Deconvolved</div></div>
-        <div class="kpi-card"><div class="kpi-value">20</div><div class="kpi-label">Plant PhysioSpace Stress Axes</div></div>
+        <div class="kpi-card"><div class="kpi-value">12 + GA</div><div class="kpi-label"><em>npj Microgravity</em> Main Figures</div></div>
+        <div class="kpi-card"><div class="kpi-value">20</div><div class="kpi-label">Supplementary Figures w/ Full Legends</div></div>
+        <div class="kpi-card"><div class="kpi-value">11</div><div class="kpi-label">Interactive Plant Pathway Atlas SVGs</div></div>
+      </div>
+    </section>
+
+    <section id="graphical-abstract">
+      <h2>Graphical Abstract &mdash; Tissue-Specific Multi-Scale Root Model</h2>
+      <div class="ga-spotlight">
+        <img id="ga-spotlight-img" src="assets/graphical_abstract_npj.png" alt="Graphical Abstract: Tissue-specific multi-scale model of plant root adaptation to RPM, simulated microgravity, and orbital spaceflight" fetchpriority="high" decoding="async">
+        <p class="ga-legend">
+          <strong>Graphical Abstract. Tissue-specific multi-scale model of plant root adaptation to simulated and orbital microgravity.</strong>
+          Integrates ground 1<em>g</em> baseline, 2D/3D clinostat &amp; RPM analogues, and ISS orbital spaceflight across molecular, cellular, and physical scales: (i) conserved monocot--eudicot core (127 concordant meta-genes; 24 shared induced GO:BP pathways led by ribosome/rRNA biogenesis) anchored in the QC, LRC, and atrichoblast niche with epidermal trichoblast divergence; (ii) reciprocal LRC&harr;Atrichoblast <em>PIN2</em>--<em>AUX1</em>, brassinosteroid, and DAMP signaling surge (<code>CellChat_4_plants</code>); (iii) monotonic rice <code>DRA013338</code> 0&thinsp;h&rarr;3&thinsp;h recovery flip accelerated by <em>qSOR1</em>; (iv) &gt;80% Ribo-seq translational buffering (<code>CRA028542</code>); and (v) orbital-exclusive oxidative/immune and DNA-repair burdens guiding future lunar/Martian BLSS crop engineering.
+        </p>
       </div>
     </section>
 
@@ -87,9 +98,25 @@
     </section>
 
     <section id="figures">
-      <h2>Manuscript Figures</h2>
-      <p class="section-intro">Click any figure to open a full-resolution zoomable view (press Esc or click outside to close).</p>
+      <h2>Main Manuscript Figures (<em>npj Microgravity</em>)</h2>
+      <p class="section-intro">All 12 numbered main-text figures aligned 1:1 with the <a href="manuscript.html">interactive article view</a> and PDF/Word drafts. Click any figure to inspect at full resolution with its complete publication legend (use &larr;/&rarr; keys to step through figures).</p>
       <div class="figure-grid" id="figure-grid"></div>
+    </section>
+
+    <section id="supplementary-figures" class="defer-render">
+      <h2>Extended &amp; Supplementary Figure Showcase (Figures S1&ndash;S20)</h2>
+      <p class="section-intro">Complete gallery of 20 additional analytical, diagnostic, deconvolution, PhysioSpace, cross-species, and Virtual Root auxin-biophysics figures generated during the study that did not fit in the main manuscript, each accompanied by its full legend.</p>
+      <div class="filter-bar">
+        <div class="pill-group" id="supp-filter-pills" role="group" aria-label="Filter supplementary figures by category">
+          <button type="button" class="filter-pill" data-cat="all" aria-pressed="true">All (20)</button>
+          <button type="button" class="filter-pill" data-cat="cross-species" aria-pressed="false">Cross-Species &amp; Meta</button>
+          <button type="button" class="filter-pill" data-cat="deconvolution" aria-pressed="false">Deconvolution &amp; PhysioSpace</button>
+          <button type="button" class="filter-pill" data-cat="scrnaseq" aria-pressed="false">scRNA-seq Diagnostics</button>
+          <button type="button" class="filter-pill" data-cat="biophysics" aria-pressed="false">Auxin Biophysics (Virtual Root)</button>
+        </div>
+        <input id="supp-search" class="search-input" type="search" placeholder="Search legends, genes, studies..." aria-label="Search supplementary figures">
+      </div>
+      <div class="figure-grid" id="supp-figure-grid"></div>
     </section>
 
     <section id="physiospace">
@@ -279,10 +306,18 @@ cd latex &amp;&amp; pdflatex rpm_multiomics_meta.tex &amp;&amp; bibtex rpm_multi
 
   <dialog id="fig-dialog" closedby="any" aria-labelledby="fig-dialog-title">
     <div class="dialog-header">
-      <strong id="fig-dialog-title">Figure Preview</strong>
-      <form method="dialog">
-        <button class="btn" type="submit">Close</button>
-      </form>
+      <div style="display:flex;align-items:center;gap:0.6rem;min-width:0;">
+        <span id="fig-dialog-badge" class="fig-badge">Figure</span>
+        <strong id="fig-dialog-title" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">Figure Preview</strong>
+      </div>
+      <div class="dialog-nav">
+        <button id="fig-prev-btn" class="btn" type="button" aria-label="Previous figure">&larr; Prev</button>
+        <button id="fig-next-btn" class="btn" type="button" aria-label="Next figure">Next &rarr;</button>
+        <a id="fig-open-btn" class="btn" href="#" target="_blank" rel="noopener">Full-Res</a>
+        <form method="dialog" style="margin:0;">
+          <button class="btn" type="submit">Close</button>
+        </form>
+      </div>
     </div>
     <div class="dialog-body">
       <img id="fig-dialog-img" src="" alt="">
