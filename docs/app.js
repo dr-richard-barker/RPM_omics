@@ -96,6 +96,13 @@ const MAIN_FIGURES = [
     src: "assets/fig21_ppa_cellchat_spatial.png",
     title: "Figure 12. Plant Pathway Atlas Projection of CellChat & Spatial Niches (PPA-01..PPA-17)",
     caption: "Declarative plantpath projections integrating CellChat_4_plants, CRA032965 scRNA-seq, and OSD-565 organ contrasts. a, Native PPA-17 Root-Tip Intercellular Signaling colored by CellChat log2 flow ratio (YUC/PIN/AUX1 +2.18 to +3.07, PEP_DAMP +1.32, ROS_eATP +0.79 vs. PIP_Immune -0.85, IDA -1.06). b, PPA-12 Transportome epidermal dichotomy (Atrichoblast - Trichoblast: TIP -1.85, PIP -1.51, AHA -1.46, V-ATPase -0.97). c, PPA-16 Plasmodesmata in Atrichoblasts (RALF-FERONIA -0.91 vs. CLV3/CLV1 +0.61, PDCB glucanases +0.39). d, Panoramic 17-map x 7-context spatial-niche and organ matrix."
+  },
+  {
+    badge: "Main Fig. 13",
+    isMain: true,
+    src: "assets/fig22_systems_synthesis_montage.png",
+    title: "Figure 13. Systems-Level Synthesis Montage (Sankey, SPOKE KG & nf-metro Map)",
+    caption: "a, Quantitative 5-stage Sankey diagram tracing flows from gravity regimes through conserved/buffered filters, ggPlantmap spatial niches, and CellChat/PPA signaling axes to BLSS space agronomy outcomes. b, Five-layer SPOKE-Plant-GeneLab Knowledge Graph (67 nodes, 87 ontology edges conforming to Plant_OSDR_Model_Context_Protocol_-MCP-) uniting Factor (PECO), Study (OSDR/GSA/DDBJ), Anatomy (PO), Arabidopsis Gene (TAIR10), and rice MGene (RAP-DB, including qSOR1). c, Six-line nf-metro transit pipeline map. Interactive web explorers are linked directly above."
   }
 ];
 

@@ -449,13 +449,13 @@
           <li><a href="#sec-1-graphical-abstract">Graphical abstract</a></li>
           <li><a href="#sec-2-introduction">Introduction</a></li>
           <li><a href="#sec-3-results">Results</a></li>
-          <li><a href="#sec-11-discussion">Discussion</a></li>
-          <li><a href="#sec-17-methods">Methods</a></li>
-          <li><a href="#sec-21-data-availability">Data availability</a></li>
-          <li><a href="#sec-22-code-availability">Code availability</a></li>
-          <li><a href="#sec-23-acknowledgements">Acknowledgements</a></li>
-          <li><a href="#sec-24-author-contributions">Author contributions</a></li>
-          <li><a href="#sec-25-competing-interests">Competing interests</a></li>
+          <li><a href="#sec-12-discussion">Discussion</a></li>
+          <li><a href="#sec-18-methods">Methods</a></li>
+          <li><a href="#sec-22-data-availability">Data availability</a></li>
+          <li><a href="#sec-23-code-availability">Code availability</a></li>
+          <li><a href="#sec-24-acknowledgements">Acknowledgements</a></li>
+          <li><a href="#sec-25-author-contributions">Author contributions</a></li>
+          <li><a href="#sec-26-competing-interests">Competing interests</a></li>
           <li><a href="#sec-references">References</a></li>
         </ul>
       </div>
@@ -1570,7 +1570,7 @@ data-cites="david2025light">(<span class="nocase">David et al.</span>
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="monospace">𝚙𝚒𝚗𝟹𝟽</mtext><mo>=</mo><mn>0.59</mn></mrow><annotation encoding="application/x-tex">\texttt{pin37} = 0.59</annotation></semantics></math>)
 into the cell-based Virtual Root auxin model <span class="citation"
 data-cites="barker2026cara_awg barker2026virtualroot">(Barker 2026b,
-2026d)</span> and validating against calibrated CARA-lineage phenomics
+2026e)</span> and validating against calibrated CARA-lineage phenomics
 (<code>OSD-121</code>, ABRS, RootNav RSML) refined the physical root
 phenotype (Figure <a href="#fig:redox_phenomics"
 data-reference-type="ref" data-reference="fig:redox_phenomics">5</a>b).
@@ -2383,13 +2383,92 @@ nodes are significant at
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mtext mathvariant="normal">BH </mtext><mspace width="0.333em"></mspace></mrow><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">\text{BH } p_{\text{adj}} &lt; 0.05</annotation></semantics></math>).</figcaption>
 </figure>
 </section>
+<section
+id="systems-level-synthesis-multi-scale-sankey-flows-nf-metro-workflow-and-spoke-plant-genelab-knowledge-graph"
+class="level2 unnumbered">
+<h2 class="unnumbered" id="sec-11-systems-level-synthesis-multi-scale-sank">Systems-level synthesis: multi-scale Sankey
+flows, <code>nf-metro</code> workflow, and
+<code>SPOKE-Plant-GeneLab</code> knowledge graph</h2>
+<p>To unify all six data modalities and cross-species findings into a
+single auditable, machine-actionable representation, we integrated
+quantitative multi-scale Sankey flows, a transit-style
+<code>nf-metro</code> pipeline map <span class="citation"
+data-cites="seqeralabs2026nfmetro">(Seqera Labs 2026)</span>, and an
+ontology-grounded <code>SPOKE-Plant-GeneLab</code> knowledge graph
+conforming natively to the
+<code>Plant_OSDR_Model_Context_Protocol_-MCP-</code> schema <span
+class="citation" data-cites="barker2026plantosdrmcp">(Barker
+2026d)</span> (Figure <a href="#fig:systems_synthesis"
+data-reference-type="ref"
+data-reference="fig:systems_synthesis">14</a>). The resulting knowledge
+graph encodes <strong>67 ontology-anchored nodes</strong> across all
+five <code>SpokeGraphData</code> layers (8 <code>Study</code> nodes
+spanning NASA OSDR, NGDC GSA, and DDBJ; 8 Plant Ontology
+<code>Anatomy</code> niches [<code>PO:*</code>]; 6 <code>PECO</code>
+experimental/gravity <code>Factor</code> nodes; 32 high-impact
+<em>Arabidopsis</em> TAIR10 <code>Gene</code> hubs; and 13 monocot
+<em>Oryza sativa</em> RAP-DB <code>MGene</code> orthologs including
+<em>qSOR1</em>) linked by <strong>87 typed edges</strong> (14
+<code>PERFORMED_ON_SpA</code>, 10 <code>EXPOSED_TO_SeF</code>, 51
+empirical <code>MEASURED_DE</code> links carrying exact
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mtext mathvariant="normal">FC</mtext></mrow><annotation encoding="application/x-tex">\log_2\text{FC}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mtext mathvariant="normal">BH </mtext><mspace width="0.333em"></mspace></mrow><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub></mrow><annotation encoding="application/x-tex">\text{BH } p_{\text{adj}}</annotation></semantics></math>,
+and 12 <code>IS_ORTHOLOG_OF_MGtG</code> Ensembl Compara 112 bridges).
+Paired with the 5-tier Sankey flow (tracing regimes through
+conserved/buffered filters, <code>ggPlantmap</code> niches,
+<code>CellChat</code>/<code>PPA</code> signaling axes, and space
+agronomy levers) and the 6-line <code>nf-metro</code> transit diagram,
+this synthesis is deployed both as a static publication montage and as
+three live interactive web explorers (<code>sankey.html</code>,
+<code>metro_map.html</code>, and Cytoscape-powered
+<code>knowledge_graph.html</code>) with direct JSON export for
+<code>Plant_OSDR_Model_Context_Protocol_-MCP-</code>.</p>
+<figure id="fig:systems_synthesis" data-latex-placement="h!">
+<img loading="lazy" decoding="async" class="article-fig-img" src="assets/fig22_systems_synthesis_montage.png" />
+<figcaption><strong>Systems-level synthesis of plant root microgravity
+adaptation: multi-scale Sankey flows, <code>SPOKE-Plant-GeneLab</code>
+knowledge graph, and <code>nf-metro</code> pipeline map.</strong>
+<strong>a</strong>, Quantitative 5-stage Sankey diagram tracing gene and
+pathway flows from gravity regimes (ISS orbital flight, ground
+RPM/clinostats, monocot rice 3D clinostat) through conserved
+vs. regime-specific/translationally buffered filters,
+<code>ggPlantmap</code> spatial root-tip niches
+(<code>QC</code>/<code>LRC</code>, <code>Atrichoblast</code>,
+<code>Trichoblast</code>/<code>Stele</code>, <code>Columella</code>),
+<code>CellChat_4_plants</code> and <code>plant-pathway-atlas</code>
+signaling axes (<em>PIN2</em>–<em>AUX1</em>/BR, JA/PEP-DAMP/ROS,
+plasmodesmata, <em>TIP</em>/<em>PIP</em> transportome, immune/redox
+tone), to physical and BLSS space agronomy outcomes. <strong>b</strong>,
+Five-layer <code>SPOKE-Plant-GeneLab</code> knowledge graph (67 nodes,
+87 typed edges; conforming to
+<code>Plant_OSDR_Model_Context_Protocol_-MCP-</code> <span
+class="citation" data-cites="barker2026plantosdrmcp">(Barker
+2026d)</span>) uniting <code>Factor</code> (<code>PECO:*</code>),
+<code>Study</code>
+(<code>OSDR</code>/<code>GSA</code>/<code>DDBJ</code>),
+<code>Anatomy</code> (<code>PO:*</code>), <em>Arabidopsis</em>
+<code>Gene</code> (<code>TAIR:*</code>), and monocot rice
+<code>MGene</code> (<code>RAPDB:*</code>, including <em>qSOR1</em>) via
+<code>EXPOSED_TO_SeF</code>, <code>PERFORMED_ON_SpA</code>,
+<code>MEASURED_DE</code>, and <code>IS_ORTHOLOG_OF_MGtG</code>
+relations. <strong>c</strong>, Transit-style <code>nf-metro</code>
+multi-omics workflow map <span class="citation"
+data-cites="seqeralabs2026nfmetro">(Seqera Labs 2026)</span>
+illustrating six color-coded analytical lines converging from raw
+sequencing/phenomics ingestion through cross-species orthology,
+spatial/intercellular modeling, and <code>ABAI-QC-2026</code> FAIR
+verification. Interactive web versions are hosted on the companion
+GitHub Pages showcase.</figcaption>
+</figure>
+</section>
 </section>
 <section id="discussion" class="level1 unnumbered">
-<h1 class="unnumbered" id="sec-11-discussion">Discussion</h1>
+<h1 class="unnumbered" id="sec-12-discussion">Discussion</h1>
 <section
 id="an-integrated-molecularcellularphysical-model-of-plant-microgravity-adaptation"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-12-an-integrated-molecular-cellular-physica">An integrated molecular–cellular–physical model
+<h2 class="unnumbered" id="sec-13-an-integrated-molecular-cellular-physica">An integrated molecular–cellular–physical model
 of plant microgravity adaptation</h2>
 <p>Synthesizing these multi-scale datasets resolves how plant roots
 reorganize across biological levels when gravity cues vanish. At the
@@ -2417,7 +2496,7 @@ modulated by root-angle alleles such as <span><em>qSOR1</em></span>.</p>
 </section>
 <section id="ground-analogues-versus-orbital-flight-a-fidelity-matrix"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-13-ground-analogues-versus-orbital-flight-a">Ground analogues versus orbital flight: a
+<h2 class="unnumbered" id="sec-14-ground-analogues-versus-orbital-flight-a">Ground analogues versus orbital flight: a
 fidelity matrix</h2>
 <p>Table <a href="#tab:fidelity" data-reference-type="ref"
 data-reference="tab:fidelity">3</a> summarizes which biological axes are
@@ -2508,7 +2587,7 @@ error (<code>OSD-120</code>); <em>APX2</em> flip</td>
 </section>
 <section id="implications-for-future-space-biology-experimental-design"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-14-implications-for-future-space-biology-ex">Implications for future space biology
+<h2 class="unnumbered" id="sec-15-implications-for-future-space-biology-ex">Implications for future space biology
 experimental design</h2>
 <p>Our cross-study synthesis yields four concrete design rules for
 future ground and flight campaigns:</p>
@@ -2546,7 +2625,7 @@ light regime reverses <span><em>APX2</em></span> and
 </section>
 <section id="implications-for-space-agronomy-and-blss-crop-engineering"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-15-implications-for-space-agronomy-and-blss">Implications for space agronomy and BLSS crop
+<h2 class="unnumbered" id="sec-16-implications-for-space-agronomy-and-blss">Implications for space agronomy and BLSS crop
 engineering</h2>
 <p>For lunar
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.16</mn><mi>g</mi></mrow><annotation encoding="application/x-tex">0.16g</annotation></semantics></math>)
@@ -2567,11 +2646,22 @@ class="nocase">David et al.</span> 2025)</span> while suppressing
 dark-amplified oxidative stress (<span><em>APX2</em></span>); and (iii)
 targeting proteostasis (<span><em>HSP70-9</em></span>) and
 redox-buffering pathways to stabilize root-cap and epidermal function
-under reduced convective gas exchange.</p>
+under reduced convective gas exchange. More broadly, encoding these
+multi-scale links inside an ontology-grounded
+<code>SPOKE-Plant-GeneLab</code> knowledge graph
+(<code>Plant_OSDR_Model_Context_Protocol_-MCP-</code> <span
+class="citation" data-cites="barker2026plantosdrmcp">(Barker
+2026d)</span>) paired with reproducible <code>nf-metro</code> workflow
+maps <span class="citation" data-cites="seqeralabs2026nfmetro">(Seqera
+Labs 2026)</span> enables AI-assisted cross-mission hypothesis
+generation, allowing future lunar and Martian greenhouse campaigns to
+query tissue-specific gravity responses, orthologous crop alleles, and
+analogue-versus-flight boundaries directly from FAIR machine-readable
+graphs.</p>
 </section>
 <section id="methodological-boundaries-and-caveats"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-16-methodological-boundaries-and-caveats">Methodological boundaries and caveats</h2>
+<h2 class="unnumbered" id="sec-17-methodological-boundaries-and-caveats">Methodological boundaries and caveats</h2>
 <p>Several transparent boundaries apply: rice <code>DRA013338</code> was
 quantified via native <code>STAR GeneCounts</code> rather than
 <code>RSEM</code> and restricted to 4<span>,</span>554 strict 1:1
@@ -2584,10 +2674,10 @@ dissociation efficiency.</p>
 </section>
 </section>
 <section id="methods" class="level1 unnumbered">
-<h1 class="unnumbered" id="sec-17-methods">Methods</h1>
+<h1 class="unnumbered" id="sec-18-methods">Methods</h1>
 <section id="reprocessing-of-rice-dra013338-and-ortholog-mapping"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-18-reprocessing-of-rice-dra013338-and-ortho">Reprocessing of rice <code>DRA013338</code> and
+<h2 class="unnumbered" id="sec-19-reprocessing-of-rice-dra013338-and-ortho">Reprocessing of rice <code>DRA013338</code> and
 ortholog mapping</h2>
 <p>All 25 paired-end Illumina NovaSeq 6000 runs of
 <code>DRA013338</code> (<em>qsor1</em>-NIL,
@@ -2626,7 +2716,7 @@ Plants release-59 Compara 112
 </section>
 <section id="standardization-meta-analysis-and-scrna-seq-integration"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-19-standardization-meta-analysis-and-scrna-">Standardization, meta-analysis, and scRNA-seq
+<h2 class="unnumbered" id="sec-20-standardization-meta-analysis-and-scrna-">Standardization, meta-analysis, and scRNA-seq
 integration</h2>
 <p>NASA OSDR contrasts (<code>OSD-120</code>, <code>OSD-193</code>,
 <code>OSD-208</code>, <code>OSD-251</code>, <code>OSD-565</code>) and
@@ -2664,7 +2754,7 @@ previously established pipelines archived in the repository.</p>
 <section
 id="spatial-anatomical-mapping-ggplantmap-and-cellcell-communication-cellchat_4_plants"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-20-spatial-anatomical-mapping-ggplantmap-an">Spatial anatomical mapping
+<h2 class="unnumbered" id="sec-21-spatial-anatomical-mapping-ggplantmap-an">Spatial anatomical mapping
 (<code>ggPlantmap</code>) and cell–cell communication
 (<code>CellChat_4_plants</code>)</h2>
 <p>Gene-Venn and GO:BP Pathway-Venn clusters were projected onto
@@ -2717,11 +2807,24 @@ were projected onto all 16 official <code>plant-pathway-atlas</code>
 YAML maps (<code>PPA-01</code>–<code>PPA-16</code> <span
 class="citation" data-cites="barker2026ppa">(Barker 2026c)</span>) plus
 a native declarative <code>PPA-17_root_cellchat_signaling.yaml</code>
-map (<code>integration/15_ppa_cellchat_and_spatial.py</code>).</p>
+map (<code>integration/15_ppa_cellchat_and_spatial.py</code>).
+Systems-level synthesis
+(<code>integration/18_build_spoke_kg_and_sankey.py</code>) compiled the
+6-line pipeline metro map using <code>nf-metro v3.3.0</code> <span
+class="citation" data-cites="seqeralabs2026nfmetro">(Seqera Labs
+2026)</span>
+(<code>integration/resources/rpm_omics_pipeline.mmd</code>), quantified
+5-stage Sankey flows, and exported the ontology-grounded 67-node,
+87-edge <code>SPOKE-Plant-GeneLab</code> knowledge graph
+(<code>data/supplementary_tables/rpm_omics_spoke_knowledge_graph.json</code>)
+conforming to <code>Plant_OSDR_Model_Context_Protocol_-MCP-</code> <span
+class="citation" data-cites="barker2026plantosdrmcp">(Barker
+2026d)</span> alongside interactive Cytoscape.js, SVG Sankey, and
+<code>nf-metro</code> HTML explorers on GitHub Pages.</p>
 </section>
 </section>
 <section id="data-availability" class="level1 unnumbered">
-<h1 class="unnumbered" id="sec-21-data-availability">Data availability</h1>
+<h1 class="unnumbered" id="sec-22-data-availability">Data availability</h1>
 <p>All raw sequencing accessions are publicly available under DDBJ
 <code>DRA013338</code>, NGDC GSA <code>CRA028515</code>,
 <code>CRA028542</code>, and <code>CRA032965</code>, and NASA OSDR
@@ -2733,7 +2836,7 @@ standardized contrasts, meta-analysis outputs, and SHA-256 checksums
 <code>RPM_omics</code> repository.</p>
 </section>
 <section id="code-availability" class="level1 unnumbered">
-<h1 class="unnumbered" id="sec-22-code-availability">Code availability</h1>
+<h1 class="unnumbered" id="sec-23-code-availability">Code availability</h1>
 <p>All pipeline scripts, R/Python environments, and figure generators
 (<code>integration/09_npj_synthesis_figures.R</code>) are available
 under the MIT License at <a
@@ -2744,15 +2847,15 @@ href="https://dr-richard-barker.github.io/RPM_omics/"
 class="uri">https://dr-richard-barker.github.io/RPM_omics/</a>).</p>
 </section>
 <section id="acknowledgements" class="level1 unnumbered">
-<h1 class="unnumbered" id="sec-23-acknowledgements">Acknowledgements</h1>
+<h1 class="unnumbered" id="sec-24-acknowledgements">Acknowledgements</h1>
 <p>[Insert acknowledgements and funding sources.]</p>
 </section>
 <section id="author-contributions" class="level1 unnumbered">
-<h1 class="unnumbered" id="sec-24-author-contributions">Author contributions</h1>
+<h1 class="unnumbered" id="sec-25-author-contributions">Author contributions</h1>
 <p>[Insert CRediT author contributions.]</p>
 </section>
 <section id="competing-interests" class="level1 unnumbered">
-<h1 class="unnumbered" id="sec-25-competing-interests">Competing interests</h1>
+<h1 class="unnumbered" id="sec-26-competing-interests">Competing interests</h1>
 <p>R.J.B. is the founder of Collaborative Science Environment (CoSE),
 which develops the SciSpinner hardware platform.</p>
 <h1 id="sec-references">References</h1>
@@ -2780,8 +2883,16 @@ GitHub repository, <a
 href="https://github.com/dr-richard-barker/plant-pathway-atlas"
 class="uri">https://github.com/dr-richard-barker/plant-pathway-atlas</a>.
 </div>
+<div id="ref-barker2026plantosdrmcp" class="csl-entry" role="listitem">
+Barker, Richard J. 2026d. <em><span>SPOKE-Plant-GeneLab</span> Explorer
+(<span>Plant_OSDR_Model_Context_Protocol_-MCP-</span>):
+Ontology-Grounded Knowledge Graph for Plant Spaceflight
+Multi-Omics</em>. GitHub repository, <a
+href="https://github.com/dr-richard-barker/Plant_OSDR_Model_Context_Protocol_-MCP-"
+class="uri">https://github.com/dr-richard-barker/Plant_OSDR_Model_Context_Protocol_-MCP-</a>.
+</div>
 <div id="ref-barker2026virtualroot" class="csl-entry" role="listitem">
-Barker, Richard J. 2026d. <em>Virtual Root: Open Cell-Based
+Barker, Richard J. 2026e. <em>Virtual Root: Open Cell-Based
 Auxin-Transport Model</em>. GitHub repository, <a
 href="https://github.com/dr-richard-barker/virtual-root"
 class="uri">https://github.com/dr-richard-barker/virtual-root</a>.
@@ -2909,6 +3020,13 @@ Seo, DongHyeon, Hunter F. Strickland, Mingqi Zhou, et al. 2024.
 Transcriptome Using Representation Learning.”</span> <em>bioRxiv</em>,
 ahead of print. <a
 href="https://doi.org/10.1101/2024.06.04.597470">https://doi.org/10.1101/2024.06.04.597470</a>.
+</div>
+<div id="ref-seqeralabs2026nfmetro" class="csl-entry" role="listitem">
+Seqera Labs. 2026. <em><span class="nocase">nf-metro</span>:
+Metro-Map-Style <span>SVG</span> and Interactive <span>HTML</span>
+Workflow Diagrams from <span>Mermaid</span> Definitions</em>. GitHub
+repository, <a href="https://github.com/seqeralabs/nf-metro"
+class="uri">https://github.com/seqeralabs/nf-metro</a>.
 </div>
 <div id="ref-shahbazi2024roottip" class="csl-entry" role="listitem">
 Shahbazi, Mohammad, Lindsay A. Rutter, and Richard Barker. 2024.

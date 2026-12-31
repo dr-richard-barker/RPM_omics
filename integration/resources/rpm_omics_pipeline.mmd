@@ -1,0 +1,77 @@
+%%metro title: RPM_omics Multi-Omics & Cross-Species Space Biology Pipeline
+%%metro caption: NASA OSDR (OSD-120/193/208/251/565/121) + NGDC GSA (CRA028515/42, CRA032965) + DDBJ (DRA013338)
+%%metro mode: light
+%%metro legend: br
+%%metro line: orbital | Orbital Spaceflight (ISS OSDR) | #D55E00
+%%metro line: ground_bulk | Ground RPM/Clinostat Bulk + Ribo-seq | #0072B2
+%%metro line: rice | Rice 3D Clinostat (DRA013338) | #009E73
+%%metro line: scrna | Arabidopsis Root scRNA-seq (CRA032965) | #CC79A7
+%%metro line: spatial | Spatial, CellChat & Pathway Atlas | #E69F00
+%%metro line: fair | Cross-Species Meta, SPOKE KG & FAIR | #332288
+
+graph LR
+    subgraph ingest [1. Primary Data & Reprocessing]
+        %%metro exit: right | orbital, ground_bulk, rice, scrna, spatial, fair
+        osdr_in[NASA OSDR Bulk & Phenomics]
+        clino_in[CRA028515/42 RNA & Ribo-seq]
+        rice_in[DRA013338 25 Rice Runs]
+        scrna_in[CRA032965 688.3M Reads]
+
+        osdr_std[OSDR DESeq2 Harmonization]
+        ribo_buf[Translational Buffering Audit]
+        rice_star[STAR 2.7.11b IRGSP-1.0 + DESeq2]
+        starsolo[STARsolo + Seurat 27,653 Cells]
+
+        osdr_in -->|orbital,fair| osdr_std
+        clino_in -->|ground_bulk,fair| ribo_buf
+        rice_in -->|rice,fair| rice_star
+        scrna_in -->|scrna,spatial| starsolo
+    end
+
+    subgraph harmonize [2. Cross-Species & Niche Integration]
+        %%metro entry: left | orbital, ground_bulk, rice, scrna, spatial, fair
+        %%metro exit: right | orbital, ground_bulk, rice, scrna, spatial, fair
+        compara[Ensembl Compara 112 Orthology]
+        stouffer[Stouffer Meta-Analysis 127 Core]
+        venn[Pathway & Gene Venn Clusters]
+        deconv[NNLS Deconv & Variance Partition]
+        physio[PhysioSpace & Redox CVAE]
+        vroot[Virtual Root PIN3/7 & Phenomics]
+
+        osdr_std -->|orbital| physio
+        osdr_std -->|fair| stouffer
+        ribo_buf -->|ground_bulk,fair| stouffer
+        rice_star -->|rice,fair| compara
+        compara -->|rice,fair| stouffer
+        stouffer -->|ground_bulk,rice,fair| venn
+        starsolo -->|scrna| deconv
+        starsolo -->|spatial| venn
+        physio -->|orbital| vroot
+        deconv -->|scrna| vroot
+    end
+
+    subgraph spatial_comm [3. Spatial, CellChat & Pathway Atlas]
+        %%metro entry: left | orbital, ground_bulk, rice, scrna, spatial, fair
+        %%metro exit: right | orbital, ground_bulk, rice, scrna, spatial, fair
+        ggpm[ggPlantmap Root & Organ Maps]
+        cellchat[CellChat_4_plants 973 L-R Pairs]
+        ppa[Plant Pathway Atlas PPA-01..17]
+
+        venn -->|ground_bulk,rice,spatial,fair| ggpm
+        vroot -->|orbital,scrna| cellchat
+        ggpm -->|ground_bulk,rice,spatial,fair| ppa
+        cellchat -->|orbital,scrna| ppa
+    end
+
+    subgraph synthesis [4. Knowledge Graph & FAIR Publication]
+        %%metro entry: left | orbital, ground_bulk, rice, scrna, spatial, fair
+        spoke[SPOKE-Plant-GeneLab KG]
+        sankey[Multi-Scale Sankey Synthesis]
+        abai[ABAI-QC-2026 & MANIFEST.sha256]
+        pub[npj Microgravity PDF/DOCX/Pages]
+
+        ppa -->|orbital,ground_bulk,rice,scrna,spatial,fair| spoke
+        spoke -->|orbital,ground_bulk,rice,scrna,spatial,fair| sankey
+        sankey -->|orbital,ground_bulk,rice,scrna,spatial,fair| abai
+        abai -->|orbital,ground_bulk,rice,scrna,spatial,fair| pub
+    end

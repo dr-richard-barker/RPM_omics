@@ -124,6 +124,9 @@ def package_figures() -> list[dict[str, object]]:
         ("Main", "Figure_12_ppa_cellchat_spatial", "Plant Pathway Atlas Projection of CellChat & Spatial Niches",
          "latex_npj_microgravity/figures/fig_ppa_cellchat_spatial.png",
          "latex_npj_microgravity/figures/fig_ppa_cellchat_spatial.svg"),
+        ("Main", "Figure_13_systems_synthesis_montage", "Systems-Level Synthesis Montage (Sankey, SPOKE KG & nf-metro)",
+         "latex_npj_microgravity/figures/fig_systems_synthesis_montage.png",
+         "latex_npj_microgravity/figures/fig_systems_synthesis_montage.svg"),
 
         # Supplementary Figures S01..S20
         ("Supplementary", "Figure_S01_dra013338_rice_pca", "Rice DRA013338 Root-Tip VST PCA (25 Runs)",
@@ -335,6 +338,15 @@ def package_data() -> list[dict[str, object]]:
         ("supplementary_tables", "Table_S26_ppa_projected_nodes_detail.csv",
          "integration/results/pathway_atlas_spatial_cellchat/ppa_projected_nodes_detail.tsv",
          "Node-level Plant Pathway Atlas projections for CellChat (PPA-17, PPA-09), Transportome (PPA-12), Plasmodesmata (PPA-16), and epidermal contrasts."),
+        ("supplementary_tables", "Table_S27_spoke_kg_nodes.csv",
+         "data/supplementary_tables/Table_S27_spoke_kg_nodes.csv",
+         "SPOKE-Plant-GeneLab Knowledge Graph nodes (67 ontology-anchored entities across Study, Anatomy, Factor, Gene, MGene)."),
+        ("supplementary_tables", "Table_S28_spoke_kg_edges.csv",
+         "data/supplementary_tables/Table_S28_spoke_kg_edges.csv",
+         "SPOKE-Plant-GeneLab Knowledge Graph typed edges (87 PERFORMED_ON_SpA, EXPOSED_TO_SeF, MEASURED_DE, IS_ORTHOLOG_OF_MGtG links)."),
+        ("supplementary_tables", "Table_S29_sankey_multiscale_flows.csv",
+         "data/supplementary_tables/Table_S29_sankey_multiscale_flows.csv",
+         "Quantitative 5-stage multi-scale Sankey flows linking gravity regimes to spatial niches, CellChat/PPA axes, and space agronomy outcomes."),
     ]
 
     dict_rows: list[dict[str, object]] = []

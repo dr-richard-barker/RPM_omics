@@ -1,0 +1,252 @@
+{
+  "stages": [
+    [
+      "ISS Orbital Flight",
+      "Ground RPM / Clinostat",
+      "Rice 3D Clinostat"
+    ],
+    [
+      "3-Way Conserved Core",
+      "Ground+ISS Shared",
+      "ISS-Only Orbital Burden",
+      "Ground RPM-Only & Buffered"
+    ],
+    [
+      "QC & LRC Niche",
+      "Atrichoblast (Non-Hair)",
+      "Trichoblast & Stele",
+      "Columella Statocytes"
+    ],
+    [
+      "PIN2-AUX1 & BR Relay",
+      "JA / PEP-DAMP / ROS",
+      "Plasmodesmata & CWI",
+      "TIP/PIP Transportome",
+      "Immune / Redox Tone"
+    ],
+    [
+      "Randomized Growth (No Swelling)",
+      "qSOR1 / DRO1 Crop Alleles",
+      "BLSS & Directional LEDs"
+    ]
+  ],
+  "stage_titles": [
+    "1. Gravity Regime",
+    "2. Conserved Filter",
+    "3. Spatial Niche",
+    "4. CellChat & PPA",
+    "5. Agronomy Outcome"
+  ],
+  "flows": [
+    {
+      "source": "ISS Orbital Flight",
+      "target": "3-Way Conserved Core",
+      "value": 339,
+      "color": "#D55E00",
+      "evidence": "189 Up + 150 Dn orthologs; 24 induced GO:BP"
+    },
+    {
+      "source": "ISS Orbital Flight",
+      "target": "Ground+ISS Shared",
+      "value": 759,
+      "color": "#D55E00",
+      "evidence": "441 Up + 318 Dn shared DEGs"
+    },
+    {
+      "source": "ISS Orbital Flight",
+      "target": "ISS-Only Orbital Burden",
+      "value": 1055,
+      "color": "#D55E00",
+      "evidence": "326 Up + 729 Dn; 191 oxidative/immune + 390 DNA-repair"
+    },
+    {
+      "source": "Ground RPM / Clinostat",
+      "target": "3-Way Conserved Core",
+      "value": 339,
+      "color": "#0072B2",
+      "evidence": "Reproduces 64.9% of rice induced pathways"
+    },
+    {
+      "source": "Ground RPM / Clinostat",
+      "target": "Ground+ISS Shared",
+      "value": 759,
+      "color": "#0072B2",
+      "evidence": "rho=+0.316 vs CRA032965 scRNA-seq"
+    },
+    {
+      "source": "Ground RPM / Clinostat",
+      "target": "Ground RPM-Only & Buffered",
+      "value": 1200,
+      "color": "#0072B2",
+      "evidence": "JA/fatty acid (74 GO:BP) & 84.8% RNA-only buffered"
+    },
+    {
+      "source": "Rice 3D Clinostat",
+      "target": "3-Way Conserved Core",
+      "value": 339,
+      "color": "#009E73",
+      "evidence": "Monocot DRA013338 0h->3h recovery flip"
+    },
+    {
+      "source": "Rice 3D Clinostat",
+      "target": "Ground RPM-Only & Buffered",
+      "value": 450,
+      "color": "#009E73",
+      "evidence": "qsor1-NIL accelerated recovery (+0.204)"
+    },
+    {
+      "source": "3-Way Conserved Core",
+      "target": "QC & LRC Niche",
+      "value": 520,
+      "color": "#CC79A7",
+      "evidence": "QC Delta=+0.138 (OR=8.63); LRC +0.096 (OR=7.87)"
+    },
+    {
+      "source": "3-Way Conserved Core",
+      "target": "Atrichoblast (Non-Hair)",
+      "value": 498,
+      "color": "#E69F00",
+      "evidence": "Atrichoblast Delta=+0.131 (OR=13.51)"
+    },
+    {
+      "source": "Ground+ISS Shared",
+      "target": "QC & LRC Niche",
+      "value": 420,
+      "color": "#CC79A7",
+      "evidence": "Shared hypoxia repression & PIN2 induction"
+    },
+    {
+      "source": "Ground+ISS Shared",
+      "target": "Trichoblast & Stele",
+      "value": 650,
+      "color": "#56B4E9",
+      "evidence": "Hypoxia deepest in Trichoblast (-0.127) & Pericycle (-0.114)"
+    },
+    {
+      "source": "Ground+ISS Shared",
+      "target": "Columella Statocytes",
+      "value": 448,
+      "color": "#009E73",
+      "evidence": "Columella PIN3/7 repression (pin37=0.52)"
+    },
+    {
+      "source": "ISS-Only Orbital Burden",
+      "target": "Trichoblast & Stele",
+      "value": 620,
+      "color": "#D55E00",
+      "evidence": "Repressed under ground clinostat; active in ISS orbit"
+    },
+    {
+      "source": "ISS-Only Orbital Burden",
+      "target": "QC & LRC Niche",
+      "value": 435,
+      "color": "#D55E00",
+      "evidence": "Orbital CVAE redox error 2.9x; APX2 7.4 LFC flip"
+    },
+    {
+      "source": "Ground RPM-Only & Buffered",
+      "target": "Atrichoblast (Non-Hair)",
+      "value": 850,
+      "color": "#0072B2",
+      "evidence": "Lipid/JA (PPA-06 +0.39) & mechano-sensing"
+    },
+    {
+      "source": "Ground RPM-Only & Buffered",
+      "target": "Trichoblast & Stele",
+      "value": 800,
+      "color": "#0072B2",
+      "evidence": "Epidermal dichotomy; Ribo-seq buffered clock/wall"
+    },
+    {
+      "source": "QC & LRC Niche",
+      "target": "PIN2-AUX1 & BR Relay",
+      "value": 760,
+      "color": "#D55E00",
+      "evidence": "CellChat AUXIN 4.28x, BR 23.8x; LRC<->Atrichoblast 5.17x"
+    },
+    {
+      "source": "QC & LRC Niche",
+      "target": "JA / PEP-DAMP / ROS",
+      "value": 615,
+      "color": "#E69F00",
+      "evidence": "PEP_DAMP 2.79x, de novo ROS_eATP, JAR1-JAZ1"
+    },
+    {
+      "source": "Atrichoblast (Non-Hair)",
+      "target": "PIN2-AUX1 & BR Relay",
+      "value": 720,
+      "color": "#D55E00",
+      "evidence": "Reciprocal Atrichoblast<->LRC auxin loop"
+    },
+    {
+      "source": "Atrichoblast (Non-Hair)",
+      "target": "Plasmodesmata & CWI",
+      "value": 628,
+      "color": "#CC79A7",
+      "evidence": "PPA-16: RALF/FER -0.91, CLV3/CLV1 +0.61, PDCB +0.39"
+    },
+    {
+      "source": "Trichoblast & Stele",
+      "target": "TIP/PIP Transportome",
+      "value": 1150,
+      "color": "#0072B2",
+      "evidence": "PPA-12: TIP -1.85, PIP -1.51, AHA -1.46"
+    },
+    {
+      "source": "Trichoblast & Stele",
+      "target": "Immune / Redox Tone",
+      "value": 920,
+      "color": "#332288",
+      "evidence": "PIP_Immune -42.6% on clinostat vs ISS oxidative burst"
+    },
+    {
+      "source": "Columella Statocytes",
+      "target": "PIN2-AUX1 & BR Relay",
+      "value": 448,
+      "color": "#009E73",
+      "evidence": "Columella PIN3/7 repression -> QC auxin confinement"
+    },
+    {
+      "source": "PIN2-AUX1 & BR Relay",
+      "target": "Randomized Growth (No Swelling)",
+      "value": 1100,
+      "color": "#009E73",
+      "evidence": "OSD-121 51.2 vs 45.3 deg; thinner in 4/6 RootNav"
+    },
+    {
+      "source": "PIN2-AUX1 & BR Relay",
+      "target": "qSOR1 / DRO1 Crop Alleles",
+      "value": 828,
+      "color": "#0072B2",
+      "evidence": "Tuned root foraging for 0.16g Lunar / 0.38g Mars"
+    },
+    {
+      "source": "JA / PEP-DAMP / ROS",
+      "target": "qSOR1 / DRO1 Crop Alleles",
+      "value": 615,
+      "color": "#E69F00",
+      "evidence": "Harvest <2 min; paired Ribo-seq design rule"
+    },
+    {
+      "source": "Plasmodesmata & CWI",
+      "target": "Randomized Growth (No Swelling)",
+      "value": 628,
+      "color": "#CC79A7",
+      "evidence": "Coordinated apoplastic/symplastic niche remodeling"
+    },
+    {
+      "source": "TIP/PIP Transportome",
+      "target": "BLSS & Directional LEDs",
+      "value": 1150,
+      "color": "#0072B2",
+      "evidence": "Water/turgor stability & directional blue/white LEDs"
+    },
+    {
+      "source": "Immune / Redox Tone",
+      "target": "BLSS & Directional LEDs",
+      "value": 920,
+      "color": "#D55E00",
+      "evidence": "Light suppresses dark-amplified APX2 oxidative load"
+    }
+  ]
+}

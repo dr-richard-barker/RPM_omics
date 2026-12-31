@@ -1,0 +1,10 @@
+metric_type	name	count
+node_layer	Anatomy	8
+node_layer	Factor	6
+node_layer	Gene	32
+node_layer	MGene	13
+node_layer	Study	8
+edge_relation	EXPOSED_TO_SeF	10
+edge_relation	IS_ORTHOLOG_OF_MGtG	12
+edge_relation	MEASURED_DE	51
+edge_relation	PERFORMED_ON_SpA	14

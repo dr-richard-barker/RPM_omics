@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Interactive Multi-Scale Sankey Flow | RPM_omics</title>
+  <style>
+    :root { --bg: #f8fafc; --surface: #ffffff; --text: #0f172a; --muted: #475569; --border: #cbd5e1; --accent: #165e6d; color-scheme: light dark; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0d1117; --surface: #161b22; --text: #e6edf3; --muted: #9ba7b4; --border: #30363d; --accent: #58c1d1; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); }
+    .topbar { background: #0f172a; color: #f8fafc; border-bottom: 3px solid #991b1b; padding: 0.7rem 1.25rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; }
+    .topbar a { color: #e2e8f0; text-decoration: none; font-size: 0.85rem; font-weight: 600; padding: 0.32rem 0.7rem; border-radius: 6px; border: 1px solid #475569; }
+    .wrap { max-width: 1260px; margin: 1.5rem auto; padding: 0 1.25rem; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; }
+    #sankey-svg { width: 100%; height: auto; display: block; background: #ffffff; border-radius: 8px; border: 1px solid var(--border); }
+    .ribbon { transition: opacity 140ms ease; cursor: pointer; }
+    .info-bar { margin-top: 0.9rem; padding: 0.75rem 1rem; border-radius: 8px; background: var(--bg); border: 1px solid var(--border); font-size: 0.9rem; min-height: 3.1rem; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div><strong>Interactive Multi-Scale Systems Sankey</strong> <span style="color:#94a3b8;font-size:0.84rem;margin-left:0.5rem;">RPM_omics Cross-Species Synthesis</span></div>
+    <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+      <a href="index.html">&larr; Showcase</a>
+      <a href="manuscript.html">Article View</a>
+      <a href="metro_map.html">nf-metro Map</a>
+      <a href="knowledge_graph.html">SPOKE Knowledge Graph</a>
+    </div>
+  </header>
+  <div class="wrap">
+    <div class="card">
+      <p style="margin:0 0 0.85rem;color:var(--muted);font-size:0.9rem;">Hover or click any flow ribbon or node to inspect exact gene/pathway counts and empirical evidence linking gravity regimes through spatial root-tip niches and <code>CellChat_4_plants</code> / <code>plant-pathway-atlas</code> axes to space agronomy outcomes.</p>
+      <svg id="sankey-svg" viewBox="0 0 1160 580" role="img" aria-label="Interactive Multi-Scale Systems Sankey Diagram"></svg>
+      <div class="info-bar" id="info-bar"><strong>Hover any ribbon or node</strong> to inspect quantitative evidence and provenance.</div>
+    </div>
+  </div>
+  <script>
+    const NODE_COLORS = {
+      "ISS Orbital Flight": "#D55E00", "Ground RPM / Clinostat": "#0072B2", "Rice 3D Clinostat": "#009E73",
+      "3-Way Conserved Core": "#CC79A7", "Ground+ISS Shared": "#0072B2", "ISS-Only Orbital Burden": "#D55E00", "Ground RPM-Only & Buffered": "#56B4E9",
+      "QC & LRC Niche": "#CC79A7", "Atrichoblast (Non-Hair)": "#E69F00", "Trichoblast & Stele": "#0072B2", "Columella Statocytes": "#009E73",
+      "PIN2-AUX1 & BR Relay": "#D55E00", "JA / PEP-DAMP / ROS": "#E69F00", "Plasmodesmata & CWI": "#CC79A7", "TIP/PIP Transportome": "#0072B2", "Immune / Redox Tone": "#332288",
+      "Randomized Growth (No Swelling)": "#009E73", "qSOR1 / DRO1 Crop Alleles": "#0072B2", "BLSS & Directional LEDs": "#D55E00"
+    };
+
+    fetch("data/sankey_flows.json").then(r => r.json()).then(data => {
+      const svg = document.getElementById("sankey-svg");
+      const info = document.getElementById("info-bar");
+      const ns = "http://www.w3.org/2000/svg";
+      const W = 1160, H = 580, boxW = 20, gap = 22, topY = 54, availH = H - 80;
+      const stages = data.stages, flows = data.flows;
+
+      const inTot = {}, outTot = {};
+      flows.forEach(f => { outTot[f.source] = (outTot[f.source] || 0) + f.value; inTot[f.target] = (inTot[f.target] || 0) + f.value; });
+
+      const xs = stages.map((_, i) => 28 + i * ((W - 56 - boxW) / (stages.length - 1)));
+      const pos = {};
+      stages.forEach((col, ci) => {
+        const tots = col.map(n => Math.max(inTot[n] || 0, outTot[n] || 0, 1));
+        const sumT = tots.reduce((a, b) => a + b, 0);
+        const hSpace = availH - gap * (col.length - 1);
+        let y = topY;
+        col.forEach((n, idx) => {
+          const h = hSpace * (tots[idx] / sumT);
+          pos[n] = { x: xs[ci], y, h, ci };
+          y += h + gap;
+        });
+      });
+
+      const outOff = {}, inOff = {};
+      Object.keys(pos).forEach(n => { outOff[n] = pos[n].y; inOff[n] = pos[n].y; });
+
+      // Stage headers
+      data.stage_titles.forEach((t, ci) => {
+        const el = document.createElementNS(ns, "text");
+        el.setAttribute("x", xs[ci] + boxW / 2); el.setAttribute("y", 28);
+        el.setAttribute("text-anchor", ci === 0 ? "start" : (ci === stages.length - 1 ? "end" : "middle"));
+        el.setAttribute("font-size", "13"); el.setAttribute("font-weight", "700"); el.setAttribute("fill", "#0f172a");
+        el.textContent = t; svg.appendChild(el);
+      });
+
+      const ribbonEls = [];
+      flows.forEach(f => {
+        const s = pos[f.source], t = pos[f.target];
+        const hs = s.h * (f.value / Math.max(outTot[f.source], 1));
+        const ht = t.h * (f.value / Math.max(inTot[f.target], 1));
+        const y0 = outOff[f.source]; outOff[f.source] += hs;
+        const y1 = inOff[f.target]; inOff[f.target] += ht;
+        const x0 = s.x + boxW, x1 = t.x, xm = (x0 + x1) / 2;
+        const d = `M${x0},${y0} C${xm},${y0} ${xm},${y1} ${x1},${y1} L${x1},${y1+ht} C${xm},${y1+ht} ${xm},${y0+hs} ${x0},${y0+hs} Z`;
+        const p = document.createElementNS(ns, "path");
+        p.setAttribute("d", d); p.setAttribute("fill", f.color); p.setAttribute("opacity", "0.32"); p.setAttribute("class", "ribbon");
+        p.addEventListener("mouseenter", () => {
+          ribbonEls.forEach(r => r.setAttribute("opacity", r === p ? "0.78" : "0.10"));
+          info.innerHTML = `<strong>${f.source} &rarr; ${f.target}</strong> (Flow weight: ${f.value.toLocaleString()})<br><span style="color:var(--muted);">${f.evidence}</span>`;
+        });
+        p.addEventListener("mouseleave", () => ribbonEls.forEach(r => r.setAttribute("opacity", "0.32")));
+        svg.appendChild(p); ribbonEls.push(p);
+      });
+
+      Object.entries(pos).forEach(([n, p]) => {
+        const rect = document.createElementNS(ns, "rect");
+        rect.setAttribute("x", p.x); rect.setAttribute("y", p.y); rect.setAttribute("width", boxW); rect.setAttribute("height", p.h);
+        rect.setAttribute("rx", "4"); rect.setAttribute("fill", NODE_COLORS[n] || "#475569"); rect.setAttribute("stroke", "#1e293b"); rect.setAttribute("stroke-width", "1");
+        svg.appendChild(rect);
+
+        const lbl = document.createElementNS(ns, "text");
+        const isLast = p.ci === stages.length - 1;
+        lbl.setAttribute("x", isLast ? p.x - 8 : p.x + boxW + 8);
+        lbl.setAttribute("y", p.y + p.h / 2 + 4);
+        lbl.setAttribute("text-anchor", isLast ? "end" : "start");
+        lbl.setAttribute("font-size", "12"); lbl.setAttribute("font-weight", "700"); lbl.setAttribute("fill", "#0f172a");
+        lbl.textContent = n; svg.appendChild(lbl);
+      });
+    });
+  </script>
+</body>
+</html>

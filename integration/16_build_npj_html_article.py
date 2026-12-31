@@ -31,6 +31,7 @@ FIG_PATH_MAP = {
     "figures/fig_ggplantmap_pathway_clusters.png": "assets/fig19_ggplantmap_pathway_clusters.png",
     "figures/fig_cellchat_root_communication.png": "assets/fig20_cellchat_root_communication.png",
     "figures/fig_ppa_cellchat_spatial.png": "assets/fig21_ppa_cellchat_spatial.png",
+    "figures/fig_systems_synthesis_montage.png": "assets/fig22_systems_synthesis_montage.png",
 }
 
 

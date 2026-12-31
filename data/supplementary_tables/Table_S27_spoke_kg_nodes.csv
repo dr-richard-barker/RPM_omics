@@ -1,0 +1,72 @@
+id,label,layer,curie,name,organism,ontology,description
+OSD-120,OSD-120,Study,OSDR:OSD-120,CARA Arabidopsis Root-Tip Spaceflight RNA-seq,Arabidopsis thaliana,NASA OSDR / GSA / DDBJ,
+OSD-193,OSD-193,Study,OSDR:OSD-193,APEX-04 Arabidopsis Root Spaceflight (4d/8d),Arabidopsis thaliana,NASA OSDR / GSA / DDBJ,
+OSD-208,OSD-208,Study,OSDR:OSD-208,Microdissected Arabidopsis Root Zones (0.5 vs 1.5 mm),Arabidopsis thaliana,NASA OSDR / GSA / DDBJ,
+OSD-251,OSD-251,Study,OSDR:OSD-251,Seedling Growth-2 Fractional Gravity (uG vs 1G),Arabidopsis thaliana,NASA OSDR / GSA / DDBJ,
+OSD-565,OSD-565,Study,OSDR:OSD-565,Arabidopsis Root vs Leaf 2D Clinorotation,Arabidopsis thaliana,NASA OSDR / GSA / DDBJ,
+CRA028515,CRA028515,Study,GSA:CRA028515,Arabidopsis Root 3D Clinostat RNA-seq & Ribo-seq (CRA028542),Arabidopsis thaliana,NASA OSDR / GSA / DDBJ,
+CRA032965,CRA032965,Study,GSA:CRA032965,"Arabidopsis Root-Tip 3D Clinostat scRNA-seq (27,653 cells)",Arabidopsis thaliana,NASA OSDR / GSA / DDBJ,
+DRA013338,DRA013338,Study,DDBJ:DRA013338,Rice Root-Tip 3D Clinostat + Gravistimulation Recovery (25 runs),Oryza sativa,NASA OSDR / GSA / DDBJ,
+PO_ROOT_TIP,Root Tip,Anatomy,PO:0000025,Root Tip,,Plant Ontology (PO),Primary root apical meristem and root cap
+PO_QC,Quiescent Center,Anatomy,PO:0025025,Quiescent Center,,Plant Ontology (PO),Stem-cell organizer niche (conserved Up +0.138)
+PO_COLUMELLA,Columella,Anatomy,PO:0025224,Columella,,Plant Ontology (PO),Gravity-sensing statocytes (PIN3/7 pin37=0.52)
+PO_LRC,Lateral Root Cap,Anatomy,PO:0025223,Lateral Root Cap,,Plant Ontology (PO),Expanding cap niche (19.7->32.8%) & CellChat hub
+PO_ATRICHOBLAST,Atrichoblast,Anatomy,PO:0000263,Atrichoblast,,Plant Ontology (PO),Non-hair epidermis; LRC<->Atrichoblast CellChat hotspot
+PO_TRICHOBLAST,Trichoblast,Anatomy,PO:0000262,Trichoblast,,Plant Ontology (PO),Root-hair epidermis; preserves TIP/PIP/AHA turgor
+PO_ENDODERMIS,Endodermis,Anatomy,PO:0000252,Endodermis,,Plant Ontology (PO),Radial Casparian barrier; weakened Pericycle coupling
+PO_LEAF,Leaf / Cotyledon,Anatomy,PO:0025034,Leaf / Cotyledon,,Plant Ontology (PO),Shoot organ control showing Hypoxia polarity reversal
+F_ORBITAL_UG,Orbital Microgravity,Factor,PECO:0007348,Orbital Microgravity,,Plant Experimental Conditions Ontology (PECO),True ISS free-fall microgravity + boundary-layer redox
+F_CLINO_3D,3D Clinostat / RPM,Factor,PECO:0007170,3D Clinostat / RPM,,Plant Experimental Conditions Ontology (PECO),Omni-directional gravity-vector averaging (<1e-3 g)
+F_CLINO_2D,2D Clinostat,Factor,PECO:0007170,2D Clinostat,,Plant Experimental Conditions Ontology (PECO),Single-axis horizontal clinorotation
+F_RECOVERY_3H,"Post-SMG
+Recovery (0-3h)",Factor,PECO:0007152,"Post-SMG
+Recovery (0-3h)",,Plant Experimental Conditions Ontology (PECO),Monotonic rice transcriptional sign flip after 1g return
+F_LIGHT_DARK,"Dark / Light
+Photoregime",Factor,PECO:0007153,"Dark / Light
+Photoregime",,Plant Experimental Conditions Ontology (PECO),Reverses APX2 (7.4 LFC) and shifts CARA cell proportions
+F_PROTOPLAST,Enzymatic Protoplasting,Factor,PECO:0007359,Enzymatic Protoplasting,,Plant Experimental Conditions Ontology (PECO),Inverts HSP17/hypoxia polarity vs intact snap-frozen roots
+AT5G37260,CIR1,Gene,TAIR:AT5G37260,CIR1 (AT5G37260),Arabidopsis thaliana,TAIR10 / Araport11,[Conserved Core (127)] Circadian MYB oscillator suppressed across regimes
+AT2G46830,CCA1,Gene,TAIR:AT2G46830,CCA1 (AT2G46830),Arabidopsis thaliana,TAIR10 / Araport11,[Conserved Core (127)] Central morning clock oscillator; RNA-buffered
+AT5G17300,RVE1,Gene,TAIR:AT5G17300,RVE1 (AT5G17300),Arabidopsis thaliana,TAIR10 / Araport11,[Conserved Core (127)] Clock-auxin link; strongly buffered at Ribo-seq
+AT3G44990,XTH31,Gene,TAIR:AT3G44990,XTH31 (AT3G44990),Arabidopsis thaliana,TAIR10 / Araport11,[Conserved Core (127)] Xyloglucan endotransglucosylase; cell-wall remodeling
+AT4G08950,EXO,Gene,TAIR:AT4G08950,EXO (AT4G08950),Arabidopsis thaliana,TAIR10 / Araport11,[Conserved Core (127)] EXORDIUM extracellular growth regulator
+AT2G21660,GRP7,Gene,TAIR:AT2G21660,GRP7 (AT2G21660),Arabidopsis thaliana,TAIR10 / Araport11,[Conserved Core (127)] RNA-binding glycine-rich protein (post-transcriptional)
+AT1G79270,ECT8,Gene,TAIR:AT1G79270,ECT8 (AT1G79270),Arabidopsis thaliana,TAIR10 / Araport11,[Conserved Core (127)] m6A RNA reader protein
+AT4G37910,HSP70-9,Gene,TAIR:AT4G37910,HSP70-9 (AT4G37910),Arabidopsis thaliana,TAIR10 / Araport11,[Conserved Core (127)] Mitochondrial chaperone proteostasis priming
+AT1G03230,SAP1,Gene,TAIR:AT1G03230,SAP1 (AT1G03230),Arabidopsis thaliana,TAIR10 / Araport11,"[3-Way Conserved Up (111)] Induced across ISS, Arabidopsis RPM, and rice"
+AT1G07890,APX1,Gene,TAIR:AT1G07890,APX1 (AT1G07890),Arabidopsis thaliana,TAIR10 / Araport11,[3-Way Conserved Down (111)] Cytosolic ascorbate peroxidase
+AT3G03270,HRU1,Gene,TAIR:AT3G03270,HRU1 (AT3G03270),Arabidopsis thaliana,TAIR10 / Araport11,[3-Way Conserved Down (111)] Hypoxia-responsive universal stress protein
+AT3G09640,APX2,Gene,TAIR:AT3G09640,APX2 (AT3G09640),Arabidopsis thaliana,TAIR10 / Araport11,[Orbital Redox Hub] 7.4 log2FC light-gated reversal in CARA (Dark +4.8 vs Light -2.6)
+AT5G57090,PIN2,Gene,TAIR:AT5G57090,PIN2 (AT5G57090),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat Auxin Hub] Top CellChat surging efflux carrier (LRC <-> Atrichoblast)
+AT1G70940,PIN3,Gene,TAIR:AT1G70940,PIN3 (AT1G70940),Arabidopsis thaliana,TAIR10 / Araport11,[Columella Statocyte Hub] Repressed in Columella & CARA Dark (pin37=0.52/0.59)
+AT1G23080,PIN7,Gene,TAIR:AT1G23080,PIN7 (AT1G23080),Arabidopsis thaliana,TAIR10 / Araport11,[Columella Statocyte Hub] Strongly repressed in Columella (-1.63 log2FC)
+AT2G38120,AUX1,Gene,TAIR:AT2G38120,AUX1 (AT2G38120),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat Auxin Hub] PIN2-AUX1 receptor partner; ISS-repressed vs clinostat-active
+AT1G04180,YUC9,Gene,TAIR:AT1G04180,YUC9 (AT1G04180),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat Auxin Hub] Local IAA biosynthesis surged in LRC/Atrichoblast
+AT4G28720,YUC8,Gene,TAIR:AT4G28720,YUC8 (AT4G28720),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat Auxin Hub] Local IAA biosynthesis partner to AUX1
+AT4G39400,BRI1,Gene,TAIR:AT4G39400,BRI1 (AT4G39400),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat BR Hub] Brassinosteroid receptor (23.8x CellChat flow surge)
+AT4G33430,BAK1,Gene,TAIR:AT4G33430,BAK1 (AT4G33430),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat Co-Receptor] Shared BR/DAMP/peptide co-receptor kinase
+AT2G46370,JAR1,Gene,TAIR:AT2G46370,JAR1 (AT2G46370),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat JA Hub] JA-Ile conjugation surging in LRC/Atrichoblast
+AT1G19180,JAZ1,Gene,TAIR:AT1G19180,JAZ1 (AT1G19180),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat JA Hub] Jasmonate repressor target in LRC <-> Atrichoblast loop
+AT5G64900,PROPEP1,Gene,TAIR:AT5G64900,PROPEP1 (AT5G64900),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat DAMP Hub] Mechano-DAMP peptide (2.79x CellChat surge)
+AT5G47910,RBOHD,Gene,TAIR:AT5G47910,RBOHD (AT5G47910),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat ROS/eATP Hub] De novo apoplastic ROS/eATP activation under 3D clinostat
+AT1G73965,CLE13,Gene,TAIR:AT1G73965,CLE13 (AT1G73965),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat CLE Hub] CLE13-BAM1 niche signaling
+AT3G23920,BAM1,Gene,TAIR:AT3G23920,BAM1 (AT3G23920),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat CLE Hub] LRR-RLK receptor for CLE12/13/14
+AT1G02900,RALF1,Gene,TAIR:AT1G02900,RALF1 (AT1G02900),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat CWI Hub] Reduced RALF-FERONIA cell-wall tone (-11.8%)
+AT3G51550,FER,Gene,TAIR:AT3G51550,FER (AT3G51550),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat/PPA-16 Hub] FERONIA mechanosensor repressed in Atrichoblasts (-0.91)
+AT3G53420,PIP2,Gene,TAIR:AT3G53420,PIP2 (AT3G53420),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat Immune Hub] PIP2-RLK7 immune tone suppressed (-42.6%)
+AT1G09970,RLK7,Gene,TAIR:AT1G09970,RLK7 (AT1G09970),Arabidopsis thaliana,TAIR10 / Araport11,[CellChat Immune Hub] PAMP-induced peptide receptor
+AT2G36830,GAMMA-TIP,Gene,TAIR:AT2G36830,GAMMA-TIP (AT2G36830),Arabidopsis thaliana,TAIR10 / Araport11,[PPA-12 / 3-Way Down] Tonoplast aquaporin driving Trichoblast vs Atrichoblast split
+AT2G37170,PIP2;2,Gene,TAIR:AT2G37170,PIP2;2 (AT2G37170),Arabidopsis thaliana,TAIR10 / Araport11,[PPA-12 / 3-Way Down] Plasma-membrane aquaporin preserved in Trichoblasts
+Os07g0614400,qSOR1,MGene,RAPDB:Os07g0614400,qSOR1 / OsDRO1 homolog (Os07g0614400),Oryza sativa,Ensembl Plants IRGSP-1.0 / RAP-DB,Root-angle QTL allele accelerating rice 0h->3h post-SMG recovery (rho=+0.204 in qsor1-NIL).
+Os02g0629200,OsPIP2;2,MGene,RAPDB:Os02g0629200,Rice ortholog of PIP2;2 (Os02g0629200),Oryza sativa,Ensembl Plants IRGSP-1.0 / Compara 112,"Monocot rice ortholog of Arabidopsis PIP2;2 (ortholog_many2many, 81.6% identity)."
+Os01g0856500,OsAUX1,MGene,RAPDB:Os01g0856500,Rice ortholog of AUX1 (Os01g0856500),Oryza sativa,Ensembl Plants IRGSP-1.0 / Compara 112,"Monocot rice ortholog of Arabidopsis AUX1 (ortholog_many2many, 80.1% identity)."
+Os03g0146100,OsGAMMA-TIP,MGene,RAPDB:Os03g0146100,Rice ortholog of GAMMA-TIP (Os03g0146100),Oryza sativa,Ensembl Plants IRGSP-1.0 / Compara 112,"Monocot rice ortholog of Arabidopsis GAMMA-TIP (ortholog_one2many, 79.2% identity)."
+Os03g0285700,OsAPX1,MGene,RAPDB:Os03g0285700,Rice ortholog of APX1 (Os03g0285700),Oryza sativa,Ensembl Plants IRGSP-1.0 / Compara 112,"Monocot rice ortholog of Arabidopsis APX1 (ortholog_one2one, 78.0% identity)."
+Os09g0491772,OsHSP70-9,MGene,RAPDB:Os09g0491772,Rice ortholog of HSP70-9 (Os09g0491772),Oryza sativa,Ensembl Plants IRGSP-1.0 / Compara 112,"Monocot rice ortholog of Arabidopsis HSP70-9 (ortholog_one2one, 76.3% identity)."
+Os12g0632000,OsGRP7,MGene,RAPDB:Os12g0632000,Rice ortholog of GRP7 (Os12g0632000),Oryza sativa,Ensembl Plants IRGSP-1.0 / Compara 112,"Monocot rice ortholog of Arabidopsis GRP7 (ortholog_many2many, 70.4% identity)."
+Os06g0660200,OsPIN2,MGene,RAPDB:Os06g0660200,Rice ortholog of PIN2 (Os06g0660200),Oryza sativa,Ensembl Plants IRGSP-1.0 / Compara 112,"Monocot rice ortholog of Arabidopsis PIN2 (ortholog_one2one, 66.0% identity)."
+Os01g0643300,OsPIN3,MGene,RAPDB:Os01g0643300,Rice ortholog of PIN3 (Os01g0643300),Oryza sativa,Ensembl Plants IRGSP-1.0 / Compara 112,"Monocot rice ortholog of Arabidopsis PIN3 (ortholog_many2many, 65.9% identity)."
+Os10g0465700,OsBAM1,MGene,RAPDB:Os10g0465700,Rice ortholog of BAM1 (Os10g0465700),Oryza sativa,Ensembl Plants IRGSP-1.0 / Compara 112,"Monocot rice ortholog of Arabidopsis BAM1 (ortholog_one2many, 65.2% identity)."
+Os01g0769700,OsFER,MGene,RAPDB:Os01g0769700,Rice ortholog of FER (Os01g0769700),Oryza sativa,Ensembl Plants IRGSP-1.0 / Compara 112,"Monocot rice ortholog of Arabidopsis FER (ortholog_one2many, 64.1% identity)."
+Os05g0586200,OsJAR1,MGene,RAPDB:Os05g0586200,Rice ortholog of JAR1 (Os05g0586200),Oryza sativa,Ensembl Plants IRGSP-1.0 / Compara 112,"Monocot rice ortholog of Arabidopsis JAR1 (ortholog_one2many, 61.1% identity)."
+Os07g0480800,OsXTH31,MGene,RAPDB:Os07g0480800,Rice ortholog of XTH31 (Os07g0480800),Oryza sativa,Ensembl Plants IRGSP-1.0 / Compara 112,"Monocot rice ortholog of Arabidopsis XTH31 (ortholog_many2many, 57.5% identity)."

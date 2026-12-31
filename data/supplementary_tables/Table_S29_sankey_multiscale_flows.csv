@@ -1,0 +1,31 @@
+source,target,value,color,evidence
+ISS Orbital Flight,3-Way Conserved Core,339,#D55E00,189 Up + 150 Dn orthologs; 24 induced GO:BP
+ISS Orbital Flight,Ground+ISS Shared,759,#D55E00,441 Up + 318 Dn shared DEGs
+ISS Orbital Flight,ISS-Only Orbital Burden,1055,#D55E00,326 Up + 729 Dn; 191 oxidative/immune + 390 DNA-repair
+Ground RPM / Clinostat,3-Way Conserved Core,339,#0072B2,Reproduces 64.9% of rice induced pathways
+Ground RPM / Clinostat,Ground+ISS Shared,759,#0072B2,rho=+0.316 vs CRA032965 scRNA-seq
+Ground RPM / Clinostat,Ground RPM-Only & Buffered,1200,#0072B2,JA/fatty acid (74 GO:BP) & 84.8% RNA-only buffered
+Rice 3D Clinostat,3-Way Conserved Core,339,#009E73,Monocot DRA013338 0h->3h recovery flip
+Rice 3D Clinostat,Ground RPM-Only & Buffered,450,#009E73,qsor1-NIL accelerated recovery (+0.204)
+3-Way Conserved Core,QC & LRC Niche,520,#CC79A7,QC Delta=+0.138 (OR=8.63); LRC +0.096 (OR=7.87)
+3-Way Conserved Core,Atrichoblast (Non-Hair),498,#E69F00,Atrichoblast Delta=+0.131 (OR=13.51)
+Ground+ISS Shared,QC & LRC Niche,420,#CC79A7,Shared hypoxia repression & PIN2 induction
+Ground+ISS Shared,Trichoblast & Stele,650,#56B4E9,Hypoxia deepest in Trichoblast (-0.127) & Pericycle (-0.114)
+Ground+ISS Shared,Columella Statocytes,448,#009E73,Columella PIN3/7 repression (pin37=0.52)
+ISS-Only Orbital Burden,Trichoblast & Stele,620,#D55E00,Repressed under ground clinostat; active in ISS orbit
+ISS-Only Orbital Burden,QC & LRC Niche,435,#D55E00,Orbital CVAE redox error 2.9x; APX2 7.4 LFC flip
+Ground RPM-Only & Buffered,Atrichoblast (Non-Hair),850,#0072B2,Lipid/JA (PPA-06 +0.39) & mechano-sensing
+Ground RPM-Only & Buffered,Trichoblast & Stele,800,#0072B2,Epidermal dichotomy; Ribo-seq buffered clock/wall
+QC & LRC Niche,PIN2-AUX1 & BR Relay,760,#D55E00,"CellChat AUXIN 4.28x, BR 23.8x; LRC<->Atrichoblast 5.17x"
+QC & LRC Niche,JA / PEP-DAMP / ROS,615,#E69F00,"PEP_DAMP 2.79x, de novo ROS_eATP, JAR1-JAZ1"
+Atrichoblast (Non-Hair),PIN2-AUX1 & BR Relay,720,#D55E00,Reciprocal Atrichoblast<->LRC auxin loop
+Atrichoblast (Non-Hair),Plasmodesmata & CWI,628,#CC79A7,"PPA-16: RALF/FER -0.91, CLV3/CLV1 +0.61, PDCB +0.39"
+Trichoblast & Stele,TIP/PIP Transportome,1150,#0072B2,"PPA-12: TIP -1.85, PIP -1.51, AHA -1.46"
+Trichoblast & Stele,Immune / Redox Tone,920,#332288,PIP_Immune -42.6% on clinostat vs ISS oxidative burst
+Columella Statocytes,PIN2-AUX1 & BR Relay,448,#009E73,Columella PIN3/7 repression -> QC auxin confinement
+PIN2-AUX1 & BR Relay,Randomized Growth (No Swelling),1100,#009E73,OSD-121 51.2 vs 45.3 deg; thinner in 4/6 RootNav
+PIN2-AUX1 & BR Relay,qSOR1 / DRO1 Crop Alleles,828,#0072B2,Tuned root foraging for 0.16g Lunar / 0.38g Mars
+JA / PEP-DAMP / ROS,qSOR1 / DRO1 Crop Alleles,615,#E69F00,Harvest <2 min; paired Ribo-seq design rule
+Plasmodesmata & CWI,Randomized Growth (No Swelling),628,#CC79A7,Coordinated apoplastic/symplastic niche remodeling
+TIP/PIP Transportome,BLSS & Directional LEDs,1150,#0072B2,Water/turgor stability & directional blue/white LEDs
+Immune / Redox Tone,BLSS & Directional LEDs,920,#D55E00,Light suppresses dark-amplified APX2 oxidative load

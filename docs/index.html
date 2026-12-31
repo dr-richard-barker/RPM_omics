@@ -14,8 +14,8 @@
       <a class="brand" href="#top">RPM_omics</a>
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="manuscript.html">Article View</a>
-        <a href="#graphical-abstract">Graphical Abstract</a>
-        <a href="#figures">Main Figures (12)</a>
+        <a href="#systems-explorers">Interactive Explorers</a>
+        <a href="#figures">Main Figures (13)</a>
         <a href="#supplementary-figures">Supplementary (20)</a>
         <a href="#pathway-atlas">Pathway Atlas (11)</a>
         <a href="#physiospace">PhysioSpace</a>
@@ -49,9 +49,34 @@
       </div>
       <div class="kpi-grid" id="kpi-grid">
         <div class="kpi-card"><div class="kpi-value">27,653</div><div class="kpi-label">QC-Filtered Root Cells (9 Lineages)</div></div>
-        <div class="kpi-card"><div class="kpi-value">12 + GA</div><div class="kpi-label"><em>npj Microgravity</em> Main Figures</div></div>
+        <div class="kpi-card"><div class="kpi-value">13 + GA</div><div class="kpi-label"><em>npj Microgravity</em> Main Figures</div></div>
         <div class="kpi-card"><div class="kpi-value">20</div><div class="kpi-label">Supplementary Figures w/ Full Legends</div></div>
-        <div class="kpi-card"><div class="kpi-value">11</div><div class="kpi-label">Interactive Plant Pathway Atlas SVGs</div></div>
+        <div class="kpi-card"><div class="kpi-value">3</div><div class="kpi-label">Interactive Systems Explorers (KG, Metro, Sankey)</div></div>
+      </div>
+    </section>
+
+    <section id="systems-explorers">
+      <h2>Interactive Systems Explorers (Sankey, <code>nf-metro</code> &amp; SPOKE Knowledge Graph)</h2>
+      <p class="section-intro">Explore the complete multi-omics synthesis interactively: trace quantitative cross-scale flows, inspect the 6-line <code>nf-metro</code> pipeline transit map, or query the ontology-grounded <code>SPOKE-Plant-GeneLab</code> Knowledge Graph (natively importable into <code>Plant_OSDR_Model_Context_Protocol_-MCP-</code>).</p>
+      <div class="findings-grid">
+        <article class="card">
+          <h3>Interactive Multi-Scale Sankey</h3>
+          <p>Hover any ribbon across the 5 biological scales (Gravity Regime &rarr; Conserved/Buffered Filter &rarr; Spatial Root Niche &rarr; CellChat/PPA Axis &rarr; Space Agronomy) to inspect exact gene/pathway counts and evidence.</p>
+          <div class="cta-row" style="margin:0.75rem 0 0;"><a class="btn btn-primary" href="sankey.html">Launch Interactive Sankey &rarr;</a></div>
+        </article>
+        <article class="card">
+          <h3><code>nf-metro</code> Pipeline Metro Map</h3>
+          <p>Pan, zoom, hover stations, and click legend lines to isolate each of the 6 multi-omic data routes from raw sequencing ingestion through orthology, spatial/CellChat modeling, and ABAI-QC-2026.</p>
+          <div class="cta-row" style="margin:0.75rem 0 0;"><a class="btn btn-primary" href="metro_map.html">Launch Interactive Metro Map &rarr;</a></div>
+        </article>
+        <article class="card">
+          <h3>SPOKE-Plant-GeneLab Knowledge Graph</h3>
+          <p>Cytoscape.js explorer of 67 ontology-anchored nodes (<code>OSDR:*</code>, <code>PO:*</code>, <code>PECO:*</code>, <code>TAIR:*</code>, <code>RAPDB:*</code>) and 87 typed edges with layer filters, search, and one-click JSON download for Plant OSDR MCP.</p>
+          <div class="cta-row" style="margin:0.75rem 0 0;">
+            <a class="btn btn-crimson" href="knowledge_graph.html">Launch Knowledge Graph &rarr;</a>
+            <a class="btn" href="data/spoke_kg.json" download="rpm_omics_spoke_knowledge_graph.json">SPOKE JSON</a>
+          </div>
+        </article>
       </div>
     </section>
 

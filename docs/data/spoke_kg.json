@@ -1,0 +1,1715 @@
+{
+  "name": "RPM_omics Cross-Species Plant Spaceflight & Clinostat Knowledge Graph",
+  "source": "RPM_omics (NASA OSDR + NGDC GSA + DDBJ DRA013338 + Ensembl Compara 112 + CellChat_4_plants)",
+  "generatedAt": "2026-12-31",
+  "nodes": [
+    {
+      "id": "OSD-120",
+      "label": "OSD-120",
+      "layer": "Study",
+      "curie": "OSDR:OSD-120",
+      "name": "CARA Arabidopsis Root-Tip Spaceflight RNA-seq",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "mission": "SpaceX CRS-3 / ISS",
+      "hardware": "APEX-02 / Petri Plates (Light & Dark)",
+      "assay": "Bulk RNA-seq",
+      "ontology": "NASA OSDR / GSA / DDBJ",
+      "external_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-120"
+    },
+    {
+      "id": "OSD-193",
+      "label": "OSD-193",
+      "layer": "Study",
+      "curie": "OSDR:OSD-193",
+      "name": "APEX-04 Arabidopsis Root Spaceflight (4d/8d)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "mission": "SpaceX CRS-10 / ISS",
+      "hardware": "Veggie / Petri Plates",
+      "assay": "Bulk RNA-seq",
+      "ontology": "NASA OSDR / GSA / DDBJ",
+      "external_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-193"
+    },
+    {
+      "id": "OSD-208",
+      "label": "OSD-208",
+      "layer": "Study",
+      "curie": "OSDR:OSD-208",
+      "name": "Microdissected Arabidopsis Root Zones (0.5 vs 1.5 mm)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "mission": "Ground Reference",
+      "hardware": "Laser/Micro-dissection",
+      "assay": "Bulk RNA-seq",
+      "ontology": "NASA OSDR / GSA / DDBJ",
+      "external_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-208"
+    },
+    {
+      "id": "OSD-251",
+      "label": "OSD-251",
+      "layer": "Study",
+      "curie": "OSDR:OSD-251",
+      "name": "Seedling Growth-2 Fractional Gravity (uG vs 1G)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "mission": "ISS EMCS",
+      "hardware": "EMCS Onboard Centrifuge",
+      "assay": "Bulk RNA-seq",
+      "ontology": "NASA OSDR / GSA / DDBJ",
+      "external_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-251"
+    },
+    {
+      "id": "OSD-565",
+      "label": "OSD-565",
+      "layer": "Study",
+      "curie": "OSDR:OSD-565",
+      "name": "Arabidopsis Root vs Leaf 2D Clinorotation",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "mission": "Ground Clinostat",
+      "hardware": "2D Clinostat (4 min)",
+      "assay": "Bulk RNA-seq",
+      "ontology": "NASA OSDR / GSA / DDBJ",
+      "external_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-565"
+    },
+    {
+      "id": "CRA028515",
+      "label": "CRA028515",
+      "layer": "Study",
+      "curie": "GSA:CRA028515",
+      "name": "Arabidopsis Root 3D Clinostat RNA-seq & Ribo-seq (CRA028542)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "mission": "Ground 3D Clinostat",
+      "hardware": "3D Clinostat (Zhang et al. 2026)",
+      "assay": "RNA-seq + Ribo-seq",
+      "ontology": "NASA OSDR / GSA / DDBJ",
+      "external_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA028515"
+    },
+    {
+      "id": "CRA032965",
+      "label": "CRA032965",
+      "layer": "Study",
+      "curie": "GSA:CRA032965",
+      "name": "Arabidopsis Root-Tip 3D Clinostat scRNA-seq (27,653 cells)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "mission": "Ground 3D Clinostat",
+      "hardware": "3D Clinostat (Xu et al. 2026)",
+      "assay": "10x scRNA-seq",
+      "ontology": "NASA OSDR / GSA / DDBJ",
+      "external_url": "https://ngdc.cncb.ac.cn/gsa/browse/CRA032965"
+    },
+    {
+      "id": "DRA013338",
+      "label": "DRA013338",
+      "layer": "Study",
+      "curie": "DDBJ:DRA013338",
+      "name": "Rice Root-Tip 3D Clinostat + Gravistimulation Recovery (25 runs)",
+      "organism": "Oryza sativa",
+      "taxon_id": "NCBITaxon:39947",
+      "mission": "Ground 3D Clinostat",
+      "hardware": "3D Clinostat (Kuya et al. 2023)",
+      "assay": "Bulk RNA-seq (0h-3h)",
+      "ontology": "NASA OSDR / GSA / DDBJ",
+      "external_url": "https://ddbj.nig.ac.jp/resource/sra-submission/DRA013338"
+    },
+    {
+      "id": "PO_ROOT_TIP",
+      "label": "Root Tip",
+      "layer": "Anatomy",
+      "curie": "PO:0000025",
+      "name": "Root Tip",
+      "ontology": "Plant Ontology (PO)",
+      "description": "Primary root apical meristem and root cap"
+    },
+    {
+      "id": "PO_QC",
+      "label": "Quiescent Center",
+      "layer": "Anatomy",
+      "curie": "PO:0025025",
+      "name": "Quiescent Center",
+      "ontology": "Plant Ontology (PO)",
+      "description": "Stem-cell organizer niche (conserved Up +0.138)"
+    },
+    {
+      "id": "PO_COLUMELLA",
+      "label": "Columella",
+      "layer": "Anatomy",
+      "curie": "PO:0025224",
+      "name": "Columella",
+      "ontology": "Plant Ontology (PO)",
+      "description": "Gravity-sensing statocytes (PIN3/7 pin37=0.52)"
+    },
+    {
+      "id": "PO_LRC",
+      "label": "Lateral Root Cap",
+      "layer": "Anatomy",
+      "curie": "PO:0025223",
+      "name": "Lateral Root Cap",
+      "ontology": "Plant Ontology (PO)",
+      "description": "Expanding cap niche (19.7->32.8%) & CellChat hub"
+    },
+    {
+      "id": "PO_ATRICHOBLAST",
+      "label": "Atrichoblast",
+      "layer": "Anatomy",
+      "curie": "PO:0000263",
+      "name": "Atrichoblast",
+      "ontology": "Plant Ontology (PO)",
+      "description": "Non-hair epidermis; LRC<->Atrichoblast CellChat hotspot"
+    },
+    {
+      "id": "PO_TRICHOBLAST",
+      "label": "Trichoblast",
+      "layer": "Anatomy",
+      "curie": "PO:0000262",
+      "name": "Trichoblast",
+      "ontology": "Plant Ontology (PO)",
+      "description": "Root-hair epidermis; preserves TIP/PIP/AHA turgor"
+    },
+    {
+      "id": "PO_ENDODERMIS",
+      "label": "Endodermis",
+      "layer": "Anatomy",
+      "curie": "PO:0000252",
+      "name": "Endodermis",
+      "ontology": "Plant Ontology (PO)",
+      "description": "Radial Casparian barrier; weakened Pericycle coupling"
+    },
+    {
+      "id": "PO_LEAF",
+      "label": "Leaf / Cotyledon",
+      "layer": "Anatomy",
+      "curie": "PO:0025034",
+      "name": "Leaf / Cotyledon",
+      "ontology": "Plant Ontology (PO)",
+      "description": "Shoot organ control showing Hypoxia polarity reversal"
+    },
+    {
+      "id": "F_ORBITAL_UG",
+      "label": "Orbital Microgravity",
+      "layer": "Factor",
+      "curie": "PECO:0007348",
+      "name": "Orbital Microgravity",
+      "ontology": "Plant Experimental Conditions Ontology (PECO)",
+      "description": "True ISS free-fall microgravity + boundary-layer redox"
+    },
+    {
+      "id": "F_CLINO_3D",
+      "label": "3D Clinostat / RPM",
+      "layer": "Factor",
+      "curie": "PECO:0007170",
+      "name": "3D Clinostat / RPM",
+      "ontology": "Plant Experimental Conditions Ontology (PECO)",
+      "description": "Omni-directional gravity-vector averaging (<1e-3 g)"
+    },
+    {
+      "id": "F_CLINO_2D",
+      "label": "2D Clinostat",
+      "layer": "Factor",
+      "curie": "PECO:0007170",
+      "name": "2D Clinostat",
+      "ontology": "Plant Experimental Conditions Ontology (PECO)",
+      "description": "Single-axis horizontal clinorotation"
+    },
+    {
+      "id": "F_RECOVERY_3H",
+      "label": "Post-SMG\nRecovery (0-3h)",
+      "layer": "Factor",
+      "curie": "PECO:0007152",
+      "name": "Post-SMG\nRecovery (0-3h)",
+      "ontology": "Plant Experimental Conditions Ontology (PECO)",
+      "description": "Monotonic rice transcriptional sign flip after 1g return"
+    },
+    {
+      "id": "F_LIGHT_DARK",
+      "label": "Dark / Light\nPhotoregime",
+      "layer": "Factor",
+      "curie": "PECO:0007153",
+      "name": "Dark / Light\nPhotoregime",
+      "ontology": "Plant Experimental Conditions Ontology (PECO)",
+      "description": "Reverses APX2 (7.4 LFC) and shifts CARA cell proportions"
+    },
+    {
+      "id": "F_PROTOPLAST",
+      "label": "Enzymatic Protoplasting",
+      "layer": "Factor",
+      "curie": "PECO:0007359",
+      "name": "Enzymatic Protoplasting",
+      "ontology": "Plant Experimental Conditions Ontology (PECO)",
+      "description": "Inverts HSP17/hypoxia polarity vs intact snap-frozen roots"
+    },
+    {
+      "id": "AT5G37260",
+      "label": "CIR1",
+      "layer": "Gene",
+      "curie": "TAIR:AT5G37260",
+      "symbol": "CIR1",
+      "name": "CIR1 (AT5G37260)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[Conserved Core (127)] Circadian MYB oscillator suppressed across regimes",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT5G37260",
+      "metadata": {
+        "functional_role": "Conserved Core (127)"
+      }
+    },
+    {
+      "id": "AT2G46830",
+      "label": "CCA1",
+      "layer": "Gene",
+      "curie": "TAIR:AT2G46830",
+      "symbol": "CCA1",
+      "name": "CCA1 (AT2G46830)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[Conserved Core (127)] Central morning clock oscillator; RNA-buffered",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT2G46830",
+      "metadata": {
+        "functional_role": "Conserved Core (127)"
+      }
+    },
+    {
+      "id": "AT5G17300",
+      "label": "RVE1",
+      "layer": "Gene",
+      "curie": "TAIR:AT5G17300",
+      "symbol": "RVE1",
+      "name": "RVE1 (AT5G17300)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[Conserved Core (127)] Clock-auxin link; strongly buffered at Ribo-seq",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT5G17300",
+      "metadata": {
+        "functional_role": "Conserved Core (127)"
+      }
+    },
+    {
+      "id": "AT3G44990",
+      "label": "XTH31",
+      "layer": "Gene",
+      "curie": "TAIR:AT3G44990",
+      "symbol": "XTH31",
+      "name": "XTH31 (AT3G44990)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[Conserved Core (127)] Xyloglucan endotransglucosylase; cell-wall remodeling",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT3G44990",
+      "metadata": {
+        "functional_role": "Conserved Core (127)"
+      }
+    },
+    {
+      "id": "AT4G08950",
+      "label": "EXO",
+      "layer": "Gene",
+      "curie": "TAIR:AT4G08950",
+      "symbol": "EXO",
+      "name": "EXO (AT4G08950)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[Conserved Core (127)] EXORDIUM extracellular growth regulator",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT4G08950",
+      "metadata": {
+        "functional_role": "Conserved Core (127)"
+      }
+    },
+    {
+      "id": "AT2G21660",
+      "label": "GRP7",
+      "layer": "Gene",
+      "curie": "TAIR:AT2G21660",
+      "symbol": "GRP7",
+      "name": "GRP7 (AT2G21660)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[Conserved Core (127)] RNA-binding glycine-rich protein (post-transcriptional)",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT2G21660",
+      "metadata": {
+        "functional_role": "Conserved Core (127)"
+      }
+    },
+    {
+      "id": "AT1G79270",
+      "label": "ECT8",
+      "layer": "Gene",
+      "curie": "TAIR:AT1G79270",
+      "symbol": "ECT8",
+      "name": "ECT8 (AT1G79270)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[Conserved Core (127)] m6A RNA reader protein",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT1G79270",
+      "metadata": {
+        "functional_role": "Conserved Core (127)"
+      }
+    },
+    {
+      "id": "AT4G37910",
+      "label": "HSP70-9",
+      "layer": "Gene",
+      "curie": "TAIR:AT4G37910",
+      "symbol": "HSP70-9",
+      "name": "HSP70-9 (AT4G37910)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[Conserved Core (127)] Mitochondrial chaperone proteostasis priming",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT4G37910",
+      "metadata": {
+        "functional_role": "Conserved Core (127)"
+      }
+    },
+    {
+      "id": "AT1G03230",
+      "label": "SAP1",
+      "layer": "Gene",
+      "curie": "TAIR:AT1G03230",
+      "symbol": "SAP1",
+      "name": "SAP1 (AT1G03230)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[3-Way Conserved Up (111)] Induced across ISS, Arabidopsis RPM, and rice",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT1G03230",
+      "metadata": {
+        "functional_role": "3-Way Conserved Up (111)"
+      }
+    },
+    {
+      "id": "AT1G07890",
+      "label": "APX1",
+      "layer": "Gene",
+      "curie": "TAIR:AT1G07890",
+      "symbol": "APX1",
+      "name": "APX1 (AT1G07890)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[3-Way Conserved Down (111)] Cytosolic ascorbate peroxidase",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT1G07890",
+      "metadata": {
+        "functional_role": "3-Way Conserved Down (111)"
+      }
+    },
+    {
+      "id": "AT3G03270",
+      "label": "HRU1",
+      "layer": "Gene",
+      "curie": "TAIR:AT3G03270",
+      "symbol": "HRU1",
+      "name": "HRU1 (AT3G03270)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[3-Way Conserved Down (111)] Hypoxia-responsive universal stress protein",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT3G03270",
+      "metadata": {
+        "functional_role": "3-Way Conserved Down (111)"
+      }
+    },
+    {
+      "id": "AT3G09640",
+      "label": "APX2",
+      "layer": "Gene",
+      "curie": "TAIR:AT3G09640",
+      "symbol": "APX2",
+      "name": "APX2 (AT3G09640)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[Orbital Redox Hub] 7.4 log2FC light-gated reversal in CARA (Dark +4.8 vs Light -2.6)",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT3G09640",
+      "metadata": {
+        "functional_role": "Orbital Redox Hub"
+      }
+    },
+    {
+      "id": "AT5G57090",
+      "label": "PIN2",
+      "layer": "Gene",
+      "curie": "TAIR:AT5G57090",
+      "symbol": "PIN2",
+      "name": "PIN2 (AT5G57090)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat Auxin Hub] Top CellChat surging efflux carrier (LRC <-> Atrichoblast)",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT5G57090",
+      "metadata": {
+        "functional_role": "CellChat Auxin Hub"
+      }
+    },
+    {
+      "id": "AT1G70940",
+      "label": "PIN3",
+      "layer": "Gene",
+      "curie": "TAIR:AT1G70940",
+      "symbol": "PIN3",
+      "name": "PIN3 (AT1G70940)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[Columella Statocyte Hub] Repressed in Columella & CARA Dark (pin37=0.52/0.59)",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT1G70940",
+      "metadata": {
+        "functional_role": "Columella Statocyte Hub"
+      }
+    },
+    {
+      "id": "AT1G23080",
+      "label": "PIN7",
+      "layer": "Gene",
+      "curie": "TAIR:AT1G23080",
+      "symbol": "PIN7",
+      "name": "PIN7 (AT1G23080)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[Columella Statocyte Hub] Strongly repressed in Columella (-1.63 log2FC)",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT1G23080",
+      "metadata": {
+        "functional_role": "Columella Statocyte Hub"
+      }
+    },
+    {
+      "id": "AT2G38120",
+      "label": "AUX1",
+      "layer": "Gene",
+      "curie": "TAIR:AT2G38120",
+      "symbol": "AUX1",
+      "name": "AUX1 (AT2G38120)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat Auxin Hub] PIN2-AUX1 receptor partner; ISS-repressed vs clinostat-active",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT2G38120",
+      "metadata": {
+        "functional_role": "CellChat Auxin Hub"
+      }
+    },
+    {
+      "id": "AT1G04180",
+      "label": "YUC9",
+      "layer": "Gene",
+      "curie": "TAIR:AT1G04180",
+      "symbol": "YUC9",
+      "name": "YUC9 (AT1G04180)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat Auxin Hub] Local IAA biosynthesis surged in LRC/Atrichoblast",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT1G04180",
+      "metadata": {
+        "functional_role": "CellChat Auxin Hub"
+      }
+    },
+    {
+      "id": "AT4G28720",
+      "label": "YUC8",
+      "layer": "Gene",
+      "curie": "TAIR:AT4G28720",
+      "symbol": "YUC8",
+      "name": "YUC8 (AT4G28720)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat Auxin Hub] Local IAA biosynthesis partner to AUX1",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT4G28720",
+      "metadata": {
+        "functional_role": "CellChat Auxin Hub"
+      }
+    },
+    {
+      "id": "AT4G39400",
+      "label": "BRI1",
+      "layer": "Gene",
+      "curie": "TAIR:AT4G39400",
+      "symbol": "BRI1",
+      "name": "BRI1 (AT4G39400)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat BR Hub] Brassinosteroid receptor (23.8x CellChat flow surge)",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT4G39400",
+      "metadata": {
+        "functional_role": "CellChat BR Hub"
+      }
+    },
+    {
+      "id": "AT4G33430",
+      "label": "BAK1",
+      "layer": "Gene",
+      "curie": "TAIR:AT4G33430",
+      "symbol": "BAK1",
+      "name": "BAK1 (AT4G33430)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat Co-Receptor] Shared BR/DAMP/peptide co-receptor kinase",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT4G33430",
+      "metadata": {
+        "functional_role": "CellChat Co-Receptor"
+      }
+    },
+    {
+      "id": "AT2G46370",
+      "label": "JAR1",
+      "layer": "Gene",
+      "curie": "TAIR:AT2G46370",
+      "symbol": "JAR1",
+      "name": "JAR1 (AT2G46370)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat JA Hub] JA-Ile conjugation surging in LRC/Atrichoblast",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT2G46370",
+      "metadata": {
+        "functional_role": "CellChat JA Hub"
+      }
+    },
+    {
+      "id": "AT1G19180",
+      "label": "JAZ1",
+      "layer": "Gene",
+      "curie": "TAIR:AT1G19180",
+      "symbol": "JAZ1",
+      "name": "JAZ1 (AT1G19180)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat JA Hub] Jasmonate repressor target in LRC <-> Atrichoblast loop",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT1G19180",
+      "metadata": {
+        "functional_role": "CellChat JA Hub"
+      }
+    },
+    {
+      "id": "AT5G64900",
+      "label": "PROPEP1",
+      "layer": "Gene",
+      "curie": "TAIR:AT5G64900",
+      "symbol": "PROPEP1",
+      "name": "PROPEP1 (AT5G64900)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat DAMP Hub] Mechano-DAMP peptide (2.79x CellChat surge)",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT5G64900",
+      "metadata": {
+        "functional_role": "CellChat DAMP Hub"
+      }
+    },
+    {
+      "id": "AT5G47910",
+      "label": "RBOHD",
+      "layer": "Gene",
+      "curie": "TAIR:AT5G47910",
+      "symbol": "RBOHD",
+      "name": "RBOHD (AT5G47910)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat ROS/eATP Hub] De novo apoplastic ROS/eATP activation under 3D clinostat",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT5G47910",
+      "metadata": {
+        "functional_role": "CellChat ROS/eATP Hub"
+      }
+    },
+    {
+      "id": "AT1G73965",
+      "label": "CLE13",
+      "layer": "Gene",
+      "curie": "TAIR:AT1G73965",
+      "symbol": "CLE13",
+      "name": "CLE13 (AT1G73965)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat CLE Hub] CLE13-BAM1 niche signaling",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT1G73965",
+      "metadata": {
+        "functional_role": "CellChat CLE Hub"
+      }
+    },
+    {
+      "id": "AT3G23920",
+      "label": "BAM1",
+      "layer": "Gene",
+      "curie": "TAIR:AT3G23920",
+      "symbol": "BAM1",
+      "name": "BAM1 (AT3G23920)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat CLE Hub] LRR-RLK receptor for CLE12/13/14",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT3G23920",
+      "metadata": {
+        "functional_role": "CellChat CLE Hub"
+      }
+    },
+    {
+      "id": "AT1G02900",
+      "label": "RALF1",
+      "layer": "Gene",
+      "curie": "TAIR:AT1G02900",
+      "symbol": "RALF1",
+      "name": "RALF1 (AT1G02900)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat CWI Hub] Reduced RALF-FERONIA cell-wall tone (-11.8%)",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT1G02900",
+      "metadata": {
+        "functional_role": "CellChat CWI Hub"
+      }
+    },
+    {
+      "id": "AT3G51550",
+      "label": "FER",
+      "layer": "Gene",
+      "curie": "TAIR:AT3G51550",
+      "symbol": "FER",
+      "name": "FER (AT3G51550)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat/PPA-16 Hub] FERONIA mechanosensor repressed in Atrichoblasts (-0.91)",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT3G51550",
+      "metadata": {
+        "functional_role": "CellChat/PPA-16 Hub"
+      }
+    },
+    {
+      "id": "AT3G53420",
+      "label": "PIP2",
+      "layer": "Gene",
+      "curie": "TAIR:AT3G53420",
+      "symbol": "PIP2",
+      "name": "PIP2 (AT3G53420)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat Immune Hub] PIP2-RLK7 immune tone suppressed (-42.6%)",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT3G53420",
+      "metadata": {
+        "functional_role": "CellChat Immune Hub"
+      }
+    },
+    {
+      "id": "AT1G09970",
+      "label": "RLK7",
+      "layer": "Gene",
+      "curie": "TAIR:AT1G09970",
+      "symbol": "RLK7",
+      "name": "RLK7 (AT1G09970)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[CellChat Immune Hub] PAMP-induced peptide receptor",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT1G09970",
+      "metadata": {
+        "functional_role": "CellChat Immune Hub"
+      }
+    },
+    {
+      "id": "AT2G36830",
+      "label": "GAMMA-TIP",
+      "layer": "Gene",
+      "curie": "TAIR:AT2G36830",
+      "symbol": "GAMMA-TIP",
+      "name": "GAMMA-TIP (AT2G36830)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[PPA-12 / 3-Way Down] Tonoplast aquaporin driving Trichoblast vs Atrichoblast split",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT2G36830",
+      "metadata": {
+        "functional_role": "PPA-12 / 3-Way Down"
+      }
+    },
+    {
+      "id": "AT2G37170",
+      "label": "PIP2;2",
+      "layer": "Gene",
+      "curie": "TAIR:AT2G37170",
+      "symbol": "PIP2;2",
+      "name": "PIP2;2 (AT2G37170)",
+      "organism": "Arabidopsis thaliana",
+      "taxon_id": "NCBITaxon:3702",
+      "ontology": "TAIR10 / Araport11",
+      "description": "[PPA-12 / 3-Way Down] Plasma-membrane aquaporin preserved in Trichoblasts",
+      "external_url": "https://www.arabidopsis.org/locus?name=AT2G37170",
+      "metadata": {
+        "functional_role": "PPA-12 / 3-Way Down"
+      }
+    },
+    {
+      "id": "Os07g0614400",
+      "label": "qSOR1",
+      "layer": "MGene",
+      "curie": "RAPDB:Os07g0614400",
+      "symbol": "qSOR1",
+      "name": "qSOR1 / OsDRO1 homolog (Os07g0614400)",
+      "organism": "Oryza sativa",
+      "taxon_id": "NCBITaxon:39947",
+      "ontology": "Ensembl Plants IRGSP-1.0 / RAP-DB",
+      "description": "Root-angle QTL allele accelerating rice 0h->3h post-SMG recovery (rho=+0.204 in qsor1-NIL)."
+    },
+    {
+      "id": "Os02g0629200",
+      "label": "OsPIP2;2",
+      "layer": "MGene",
+      "curie": "RAPDB:Os02g0629200",
+      "symbol": "OsPIP2;2",
+      "name": "Rice ortholog of PIP2;2 (Os02g0629200)",
+      "organism": "Oryza sativa",
+      "taxon_id": "NCBITaxon:39947",
+      "ontology": "Ensembl Plants IRGSP-1.0 / Compara 112",
+      "description": "Monocot rice ortholog of Arabidopsis PIP2;2 (ortholog_many2many, 81.6% identity)."
+    },
+    {
+      "id": "Os01g0856500",
+      "label": "OsAUX1",
+      "layer": "MGene",
+      "curie": "RAPDB:Os01g0856500",
+      "symbol": "OsAUX1",
+      "name": "Rice ortholog of AUX1 (Os01g0856500)",
+      "organism": "Oryza sativa",
+      "taxon_id": "NCBITaxon:39947",
+      "ontology": "Ensembl Plants IRGSP-1.0 / Compara 112",
+      "description": "Monocot rice ortholog of Arabidopsis AUX1 (ortholog_many2many, 80.1% identity)."
+    },
+    {
+      "id": "Os03g0146100",
+      "label": "OsGAMMA-TIP",
+      "layer": "MGene",
+      "curie": "RAPDB:Os03g0146100",
+      "symbol": "OsGAMMA-TIP",
+      "name": "Rice ortholog of GAMMA-TIP (Os03g0146100)",
+      "organism": "Oryza sativa",
+      "taxon_id": "NCBITaxon:39947",
+      "ontology": "Ensembl Plants IRGSP-1.0 / Compara 112",
+      "description": "Monocot rice ortholog of Arabidopsis GAMMA-TIP (ortholog_one2many, 79.2% identity)."
+    },
+    {
+      "id": "Os03g0285700",
+      "label": "OsAPX1",
+      "layer": "MGene",
+      "curie": "RAPDB:Os03g0285700",
+      "symbol": "OsAPX1",
+      "name": "Rice ortholog of APX1 (Os03g0285700)",
+      "organism": "Oryza sativa",
+      "taxon_id": "NCBITaxon:39947",
+      "ontology": "Ensembl Plants IRGSP-1.0 / Compara 112",
+      "description": "Monocot rice ortholog of Arabidopsis APX1 (ortholog_one2one, 78.0% identity)."
+    },
+    {
+      "id": "Os09g0491772",
+      "label": "OsHSP70-9",
+      "layer": "MGene",
+      "curie": "RAPDB:Os09g0491772",
+      "symbol": "OsHSP70-9",
+      "name": "Rice ortholog of HSP70-9 (Os09g0491772)",
+      "organism": "Oryza sativa",
+      "taxon_id": "NCBITaxon:39947",
+      "ontology": "Ensembl Plants IRGSP-1.0 / Compara 112",
+      "description": "Monocot rice ortholog of Arabidopsis HSP70-9 (ortholog_one2one, 76.3% identity)."
+    },
+    {
+      "id": "Os12g0632000",
+      "label": "OsGRP7",
+      "layer": "MGene",
+      "curie": "RAPDB:Os12g0632000",
+      "symbol": "OsGRP7",
+      "name": "Rice ortholog of GRP7 (Os12g0632000)",
+      "organism": "Oryza sativa",
+      "taxon_id": "NCBITaxon:39947",
+      "ontology": "Ensembl Plants IRGSP-1.0 / Compara 112",
+      "description": "Monocot rice ortholog of Arabidopsis GRP7 (ortholog_many2many, 70.4% identity)."
+    },
+    {
+      "id": "Os06g0660200",
+      "label": "OsPIN2",
+      "layer": "MGene",
+      "curie": "RAPDB:Os06g0660200",
+      "symbol": "OsPIN2",
+      "name": "Rice ortholog of PIN2 (Os06g0660200)",
+      "organism": "Oryza sativa",
+      "taxon_id": "NCBITaxon:39947",
+      "ontology": "Ensembl Plants IRGSP-1.0 / Compara 112",
+      "description": "Monocot rice ortholog of Arabidopsis PIN2 (ortholog_one2one, 66.0% identity)."
+    },
+    {
+      "id": "Os01g0643300",
+      "label": "OsPIN3",
+      "layer": "MGene",
+      "curie": "RAPDB:Os01g0643300",
+      "symbol": "OsPIN3",
+      "name": "Rice ortholog of PIN3 (Os01g0643300)",
+      "organism": "Oryza sativa",
+      "taxon_id": "NCBITaxon:39947",
+      "ontology": "Ensembl Plants IRGSP-1.0 / Compara 112",
+      "description": "Monocot rice ortholog of Arabidopsis PIN3 (ortholog_many2many, 65.9% identity)."
+    },
+    {
+      "id": "Os10g0465700",
+      "label": "OsBAM1",
+      "layer": "MGene",
+      "curie": "RAPDB:Os10g0465700",
+      "symbol": "OsBAM1",
+      "name": "Rice ortholog of BAM1 (Os10g0465700)",
+      "organism": "Oryza sativa",
+      "taxon_id": "NCBITaxon:39947",
+      "ontology": "Ensembl Plants IRGSP-1.0 / Compara 112",
+      "description": "Monocot rice ortholog of Arabidopsis BAM1 (ortholog_one2many, 65.2% identity)."
+    },
+    {
+      "id": "Os01g0769700",
+      "label": "OsFER",
+      "layer": "MGene",
+      "curie": "RAPDB:Os01g0769700",
+      "symbol": "OsFER",
+      "name": "Rice ortholog of FER (Os01g0769700)",
+      "organism": "Oryza sativa",
+      "taxon_id": "NCBITaxon:39947",
+      "ontology": "Ensembl Plants IRGSP-1.0 / Compara 112",
+      "description": "Monocot rice ortholog of Arabidopsis FER (ortholog_one2many, 64.1% identity)."
+    },
+    {
+      "id": "Os05g0586200",
+      "label": "OsJAR1",
+      "layer": "MGene",
+      "curie": "RAPDB:Os05g0586200",
+      "symbol": "OsJAR1",
+      "name": "Rice ortholog of JAR1 (Os05g0586200)",
+      "organism": "Oryza sativa",
+      "taxon_id": "NCBITaxon:39947",
+      "ontology": "Ensembl Plants IRGSP-1.0 / Compara 112",
+      "description": "Monocot rice ortholog of Arabidopsis JAR1 (ortholog_one2many, 61.1% identity)."
+    },
+    {
+      "id": "Os07g0480800",
+      "label": "OsXTH31",
+      "layer": "MGene",
+      "curie": "RAPDB:Os07g0480800",
+      "symbol": "OsXTH31",
+      "name": "Rice ortholog of XTH31 (Os07g0480800)",
+      "organism": "Oryza sativa",
+      "taxon_id": "NCBITaxon:39947",
+      "ontology": "Ensembl Plants IRGSP-1.0 / Compara 112",
+      "description": "Monocot rice ortholog of Arabidopsis XTH31 (ortholog_many2many, 57.5% identity)."
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0001",
+      "source": "OSD-120",
+      "target": "PO_ROOT_TIP",
+      "relation": "PERFORMED_ON_SpA",
+      "label": "profiled_tissue"
+    },
+    {
+      "id": "e0002",
+      "source": "OSD-193",
+      "target": "PO_ROOT_TIP",
+      "relation": "PERFORMED_ON_SpA",
+      "label": "profiled_tissue"
+    },
+    {
+      "id": "e0003",
+      "source": "OSD-208",
+      "target": "PO_ROOT_TIP",
+      "relation": "PERFORMED_ON_SpA",
+      "label": "profiled_tissue"
+    },
+    {
+      "id": "e0004",
+      "source": "OSD-251",
+      "target": "PO_ROOT_TIP",
+      "relation": "PERFORMED_ON_SpA",
+      "label": "profiled_tissue"
+    },
+    {
+      "id": "e0005",
+      "source": "OSD-565",
+      "target": "PO_ROOT_TIP",
+      "relation": "PERFORMED_ON_SpA",
+      "label": "profiled_tissue"
+    },
+    {
+      "id": "e0006",
+      "source": "OSD-565",
+      "target": "PO_LEAF",
+      "relation": "PERFORMED_ON_SpA",
+      "label": "profiled_tissue"
+    },
+    {
+      "id": "e0007",
+      "source": "CRA028515",
+      "target": "PO_ROOT_TIP",
+      "relation": "PERFORMED_ON_SpA",
+      "label": "profiled_tissue"
+    },
+    {
+      "id": "e0008",
+      "source": "DRA013338",
+      "target": "PO_ROOT_TIP",
+      "relation": "PERFORMED_ON_SpA",
+      "label": "profiled_tissue"
+    },
+    {
+      "id": "e0009",
+      "source": "CRA032965",
+      "target": "PO_QC",
+      "relation": "PERFORMED_ON_SpA",
+      "label": "profiled_tissue"
+    },
+    {
+      "id": "e0010",
+      "source": "CRA032965",
+      "target": "PO_COLUMELLA",
+      "relation": "PERFORMED_ON_SpA",
+      "label": "profiled_tissue"
+    },
+    {
+      "id": "e0011",
+      "source": "CRA032965",
+      "target": "PO_LRC",
+      "relation": "PERFORMED_ON_SpA",
+      "label": "profiled_tissue"
+    },
+    {
+      "id": "e0012",
+      "source": "CRA032965",
+      "target": "PO_ATRICHOBLAST",
+      "relation": "PERFORMED_ON_SpA",
+      "label": "profiled_tissue"
+    },
+    {
+      "id": "e0013",
+      "source": "CRA032965",
+      "target": "PO_TRICHOBLAST",
+      "relation": "PERFORMED_ON_SpA",
+      "label": "profiled_tissue"
+    },
+    {
+      "id": "e0014",
+      "source": "CRA032965",
+      "target": "PO_ENDODERMIS",
+      "relation": "PERFORMED_ON_SpA",
+      "label": "profiled_tissue"
+    },
+    {
+      "id": "e0015",
+      "source": "OSD-120",
+      "target": "F_ORBITAL_UG",
+      "relation": "EXPOSED_TO_SeF",
+      "label": "gravity_regime"
+    },
+    {
+      "id": "e0016",
+      "source": "OSD-120",
+      "target": "F_LIGHT_DARK",
+      "relation": "EXPOSED_TO_SeF",
+      "label": "gravity_regime"
+    },
+    {
+      "id": "e0017",
+      "source": "OSD-193",
+      "target": "F_ORBITAL_UG",
+      "relation": "EXPOSED_TO_SeF",
+      "label": "gravity_regime"
+    },
+    {
+      "id": "e0018",
+      "source": "OSD-251",
+      "target": "F_ORBITAL_UG",
+      "relation": "EXPOSED_TO_SeF",
+      "label": "gravity_regime"
+    },
+    {
+      "id": "e0019",
+      "source": "OSD-565",
+      "target": "F_CLINO_2D",
+      "relation": "EXPOSED_TO_SeF",
+      "label": "gravity_regime"
+    },
+    {
+      "id": "e0020",
+      "source": "CRA028515",
+      "target": "F_CLINO_3D",
+      "relation": "EXPOSED_TO_SeF",
+      "label": "gravity_regime"
+    },
+    {
+      "id": "e0021",
+      "source": "CRA032965",
+      "target": "F_CLINO_3D",
+      "relation": "EXPOSED_TO_SeF",
+      "label": "gravity_regime"
+    },
+    {
+      "id": "e0022",
+      "source": "CRA032965",
+      "target": "F_PROTOPLAST",
+      "relation": "EXPOSED_TO_SeF",
+      "label": "gravity_regime"
+    },
+    {
+      "id": "e0023",
+      "source": "DRA013338",
+      "target": "F_CLINO_3D",
+      "relation": "EXPOSED_TO_SeF",
+      "label": "gravity_regime"
+    },
+    {
+      "id": "e0024",
+      "source": "DRA013338",
+      "target": "F_RECOVERY_3H",
+      "relation": "EXPOSED_TO_SeF",
+      "label": "gravity_regime"
+    },
+    {
+      "id": "e0025",
+      "source": "OSD-120",
+      "target": "AT5G37260",
+      "relation": "MEASURED_DE",
+      "label": "LFC=-2.14",
+      "log2fc": -2.144,
+      "adj_p": 0.0048355837249417,
+      "contrast": "OSD-120_altered_vs_1g"
+    },
+    {
+      "id": "e0026",
+      "source": "OSD-193",
+      "target": "AT5G37260",
+      "relation": "MEASURED_DE",
+      "label": "LFC=-0.65",
+      "log2fc": -0.653,
+      "adj_p": 0.0252833161085734,
+      "contrast": "OSD-193_altered_vs_1g"
+    },
+    {
+      "id": "e0027",
+      "source": "CRA028515",
+      "target": "AT5G37260",
+      "relation": "MEASURED_DE",
+      "label": "LFC=-0.45",
+      "log2fc": -0.449,
+      "adj_p": 1.51319441205319e-07,
+      "contrast": "CRA028515_altered_vs_1g"
+    },
+    {
+      "id": "e0028",
+      "source": "CRA032965",
+      "target": "AT5G37260",
+      "relation": "MEASURED_DE",
+      "label": "Columella -1.57",
+      "log2fc": -1.574,
+      "adj_p": 0.0021226595248887,
+      "anatomy": "Columella",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0029",
+      "source": "OSD-120",
+      "target": "AT2G46830",
+      "relation": "MEASURED_DE",
+      "label": "LFC=-4.01",
+      "log2fc": -4.007,
+      "adj_p": 0.0015420159945528,
+      "contrast": "OSD-120_altered_vs_1g"
+    },
+    {
+      "id": "e0030",
+      "source": "OSD-120",
+      "target": "AT5G17300",
+      "relation": "MEASURED_DE",
+      "label": "LFC=-2.02",
+      "log2fc": -2.021,
+      "adj_p": 0.0306428785997718,
+      "contrast": "OSD-120_altered_vs_1g"
+    },
+    {
+      "id": "e0031",
+      "source": "CRA032965",
+      "target": "AT5G17300",
+      "relation": "MEASURED_DE",
+      "label": "Pericycle +0.97",
+      "log2fc": 0.968,
+      "adj_p": 3.2376769243490104e-25,
+      "anatomy": "Pericycle",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0032",
+      "source": "CRA032965",
+      "target": "AT3G44990",
+      "relation": "MEASURED_DE",
+      "label": "Vascular -0.46",
+      "log2fc": -0.46,
+      "adj_p": 1.48957459820846e-22,
+      "anatomy": "Vascular",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0033",
+      "source": "CRA032965",
+      "target": "AT4G08950",
+      "relation": "MEASURED_DE",
+      "label": "Atrichoblast +0.87",
+      "log2fc": 0.873,
+      "adj_p": 0.0001114886536967,
+      "anatomy": "Atrichoblast",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0034",
+      "source": "CRA032965",
+      "target": "AT2G21660",
+      "relation": "MEASURED_DE",
+      "label": "QC +2.61",
+      "log2fc": 2.612,
+      "adj_p": 1.05793332060525e-26,
+      "anatomy": "QC",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0035",
+      "source": "CRA032965",
+      "target": "AT1G79270",
+      "relation": "MEASURED_DE",
+      "label": "Atrichoblast -1.46",
+      "log2fc": -1.464,
+      "adj_p": 9.691781708737661e-14,
+      "anatomy": "Atrichoblast",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0036",
+      "source": "CRA032965",
+      "target": "AT4G37910",
+      "relation": "MEASURED_DE",
+      "label": "Trichoblast -0.43",
+      "log2fc": -0.434,
+      "adj_p": 1.6869035749182801e-15,
+      "anatomy": "Trichoblast",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0037",
+      "source": "CRA032965",
+      "target": "AT1G03230",
+      "relation": "MEASURED_DE",
+      "label": "QC +1.72",
+      "log2fc": 1.724,
+      "adj_p": 2.61949028847334e-24,
+      "anatomy": "QC",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0038",
+      "source": "CRA032965",
+      "target": "AT1G07890",
+      "relation": "MEASURED_DE",
+      "label": "QC -0.87",
+      "log2fc": -0.872,
+      "adj_p": 1.18609065371731e-24,
+      "anatomy": "QC",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0039",
+      "source": "OSD-193",
+      "target": "AT3G03270",
+      "relation": "MEASURED_DE",
+      "label": "LFC=-0.83",
+      "log2fc": -0.831,
+      "adj_p": 0.0022859363778565,
+      "contrast": "OSD-193_altered_vs_1g"
+    },
+    {
+      "id": "e0040",
+      "source": "CRA032965",
+      "target": "AT3G03270",
+      "relation": "MEASURED_DE",
+      "label": "QC -3.42",
+      "log2fc": -3.419,
+      "adj_p": 1.46871270541481e-27,
+      "anatomy": "QC",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0041",
+      "source": "CRA032965",
+      "target": "AT5G57090",
+      "relation": "MEASURED_DE",
+      "label": "QC +0.88",
+      "log2fc": 0.876,
+      "adj_p": 8.755263454353991e-15,
+      "anatomy": "QC",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0042",
+      "source": "CRA032965",
+      "target": "AT1G70940",
+      "relation": "MEASURED_DE",
+      "label": "Vascular +1.21",
+      "log2fc": 1.213,
+      "adj_p": 4.66779785863025e-05,
+      "anatomy": "Vascular",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0043",
+      "source": "CRA032965",
+      "target": "AT1G23080",
+      "relation": "MEASURED_DE",
+      "label": "Columella -1.63",
+      "log2fc": -1.632,
+      "adj_p": 4.77196004128877e-10,
+      "anatomy": "Columella",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0044",
+      "source": "CRA032965",
+      "target": "AT2G38120",
+      "relation": "MEASURED_DE",
+      "label": "Trichoblast +1.17",
+      "log2fc": 1.169,
+      "adj_p": 5.98350497528945e-87,
+      "anatomy": "Trichoblast",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0045",
+      "source": "CRA032965",
+      "target": "AT1G04180",
+      "relation": "MEASURED_DE",
+      "label": "Trichoblast +2.00",
+      "log2fc": 1.999,
+      "adj_p": 1.09205850564707e-83,
+      "anatomy": "Trichoblast",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0046",
+      "source": "CRA032965",
+      "target": "AT4G28720",
+      "relation": "MEASURED_DE",
+      "label": "Pericycle +0.76",
+      "log2fc": 0.756,
+      "adj_p": 1.25829995347409e-11,
+      "anatomy": "Pericycle",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0047",
+      "source": "CRA032965",
+      "target": "AT4G39400",
+      "relation": "MEASURED_DE",
+      "label": "Atrichoblast +0.49",
+      "log2fc": 0.487,
+      "adj_p": 0.0002077183908104,
+      "anatomy": "Atrichoblast",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0048",
+      "source": "CRA032965",
+      "target": "AT2G46370",
+      "relation": "MEASURED_DE",
+      "label": "Vascular -0.31",
+      "log2fc": -0.307,
+      "adj_p": 2.43875448373763e-05,
+      "anatomy": "Vascular",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0049",
+      "source": "CRA028515",
+      "target": "AT1G19180",
+      "relation": "MEASURED_DE",
+      "label": "LFC=+0.97",
+      "log2fc": 0.97,
+      "adj_p": 3.4267377311787694e-133,
+      "contrast": "CRA028515_altered_vs_1g"
+    },
+    {
+      "id": "e0050",
+      "source": "CRA032965",
+      "target": "AT1G19180",
+      "relation": "MEASURED_DE",
+      "label": "LRC -0.43",
+      "log2fc": -0.429,
+      "adj_p": 1.9641453234262494e-40,
+      "anatomy": "LRC",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0051",
+      "source": "CRA028515",
+      "target": "AT5G64900",
+      "relation": "MEASURED_DE",
+      "label": "LFC=+0.64",
+      "log2fc": 0.643,
+      "adj_p": 0.0339839100462044,
+      "contrast": "CRA028515_altered_vs_1g"
+    },
+    {
+      "id": "e0052",
+      "source": "CRA032965",
+      "target": "AT5G64900",
+      "relation": "MEASURED_DE",
+      "label": "Pericycle -0.82",
+      "log2fc": -0.825,
+      "adj_p": 1.30151644126461e-07,
+      "anatomy": "Pericycle",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0053",
+      "source": "CRA028515",
+      "target": "AT5G47910",
+      "relation": "MEASURED_DE",
+      "label": "LFC=+0.64",
+      "log2fc": 0.637,
+      "adj_p": 8.40180354456667e-75,
+      "contrast": "CRA028515_altered_vs_1g"
+    },
+    {
+      "id": "e0054",
+      "source": "CRA032965",
+      "target": "AT1G73965",
+      "relation": "MEASURED_DE",
+      "label": "Trichoblast -1.32",
+      "log2fc": -1.316,
+      "adj_p": 3.47094922825062e-10,
+      "anatomy": "Trichoblast",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0055",
+      "source": "CRA032965",
+      "target": "AT3G23920",
+      "relation": "MEASURED_DE",
+      "label": "Trichoblast -0.54",
+      "log2fc": -0.537,
+      "adj_p": 1.70723014181678e-05,
+      "anatomy": "Trichoblast",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0056",
+      "source": "CRA032965",
+      "target": "AT1G02900",
+      "relation": "MEASURED_DE",
+      "label": "Trichoblast -2.40",
+      "log2fc": -2.403,
+      "adj_p": 0.0006542209766345,
+      "anatomy": "Trichoblast",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0057",
+      "source": "CRA032965",
+      "target": "AT3G51550",
+      "relation": "MEASURED_DE",
+      "label": "Trichoblast +0.75",
+      "log2fc": 0.748,
+      "adj_p": 1.90681624718709e-58,
+      "anatomy": "Trichoblast",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0058",
+      "source": "OSD-193",
+      "target": "AT3G53420",
+      "relation": "MEASURED_DE",
+      "label": "LFC=-0.54",
+      "log2fc": -0.539,
+      "adj_p": 0.0041156186723989,
+      "contrast": "OSD-193_altered_vs_1g"
+    },
+    {
+      "id": "e0059",
+      "source": "CRA032965",
+      "target": "AT3G53420",
+      "relation": "MEASURED_DE",
+      "label": "Atrichoblast -1.99",
+      "log2fc": -1.991,
+      "adj_p": 9.653745296265349e-238,
+      "anatomy": "Atrichoblast",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0060",
+      "source": "CRA032965",
+      "target": "AT1G09970",
+      "relation": "MEASURED_DE",
+      "label": "Atrichoblast -1.28",
+      "log2fc": -1.282,
+      "adj_p": 2.81238799267894e-13,
+      "anatomy": "Atrichoblast",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0061",
+      "source": "CRA032965",
+      "target": "AT2G36830",
+      "relation": "MEASURED_DE",
+      "label": "LRC -2.06",
+      "log2fc": -2.059,
+      "adj_p": 0.0,
+      "anatomy": "LRC",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0062",
+      "source": "CRA032965",
+      "target": "AT2G37170",
+      "relation": "MEASURED_DE",
+      "label": "Atrichoblast -2.15",
+      "log2fc": -2.146,
+      "adj_p": 1.30971521416545e-234,
+      "anatomy": "Atrichoblast",
+      "contrast": "CRA032965_3D_vs_CK"
+    },
+    {
+      "id": "e0063",
+      "source": "DRA013338",
+      "target": "Os07g0614400",
+      "relation": "MEASURED_DE",
+      "label": "qsor1-NIL genotype",
+      "contrast": "DRA013338_qsor1_NIL"
+    },
+    {
+      "id": "e0064",
+      "source": "Os02g0629200",
+      "target": "AT2G37170",
+      "relation": "IS_ORTHOLOG_OF_MGtG",
+      "label": "82% id",
+      "orthology_source": "Ensembl Plants Release 59 Compara 112",
+      "sequence_identity": 81.6,
+      "ortholog_type": "ortholog_many2many"
+    },
+    {
+      "id": "e0065",
+      "source": "DRA013338",
+      "target": "Os02g0629200",
+      "relation": "MEASURED_DE",
+      "label": "DRA013338 0h-3h",
+      "contrast": "DRA013338_pooled_SMG"
+    },
+    {
+      "id": "e0066",
+      "source": "Os01g0856500",
+      "target": "AT2G38120",
+      "relation": "IS_ORTHOLOG_OF_MGtG",
+      "label": "80% id",
+      "orthology_source": "Ensembl Plants Release 59 Compara 112",
+      "sequence_identity": 80.08,
+      "ortholog_type": "ortholog_many2many"
+    },
+    {
+      "id": "e0067",
+      "source": "DRA013338",
+      "target": "Os01g0856500",
+      "relation": "MEASURED_DE",
+      "label": "DRA013338 0h-3h",
+      "contrast": "DRA013338_pooled_SMG"
+    },
+    {
+      "id": "e0068",
+      "source": "Os03g0146100",
+      "target": "AT2G36830",
+      "relation": "IS_ORTHOLOG_OF_MGtG",
+      "label": "79% id",
+      "orthology_source": "Ensembl Plants Release 59 Compara 112",
+      "sequence_identity": 79.2,
+      "ortholog_type": "ortholog_one2many"
+    },
+    {
+      "id": "e0069",
+      "source": "DRA013338",
+      "target": "Os03g0146100",
+      "relation": "MEASURED_DE",
+      "label": "DRA013338 0h-3h",
+      "contrast": "DRA013338_pooled_SMG"
+    },
+    {
+      "id": "e0070",
+      "source": "Os03g0285700",
+      "target": "AT1G07890",
+      "relation": "IS_ORTHOLOG_OF_MGtG",
+      "label": "78% id",
+      "orthology_source": "Ensembl Plants Release 59 Compara 112",
+      "sequence_identity": 78.0,
+      "ortholog_type": "ortholog_one2one"
+    },
+    {
+      "id": "e0071",
+      "source": "DRA013338",
+      "target": "Os03g0285700",
+      "relation": "MEASURED_DE",
+      "label": "DRA013338 0h-3h",
+      "contrast": "DRA013338_pooled_SMG"
+    },
+    {
+      "id": "e0072",
+      "source": "Os09g0491772",
+      "target": "AT4G37910",
+      "relation": "IS_ORTHOLOG_OF_MGtG",
+      "label": "76% id",
+      "orthology_source": "Ensembl Plants Release 59 Compara 112",
+      "sequence_identity": 76.32,
+      "ortholog_type": "ortholog_one2one"
+    },
+    {
+      "id": "e0073",
+      "source": "DRA013338",
+      "target": "Os09g0491772",
+      "relation": "MEASURED_DE",
+      "label": "DRA013338 0h-3h",
+      "contrast": "DRA013338_pooled_SMG"
+    },
+    {
+      "id": "e0074",
+      "source": "Os12g0632000",
+      "target": "AT2G21660",
+      "relation": "IS_ORTHOLOG_OF_MGtG",
+      "label": "70% id",
+      "orthology_source": "Ensembl Plants Release 59 Compara 112",
+      "sequence_identity": 70.37,
+      "ortholog_type": "ortholog_many2many"
+    },
+    {
+      "id": "e0075",
+      "source": "DRA013338",
+      "target": "Os12g0632000",
+      "relation": "MEASURED_DE",
+      "label": "DRA013338 0h-3h",
+      "contrast": "DRA013338_pooled_SMG"
+    },
+    {
+      "id": "e0076",
+      "source": "Os06g0660200",
+      "target": "AT5G57090",
+      "relation": "IS_ORTHOLOG_OF_MGtG",
+      "label": "66% id",
+      "orthology_source": "Ensembl Plants Release 59 Compara 112",
+      "sequence_identity": 66.03,
+      "ortholog_type": "ortholog_one2one"
+    },
+    {
+      "id": "e0077",
+      "source": "DRA013338",
+      "target": "Os06g0660200",
+      "relation": "MEASURED_DE",
+      "label": "DRA013338 0h-3h",
+      "contrast": "DRA013338_pooled_SMG"
+    },
+    {
+      "id": "e0078",
+      "source": "Os01g0643300",
+      "target": "AT1G70940",
+      "relation": "IS_ORTHOLOG_OF_MGtG",
+      "label": "66% id",
+      "orthology_source": "Ensembl Plants Release 59 Compara 112",
+      "sequence_identity": 65.86,
+      "ortholog_type": "ortholog_many2many"
+    },
+    {
+      "id": "e0079",
+      "source": "DRA013338",
+      "target": "Os01g0643300",
+      "relation": "MEASURED_DE",
+      "label": "DRA013338 0h-3h",
+      "contrast": "DRA013338_pooled_SMG"
+    },
+    {
+      "id": "e0080",
+      "source": "Os10g0465700",
+      "target": "AT3G23920",
+      "relation": "IS_ORTHOLOG_OF_MGtG",
+      "label": "65% id",
+      "orthology_source": "Ensembl Plants Release 59 Compara 112",
+      "sequence_identity": 65.23,
+      "ortholog_type": "ortholog_one2many"
+    },
+    {
+      "id": "e0081",
+      "source": "DRA013338",
+      "target": "Os10g0465700",
+      "relation": "MEASURED_DE",
+      "label": "DRA013338 0h-3h",
+      "contrast": "DRA013338_pooled_SMG"
+    },
+    {
+      "id": "e0082",
+      "source": "Os01g0769700",
+      "target": "AT3G51550",
+      "relation": "IS_ORTHOLOG_OF_MGtG",
+      "label": "64% id",
+      "orthology_source": "Ensembl Plants Release 59 Compara 112",
+      "sequence_identity": 64.06,
+      "ortholog_type": "ortholog_one2many"
+    },
+    {
+      "id": "e0083",
+      "source": "DRA013338",
+      "target": "Os01g0769700",
+      "relation": "MEASURED_DE",
+      "label": "DRA013338 0h-3h",
+      "contrast": "DRA013338_pooled_SMG"
+    },
+    {
+      "id": "e0084",
+      "source": "Os05g0586200",
+      "target": "AT2G46370",
+      "relation": "IS_ORTHOLOG_OF_MGtG",
+      "label": "61% id",
+      "orthology_source": "Ensembl Plants Release 59 Compara 112",
+      "sequence_identity": 61.1,
+      "ortholog_type": "ortholog_one2many"
+    },
+    {
+      "id": "e0085",
+      "source": "DRA013338",
+      "target": "Os05g0586200",
+      "relation": "MEASURED_DE",
+      "label": "DRA013338 0h-3h",
+      "contrast": "DRA013338_pooled_SMG"
+    },
+    {
+      "id": "e0086",
+      "source": "Os07g0480800",
+      "target": "AT3G44990",
+      "relation": "IS_ORTHOLOG_OF_MGtG",
+      "label": "57% id",
+      "orthology_source": "Ensembl Plants Release 59 Compara 112",
+      "sequence_identity": 57.48,
+      "ortholog_type": "ortholog_many2many"
+    },
+    {
+      "id": "e0087",
+      "source": "DRA013338",
+      "target": "Os07g0480800",
+      "relation": "MEASURED_DE",
+      "label": "DRA013338 0h-3h",
+      "contrast": "DRA013338_pooled_SMG"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>SPOKE-Plant-GeneLab Knowledge Graph Explorer | RPM_omics</title>
+  <script src="https://unpkg.com/cytoscape@3.30.4/dist/cytoscape.min.js"></script>
+  <style>
+    :root {
+      --bg: #f8fafc; --surface: #ffffff; --text: #0f172a; --muted: #475569; --border: #cbd5e1;
+      --accent: #165e6d; --crimson: #991b1b; color-scheme: light dark;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0d1117; --surface: #161b22; --text: #e6edf3; --muted: #9ba7b4; --border: #30363d; --accent: #58c1d1; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); }
+    .topbar { background: #0f172a; color: #f8fafc; border-bottom: 3px solid #991b1b; padding: 0.7rem 1.25rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; }
+    .topbar a { color: #e2e8f0; text-decoration: none; font-size: 0.85rem; font-weight: 600; padding: 0.32rem 0.7rem; border-radius: 6px; border: 1px solid #475569; }
+    .topbar a.primary { background: #991b1b; border-color: #991b1b; color: #fff; }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem; padding: 0.75rem 1.25rem; background: var(--surface); border-bottom: 1px solid var(--border); }
+    .pill { padding: 0.3rem 0.7rem; border-radius: 999px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-size: 0.8rem; font-weight: 600; cursor: pointer; }
+    .pill[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: #fff; }
+    select, input[type="search"] { padding: 0.34rem 0.6rem; border-radius: 6px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-size: 0.84rem; }
+    .workspace { display: grid; grid-template-columns: minmax(0, 1fr) 330px; height: calc(100vh - 118px); min-height: 520px; }
+    @media (max-width: 900px) { .workspace { grid-template-columns: 1fr; height: auto; } #cy { height: 62vh; } }
+    #cy { width: 100%; height: 100%; background: var(--bg); }
+    .inspector { background: var(--surface); border-left: 1px solid var(--border); padding: 1rem 1.1rem; overflow-y: auto; font-size: 0.86rem; line-height: 1.55; }
+    .inspector h2 { margin: 0 0 0.5rem; font-size: 1.02rem; }
+    .badge { display: inline-block; padding: 0.12rem 0.5rem; border-radius: 999px; font-size: 0.74rem; font-weight: 700; color: #fff; margin-bottom: 0.5rem; }
+    .kv { margin: 0.35rem 0; }
+    .kv strong { color: var(--text); }
+    .legend-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <strong>SPOKE-Plant-GeneLab Knowledge Graph</strong>
+      <span style="color:#94a3b8;font-size:0.84rem;margin-left:0.5rem;">Plant_OSDR_Model_Context_Protocol_-MCP- Schema</span>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+      <a href="index.html">&larr; Showcase</a>
+      <a href="manuscript.html">Article View</a>
+      <a href="sankey.html">Interactive Sankey</a>
+      <a href="metro_map.html">nf-metro Map</a>
+      <a class="primary" href="data/spoke_kg.json" download="rpm_omics_spoke_knowledge_graph.json">Download SPOKE JSON</a>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div style="display:flex;flex-wrap:wrap;gap:0.35rem;" id="layer-pills">
+      <button class="pill" data-layer="Study" aria-pressed="true"><span class="legend-dot" style="background:#0072B2;"></span>Study</button>
+      <button class="pill" data-layer="Anatomy" aria-pressed="true"><span class="legend-dot" style="background:#009E73;"></span>Anatomy</button>
+      <button class="pill" data-layer="Factor" aria-pressed="true"><span class="legend-dot" style="background:#E69F00;"></span>Factor</button>
+      <button class="pill" data-layer="Gene" aria-pressed="true"><span class="legend-dot" style="background:#D55E00;"></span>Gene (TAIR10)</button>
+      <button class="pill" data-layer="MGene" aria-pressed="true"><span class="legend-dot" style="background:#CC79A7;"></span>MGene (Rice)</button>
+    </div>
+    <label style="font-size:0.82rem;color:var(--muted);">Layout:
+      <select id="layout-select">
+        <option value="cose" selected>Force-Directed (COSE)</option>
+        <option value="breadthfirst">Layered Hierarchy</option>
+        <option value="concentric">Concentric (by Degree)</option>
+        <option value="circle">Circle</option>
+      </select>
+    </label>
+    <input id="kg-search" type="search" placeholder="Search node (e.g., PIN2, OSD-120, qSOR1)...">
+    <button id="fit-btn" class="pill" type="button">Reset Zoom</button>
+  </div>
+
+  <div class="workspace">
+    <div id="cy" role="application" aria-label="Interactive SPOKE-Plant-GeneLab Knowledge Graph"></div>
+    <aside class="inspector" id="inspector">
+      <h2>Graph Inspector</h2>
+      <p style="color:var(--muted);">Click any node or edge to inspect its ontology CURIE (<code>OSDR:*</code>, <code>PO:*</code>, <code>PECO:*</code>, <code>TAIR:*</code>, <code>RAPDB:*</code>), empirical differential expression, or Ensembl Compara 112 orthology identity.</p>
+      <p style="color:var(--muted);font-size:0.82rem;">The downloadable JSON conforms natively to <a href="https://github.com/dr-richard-barker/Plant_OSDR_Model_Context_Protocol_-MCP-" target="_blank" rel="noopener" style="color:var(--accent);">Plant_OSDR_Model_Context_Protocol_-MCP-</a> and can be imported directly into the SPOKE-Plant-GeneLab Explorer.</p>
+      <div id="stats-box"></div>
+    </aside>
+  </div>
+
+  <script>
+    const LAYER_COLORS = { Study: "#0072B2", Anatomy: "#009E73", Factor: "#E69F00", Gene: "#D55E00", MGene: "#CC79A7" };
+    const REL_COLORS = { PERFORMED_ON_SpA: "#009E73", EXPOSED_TO_SeF: "#E69F00", MEASURED_DE: "#64748b", IS_ORTHOLOG_OF_MGtG: "#CC79A7" };
+
+    fetch("data/spoke_kg.json").then(r => r.json()).then(kg => {
+      const elements = [];
+      kg.nodes.forEach(n => elements.push({ data: { ...n, color: LAYER_COLORS[n.layer] || "#64748b" } }));
+      kg.edges.forEach(e => elements.push({ data: { ...e, color: REL_COLORS[e.relation] || "#94a3b8" } }));
+
+      document.getElementById("stats-box").innerHTML =
+        `<div class="kv"><strong>Nodes:</strong> ${kg.nodes.length} &nbsp;|&nbsp; <strong>Edges:</strong> ${kg.edges.length}</div>` +
+        `<div class="kv"><strong>Source:</strong> ${kg.source}</div>`;
+
+      const cy = cytoscape({
+        container: document.getElementById("cy"),
+        elements,
+        style: [
+          {
+            selector: "node",
+            style: {
+              "background-color": "data(color)",
+              "label": "data(label)",
+              "font-size": 10,
+              "font-weight": 600,
+              "color": "#0f172a",
+              "text-valign": "bottom",
+              "text-margin-y": 4,
+              "text-background-color": "#ffffff",
+              "text-background-opacity": 0.82,
+              "text-background-padding": 2,
+              "width": "mapData(degree, 1, 15, 18, 42)",
+              "height": "mapData(degree, 1, 15, 18, 42)",
+              "border-width": 1.5,
+              "border-color": "#1e293b"
+            }
+          },
+          {
+            selector: "edge",
+            style: {
+              "width": 1.4,
+              "line-color": "data(color)",
+              "target-arrow-color": "data(color)",
+              "target-arrow-shape": "triangle",
+              "curve-style": "bezier",
+              "opacity": 0.65
+            }
+          },
+          { selector: ":selected", style: { "border-width": 3.5, "border-color": "#991b1b", "line-color": "#991b1b", "opacity": 1 } },
+          { selector: ".dimmed", style: { "opacity": 0.12 } }
+        ],
+        layout: { name: "cose", animate: false, nodeRepulsion: 6500, idealEdgeLength: 85 }
+      });
+
+      cy.nodes().forEach(n => n.data("degree", n.degree()));
+
+      const inspector = document.getElementById("inspector");
+      cy.on("tap", "node", evt => {
+        const d = evt.target.data();
+        const links = d.external_url ? `<div class="kv"><a href="${d.external_url}" target="_blank" rel="noopener" style="color:var(--accent);">Open External Record &rarr;</a></div>` : "";
+        inspector.innerHTML =
+          `<span class="badge" style="background:${d.color};">${d.layer}</span>` +
+          `<h2>${d.name || d.label}</h2>` +
+          `<div class="kv"><strong>CURIE:</strong> <code>${d.curie}</code></div>` +
+          (d.organism ? `<div class="kv"><strong>Organism:</strong> <em>${d.organism}</em> (${d.taxon_id || ""})</div>` : "") +
+          (d.ontology ? `<div class="kv"><strong>Ontology:</strong> ${d.ontology}</div>` : "") +
+          (d.hardware ? `<div class="kv"><strong>Hardware:</strong> ${d.hardware}</div>` : "") +
+          (d.assay ? `<div class="kv"><strong>Assay:</strong> ${d.assay}</div>` : "") +
+          `<div class="kv"><strong>Connected Edges:</strong> ${evt.target.degree()}</div>` +
+          (d.description ? `<p style="margin-top:0.65rem;">${d.description}</p>` : "") + links;
+      });
+
+      cy.on("tap", "edge", evt => {
+        const d = evt.target.data();
+        inspector.innerHTML =
+          `<span class="badge" style="background:${d.color};">${d.relation}</span>` +
+          `<h2>${d.source} &rarr; ${d.target}</h2>` +
+          (d.label ? `<div class="kv"><strong>Annotation:</strong> ${d.label}</div>` : "") +
+          (d.log2fc !== undefined ? `<div class="kv"><strong>log<sub>2</sub>FC:</strong> ${d.log2fc}</div>` : "") +
+          (d.adj_p !== undefined ? `<div class="kv"><strong>BH <em>p</em><sub>adj</sub>:</strong> ${Number(d.adj_p).toExponential(2)}</div>` : "") +
+          (d.sequence_identity !== undefined ? `<div class="kv"><strong>Sequence Identity:</strong> ${d.sequence_identity}% (${d.ortholog_type || ""})</div>` : "") +
+          (d.contrast ? `<div class="kv"><strong>Contrast:</strong> <code>${d.contrast}</code></div>` : "");
+      });
+
+      // Layer filters
+      const activeLayers = new Set(Object.keys(LAYER_COLORS));
+      document.querySelectorAll("#layer-pills .pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const ly = btn.dataset.layer;
+          if (activeLayers.has(ly)) { activeLayers.delete(ly); btn.setAttribute("aria-pressed", "false"); }
+          else { activeLayers.add(ly); btn.setAttribute("aria-pressed", "true"); }
+          cy.nodes().forEach(n => n.style("display", activeLayers.has(n.data("layer")) ? "element" : "none"));
+        });
+      });
+
+      // Layout switcher
+      document.getElementById("layout-select").addEventListener("change", e => {
+        const name = e.target.value;
+        const opts = name === "cose" ? { name, animate: true, nodeRepulsion: 6500, idealEdgeLength: 85 }
+          : name === "concentric" ? { name, animate: true, concentric: n => n.degree(), levelWidth: () => 2 }
+          : { name, animate: true };
+        cy.layout(opts).run();
+      });
+
+      // Search
+      document.getElementById("kg-search").addEventListener("input", e => {
+        const q = e.target.value.trim().toLowerCase();
+        cy.elements().removeClass("dimmed");
+        if (!q) return;
+        const matched = cy.nodes().filter(n =>
+          (n.data("label") || "").toLowerCase().includes(q) ||
+          (n.data("name") || "").toLowerCase().includes(q) ||
+          (n.data("curie") || "").toLowerCase().includes(q)
+        );
+        if (matched.length > 0) {
+          cy.elements().addClass("dimmed");
+          matched.closedNeighborhood().removeClass("dimmed");
+        }
+      });
+
+      document.getElementById("fit-btn").addEventListener("click", () => cy.fit(40));
+    });
+  </script>
+</body>
+</html>
