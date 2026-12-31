@@ -28,4 +28,24 @@ for (f in harm_files) {
   stopifnot(!any(duplicated(df$ath_gene_id)))
 }
 
+# Verify ggPlantmap spatial enrichment outputs
+sp_gene <- file.path(integ_dir, "results", "spatial_ggplantmap", "spatial_gene_clusters_stats.tsv")
+sp_path <- file.path(integ_dir, "results", "spatial_ggplantmap", "spatial_pathway_clusters_stats.tsv")
+if (file.exists(sp_gene) && file.exists(sp_path)) {
+  sg <- read.delim(sp_gene, sep = "\t", stringsAsFactors = FALSE)
+  sp <- read.delim(sp_path, sep = "\t", stringsAsFactors = FALSE)
+  stopifnot(nrow(sg) >= 90, all(c("cluster", "cell_type", "delta", "wilcox_padj", "fisher_or") %in% colnames(sg)))
+  stopifnot(nrow(sp) >= 50, all(c("cluster", "cell_type", "delta", "wilcox_padj") %in% colnames(sp)))
+}
+
+# Verify CellChat_4_plants outputs
+cc_glob <- file.path(integ_dir, "results", "cellchat_4_plants", "cellchat_global_summary.tsv")
+cc_flow <- file.path(integ_dir, "results", "cellchat_4_plants", "cellchat_pathway_flow.tsv")
+if (file.exists(cc_glob) && file.exists(cc_flow)) {
+  cg <- read.delim(cc_glob, sep = "\t", stringsAsFactors = FALSE)
+  cf <- read.delim(cc_flow, sep = "\t", stringsAsFactors = FALSE)
+  stopifnot(nrow(cg) == 2, all(cg$total_interactions > 0))
+  stopifnot(nrow(cf) >= 10, all(c("pathway_name", "flow_ck", "flow_3d", "wilcox_padj") %in% colnames(cf)))
+}
+
 message("[Tests] All automated integration checks passed.")

@@ -68,3 +68,6 @@ latex_npj_microgravity/*.out
 latex_npj_microgravity/*.toc
 latex_npj_microgravity/*.fdb_latexmk
 latex_npj_microgravity/*.fls
+
+# Large cached CellChat RDS objects (>100 MB)
+integration/results/cellchat_4_plants/*.rds

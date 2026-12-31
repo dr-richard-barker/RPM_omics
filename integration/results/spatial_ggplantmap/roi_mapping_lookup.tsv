@@ -1,0 +1,21 @@
+ROI.name	cell_type	short_label	map_name
+Meristem.QC	QC	QC	ggPm.At.roottip.longitudinal
+Columella.Columella	Columella	Col	ggPm.At.roottip.longitudinal
+Meristem.Columella Initial	Columella		ggPm.At.roottip.longitudinal
+Lateral Root Cap.Lateral Root Cap	LRC	LRC	ggPm.At.roottip.longitudinal
+Epidermis.Epidermis	Epidermis_Pooled	Epi	ggPm.At.roottip.longitudinal
+Meristem.Epidermis Initial	Epidermis_Pooled		ggPm.At.roottip.longitudinal
+Cortex.Cortex	Cortex	Cor	ggPm.At.roottip.longitudinal
+Endodermis.Endodermis	Endodermis	End	ggPm.At.roottip.longitudinal
+Stele.Pericycle	Pericycle	Per	ggPm.At.roottip.longitudinal
+Stele.Vascular Tissue	Vascular	Vas	ggPm.At.roottip.longitudinal
+Meristem.Stele Initial	Vascular		ggPm.At.roottip.longitudinal
+Meristem.Cortex-Endodermis Initial	NA		ggPm.At.roottip.longitudinal
+Atrichoblast	Atrichoblast	Atr	ggPm.At.rootmatur.crosssection
+Trichoblast	Trichoblast	Tri	ggPm.At.rootmatur.crosssection
+Cortex	Cortex	Cor	ggPm.At.rootmatur.crosssection
+Endodermis	Endodermis	End	ggPm.At.rootmatur.crosssection
+Pericycle	Pericycle	Per	ggPm.At.rootmatur.crosssection
+Phloem	Vascular	Vas	ggPm.At.rootmatur.crosssection
+Xylem	Vascular		ggPm.At.rootmatur.crosssection
+Procambium	Vascular		ggPm.At.rootmatur.crosssection

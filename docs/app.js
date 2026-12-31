@@ -93,6 +93,21 @@ const FIGURES = [
     src: "assets/fig17_gene_venn_2way_montage.png",
     title: "Figure 17. Two-Way Area-Proportional Gene Venn Montage (Arabidopsis Roots)",
     caption: "Full TAIR10 genome DEGs: (a) Ground RPM vs. ISS Induced (943 shared, 49.8% of ISS, J=0.151); (b) Repressed (748 shared, J=0.160); (c) 3D Clinostat RNA vs. Ribo-seq (705 shared, 80.1% of Ribo, 84.8% of RNA buffered); (d) Bulk vs. scRNA-seq (1,504 shared, J=0.190)."
+  },
+  {
+    src: "assets/fig18_ggplantmap_gene_clusters.png",
+    title: "Figure 18. Spatial Root-Tip Mapping of Gene-Venn Clusters (ggPlantmap)",
+    caption: "Paired longitudinal root-tip and maturation cross-section vector maps (CRA032965 AddModuleScore Delta, Wilcoxon BH FDR, Fisher OR): 3-Way Conserved Up genes activate specifically in QC (+0.138, OR=8.63), Atrichoblasts (+0.131, OR=13.51), and LRC (+0.096), whereas Trichoblasts diverge and ISS-only clusters stay flat."
+  },
+  {
+    src: "assets/fig19_ggplantmap_pathway_clusters.png",
+    title: "Figure 19. Spatial Root-Tip & Whole-Seedling Mapping of Pathway-Venn Clusters (ggPlantmap)",
+    caption: "Ribosome/rRNA biogenesis activates in QC/LRC/Atrichoblasts while turning negative in Trichoblasts; ISS-only oxidative/immune pathways are repressed across all ground clinostat cell types; OSD-565 Hypoxia Response reverses polarity between Root (LFC=-0.10***) and Leaf/Cotyledon (+0.16***)."
+  },
+  {
+    src: "assets/fig20_cellchat_root_communication.png",
+    title: "Figure 20. Comparative Root-Tip Cell-Cell Communication (CellChat_4_plants)",
+    caption: "CellChat v2 across 973 TAIR10 Arabidopsis L-R pairs (17 pathways): 3D clinorotation surges total interactions +52.0% (1,724 -> 2,621) and weight +21.8% (0.252 -> 0.307), driven by a reciprocal LRC <-> Atrichoblast hotspot (5.17x; PIN2-AUX1, YUC9-AUX1, JAR1-JAZ1), with 4.28x AUXIN_Transport, 23.8x BR_Signaling, de novo ROS_eATP, and suppressed PIP_Immune/RALF."
   }
 ];
 
