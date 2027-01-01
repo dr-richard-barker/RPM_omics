@@ -71,3 +71,6 @@ latex_npj_microgravity/*.fls
 
 # Large cached CellChat RDS objects (>100 MB)
 integration/results/cellchat_4_plants/*.rds
+
+# Office temp lock files
+~$*
