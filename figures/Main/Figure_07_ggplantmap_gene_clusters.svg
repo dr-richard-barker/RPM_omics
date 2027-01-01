@@ -555,7 +555,7 @@
 <g clip-path='url(#cpNS40OHwzODEuMjZ8MzYuNjZ8MjczLjkw)'>
 </g>
 <g clip-path='url(#cpMC4wMHw5NzIuMDB8MC4wMHw4MjAuODA=)'>
-<text x='10.96' y='48.80' style='font-size: 9.30px; font-weight: bold; font-family: "Arial";' textLength='138.34px' lengthAdjust='spacingAndGlyphs'>a  3-Way Conserved Up (n=189)</text>
+<text x='10.96' y='48.80' style='font-size: 9.30px; font-weight: bold; font-family: "Arial";' textLength='138.34px' lengthAdjust='spacingAndGlyphs'>a  3-Way Conserved Up (n=194)</text>
 </g>
 <g clip-path='url(#cpNS40OHwzODEuMjZ8MzYuNjZ8MjczLjkw)'>
 </g>
@@ -1058,7 +1058,7 @@
 <g clip-path='url(#cpMzgxLjI2fDY3My44OXwzNi42NnwyNzMuOTA=)'>
 </g>
 <g clip-path='url(#cpMC4wMHw5NzIuMDB8MC4wMHw4MjAuODA=)'>
-<text x='386.74' y='48.80' style='font-size: 9.30px; font-weight: bold; font-family: "Arial";' textLength='151.75px' lengthAdjust='spacingAndGlyphs'>b  3-Way Conserved Down (n=150)</text>
+<text x='386.74' y='48.80' style='font-size: 9.30px; font-weight: bold; font-family: "Arial";' textLength='151.75px' lengthAdjust='spacingAndGlyphs'>b  3-Way Conserved Down (n=160)</text>
 </g>
 <g clip-path='url(#cpMzgxLjI2fDY3My44OXwzNi42NnwyNzMuOTA=)'>
 </g>
@@ -1561,7 +1561,7 @@
 <g clip-path='url(#cpNjczLjg5fDk2Ni41MnwzNi42NnwyNzMuOTA=)'>
 </g>
 <g clip-path='url(#cpMC4wMHw5NzIuMDB8MC4wMHw4MjAuODA=)'>
-<text x='679.37' y='48.80' style='font-size: 9.30px; font-weight: bold; font-family: "Arial";' textLength='99.41px' lengthAdjust='spacingAndGlyphs'>c  ISS-Only Up (n=326)</text>
+<text x='679.37' y='48.80' style='font-size: 9.30px; font-weight: bold; font-family: "Arial";' textLength='98.89px' lengthAdjust='spacingAndGlyphs'>c  ISS-Only Up (n=311)</text>
 </g>
 <g clip-path='url(#cpNjczLjg5fDk2Ni41MnwzNi42NnwyNzMuOTA=)'>
 </g>
@@ -2107,7 +2107,7 @@
 <g clip-path='url(#cpNS40OHwzODEuMjZ8MjczLjkwfDUxMS4xNA==)'>
 </g>
 <g clip-path='url(#cpMC4wMHw5NzIuMDB8MC4wMHw4MjAuODA=)'>
-<text x='10.96' y='286.03' style='font-size: 9.30px; font-weight: bold; font-family: "Arial";' textLength='112.81px' lengthAdjust='spacingAndGlyphs'>d  ISS-Only Down (n=729)</text>
+<text x='10.96' y='286.03' style='font-size: 9.30px; font-weight: bold; font-family: "Arial";' textLength='112.81px' lengthAdjust='spacingAndGlyphs'>d  ISS-Only Down (n=705)</text>
 </g>
 <g clip-path='url(#cpNS40OHwzODEuMjZ8MjczLjkwfDUxMS4xNA==)'>
 </g>
@@ -2610,7 +2610,7 @@
 <g clip-path='url(#cpMzgxLjI2fDY3My44OXwyNzMuOTB8NTExLjE0)'>
 </g>
 <g clip-path='url(#cpMC4wMHw5NzIuMDB8MC4wMHw4MjAuODA=)'>
-<text x='386.74' y='286.03' style='font-size: 9.30px; font-weight: bold; font-family: "Arial";' textLength='148.97px' lengthAdjust='spacingAndGlyphs'>e  Ground RPM-Only Up (n=1,793)</text>
+<text x='386.74' y='286.03' style='font-size: 9.30px; font-weight: bold; font-family: "Arial";' textLength='148.97px' lengthAdjust='spacingAndGlyphs'>e  Ground RPM-Only Up (n=1,891)</text>
 </g>
 <g clip-path='url(#cpMzgxLjI2fDY3My44OXwyNzMuOTB8NTExLjE0)'>
 </g>
@@ -3113,7 +3113,7 @@
 <g clip-path='url(#cpNjczLjg5fDk2Ni41MnwyNzMuOTB8NTExLjE0)'>
 </g>
 <g clip-path='url(#cpMC4wMHw5NzIuMDB8MC4wMHw4MjAuODA=)'>
-<text x='679.37' y='286.03' style='font-size: 9.30px; font-weight: bold; font-family: "Arial";' textLength='159.55px' lengthAdjust='spacingAndGlyphs'>f  Ground+ISS Shared Down (n=318)</text>
+<text x='679.37' y='286.03' style='font-size: 9.30px; font-weight: bold; font-family: "Arial";' textLength='159.55px' lengthAdjust='spacingAndGlyphs'>f  Ground+ISS Shared Down (n=342)</text>
 </g>
 <g clip-path='url(#cpNjczLjg5fDk2Ni41MnwyNzMuOTB8NTExLjE0)'>
 </g>

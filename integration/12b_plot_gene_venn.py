@@ -141,33 +141,33 @@ def plot_2way_gene_montage(data_dir: pathlib.Path, out_dir: pathlib.Path) -> Non
             "a", axes[0, 0], (C_GROUND, C_ORBITAL),
             "Ground RPM/Clinostat vs. Orbital Flight (Induced DEGs)",
             ("Ground RPM/Clinostat\n(Arabidopsis roots)", "Orbital Spaceflight\n(ISS roots)"),
-            "Shared (49.8% of ISS): SAP1, GAT, TPS22, LEA7, ATWRKY40\n"
-            "Ground-only (4,338): ATLOX3, ATLOX4, AtAUX1, TEB, FRK4\n"
-            "ISS-only (952): PRX35, RECA3, EBF2, ANAC059",
+            "Shared (51.4% of ISS): SAP1, TPS22, LEA7, ATWRKY40\n"
+            "Ground-only (4,650): ATLOX3, ATLOX4, AtAUX1, TEB, FRK4\n"
+            "ISS-only (921): PRX35, RECA3, EBF2, ANAC059",
         ),
         (
             "b", axes[0, 1], (C_GROUND, C_ORBITAL),
             "Ground RPM/Clinostat vs. Orbital Flight (Repressed DEGs)",
             ("Ground RPM/Clinostat\n(Arabidopsis roots)", "Orbital Spaceflight\n(ISS roots)"),
-            "Shared (31.1% of ISS): APX1, ATEXP7, AtCOR47, EXT15, PER7\n"
-            "Ground-only (2,274): SNIPER1, HSP26.5, HSP17.4B, ATHSP101\n"
-            "ISS-only (1,654): AtAUX1, ASPG1, ATRHM1, ROC1",
+            "Shared (33.5% of ISS): APX1, ATEXP7, AtCOR47, EXT15, PER7\n"
+            "Ground-only (2,641): SNIPER1, HSP26.5, HSP17.4B, ATHSP101\n"
+            "ISS-only (1,598): AtAUX1, ASPG1, ATRHM1, ROC1",
         ),
         (
             "c", axes[1, 0], (C_GROUND, C_RIBO),
-            "3D Clinostat RNA-seq vs. Ribo-seq (Buffering)",
+            "3D Clinostat RNA-seq vs. Ribo-seq (STAR+DESeq2 Buffering)",
             ("CRA028515\nRNA-seq", "CRA028542\nRibo-seq"),
-            "Shared (80.1% of Ribo DEGs): ATLOX3, ATLOX4, JAZ2, ATWRKY40, JAS1\n"
-            "RNA-only (84.8% buffered): CCA1, RVE1, XTH31, ion-homeostasis loci\n"
-            "Ribo-only (175 translation-exclusive): lipid modification & catabolism",
+            "Shared (76.4% of Ribo DEGs): ATLOX3, ATLOX4, JAZ2, ATWRKY40, JAS1\n"
+            "RNA-only (86.6% buffered): CCA1, RVE1, XTH31, SAMDC2\n"
+            "Ribo-only (228 translation-exclusive): lipid modification & catabolism",
         ),
         (
             "d", axes[1, 1], (C_GROUND, C_SCRNA),
             "Intact Bulk Clinostat vs. Protoplasted scRNA-seq (CRA032965)",
             ("Intact Bulk Clinostat\n(CRA028515 + OSD-565)", "Protoplasted scRNA-seq\n(CRA032965)"),
-            "Shared (1,504 DEGs, J = 0.190): SAP1, AthCYSTM1, MT1C, ATEXP7\n"
-            "Bulk-only (3,350): intact JA/lipoxygenase & metabolic transcripts\n"
-            "scRNA-only (3,053): cell-type-specific & protoplasting-shifted loci",
+            "Shared (1,634 DEGs, J = 0.189): SAP1, MT1C, ATEXP7\n"
+            "Bulk-only (4,069): intact JA/lipoxygenase & metabolic transcripts\n"
+            "scRNA-only (2,923): cell-type-specific & protoplasting-shifted loci",
         ),
     ]
 
@@ -191,6 +191,9 @@ def plot_2way_gene_montage(data_dir: pathlib.Path, out_dir: pathlib.Path) -> Non
                 lbl.set_fontsize(8.8)
                 lbl.set_fontweight("bold")
                 lbl.set_color(C_DARK)
+        if pid == "c" and v.set_labels[1] is not None:
+            px, py = v.set_labels[1].get_position()
+            v.set_labels[1].set_position((px + 0.14, py - 0.10))
         for lbl in v.subset_labels:
             if lbl is not None:
                 lbl.set_fontsize(9.6)

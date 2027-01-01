@@ -34,6 +34,8 @@ FIG_PATH_MAP = {
     "figures/fig_systems_synthesis_montage.png": "assets/fig22_systems_synthesis_montage.png",
     "figures/fig_tissue_go_kegg_rpm_vs_iss.png": "assets/fig14_tissue_go_kegg_rpm_vs_iss.png",
     "figures/fig_wgcna_pca_systems_overview.png": "assets/fig15_wgcna_pca_systems_overview.png",
+    "figures/fig_unified_3way_venns.png": "assets/fig05_unified_3way_venns.png",
+    "figures/fig_scrna_atlas_niche_audit.png": "assets/fig06_scrna_atlas_niche_audit.png",
 }
 
 

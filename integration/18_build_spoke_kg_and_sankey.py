@@ -588,9 +588,9 @@ def draw_spoke_kg(ax, kg: dict) -> None:
 
 
 def build_montage(kg: dict, sankey_payload: dict) -> None:
-    fig = plt.figure(figsize=(16.0, 12.2), dpi=300, facecolor="white")
-    gs = fig.add_gridspec(2, 2, width_ratios=[1.15, 0.95], height_ratios=[1.05, 1.0],
-                          wspace=0.08, hspace=0.14, left=0.02, right=0.98, top=0.91, bottom=0.02)
+    fig = plt.figure(figsize=(16.0, 11.8), dpi=300, facecolor="white")
+    gs = fig.add_gridspec(2, 2, width_ratios=[1.15, 0.95], height_ratios=[1.08, 0.86],
+                          wspace=0.08, hspace=0.14, left=0.015, right=0.985, top=0.885, bottom=0.015)
 
     ax_a = fig.add_subplot(gs[0, 0])
     draw_sankey(ax_a, sankey_payload)

@@ -1,115 +1,80 @@
 const MAIN_FIGURES = [
   {
-    badge: "Main Fig. 1",
-    isMain: true,
-    src: "assets/fig13_npj_synthesis_kinetics_buffering.png",
-    title: "Figure 1. Cross-Species Rice Recovery Kinetics & Translational Buffering",
-    caption: "a, Monotonic Spearman correlation flip of reprocessed rice DRA013338 root tips (4,238 strict 1:1 Ensembl Compara 112 orthologs; pooled, qsor1-NIL, and Sasanishiki) versus Arabidopsis CRA032965 scRNA-seq across 0h (-0.205, p = 6.3e-11), 0.5h (-0.175), 1.5h (+0.076), and 3h (+0.159; qsor1-NIL +0.204, 76.1% same-direction DEGs) post-clinorotation gravistimulation. b, Genome-wide CRA028515 RNA-seq versus matched CRA028542 Ribo-seq (27,628 genes; 3D clinostat vs. 1g) demonstrating >80% translational buffering of circadian/cell-wall mRNA shifts (CCA1, RVE1, XTH31) alongside selective translational amplification (AT2G25735, AT1G50740)."
-  },
-  {
     badge: "Main Fig. 2",
     isMain: true,
-    src: "assets/fig1_atlas_and_markers.png",
-    title: "Figure 2. Integrated Arabidopsis Root-Tip Single-Cell Atlas (27,653 Cells)",
-    caption: "Reprocessed CRA032965 Arabidopsis root-tip scRNA-seq (688.3M paired-end reads; native STARsolo v2.7.11b achieving <0.2% deviation from Cell Ranger v7.1.0; Seurat integration across Col_CK 13,696 cells and Col_3D 13,957 cells). Split UMAP embedding resolves nine annotated root lineages (QC, Columella, LRC, Atrichoblast, Trichoblast, Cortex, Endodermis, Pericycle, Vascular) validated by canonical marker gene dotplot specificity."
+    src: "assets/fig15_wgcna_pca_systems_overview.png",
+    title: "Figure 2. Full-Matrix Signed WGCNA Co-Expression Modules & PCA Top-10 Driver Loci",
+    caption: "Act 1 (Global Transcriptome Landscape): a, Signed WGCNA (beta = 12, N = 145 study-harmonized intact Arabidopsis samples, 8,000 variable genes) module-trait correlations across 8 modules (M1-M8; 48-69% within-module variance). b, Eigenvector dimensionality showing 8 WGCNA Module Eigengenes capture 68.0% of total variance alongside 7 Broken-Stick-significant PCs (50% in 3 PCs, 80% in 29 PCs). c-d, Full (N = 145) and Root-only (N = 110) harmonized PCA ordinations. e, Top 10 rotation-loading loci aligned with Full PC1 (AtGAD1 vs. leaf plastids), Full PC2, Root PC2 (TMK1, ACA8, ABCG35), and gravity-axis Root PC6 (R2 = 42.6%: WAV3, AtATR1, PDV1, LHY; Tables S33-S36)."
   },
   {
-    badge: "Main Fig. 3a",
+    badge: "Main Fig. 3",
     isMain: true,
-    src: "assets/fig12_cross_species_module_scores.png",
-    title: "Figure 3a. Conserved 127-Gene Meta-Signature Localization Across Root Cell Types",
-    caption: "Seurat AddModuleScore perturbation shifts (Col_3D minus Col_CK, 100 expression-matched control bins) of the 127 concordant cross-species altered-gravity meta-genes (Stouffer BH FDR < 0.05, 100% sign agreement across >= 2 studies). Activation concentrates in the root-cap and non-hair epidermal niche: QC (+0.110), LRC (+0.080), and Atrichoblast (+0.078), with attenuated or reversed responses in inner stele and Trichoblast lineages."
-  },
-  {
-    badge: "Main Fig. 3b",
-    isMain: true,
-    src: "assets/fig3_hsp17_yuc_protoplasting_audit.png",
-    title: "Figure 3b. Cross-Platform Polarity Audit: HSP17, Hypoxia & Protoplasting",
-    caption: "Resolves the sign inversion between protoplasted CRA032965 scRNA-seq lineages and intact snap-frozen CARA (OSD-120) spaceflight root tips: HSP17 class-I/II small heat-shock chaperones and core hypoxia enzymes (ADH1, PDC1, SUS1) are strongly downregulated (-1.87 to -2.50 log2FC) in 3D-clinostat protoplasts relative to 1g protoplasts, opposite to intact snap-frozen orbital roots, establishing handling/dissociation time as a critical experimental confounder."
+    src: "assets/fig13_npj_synthesis_kinetics_buffering.png",
+    title: "Figure 3. Cross-Species Rice Recovery Kinetics & STAR+DeltaTE Translational Buffering",
+    caption: "Act 2 (Conserved Core & Dynamic Filters): a, Monotonic Spearman correlation flip of reprocessed rice DRA013338 root tips (4,238 strict 1:1 Ensembl Compara 112 orthologs; pooled, qsor1-NIL, and Sasanishiki) versus Arabidopsis CRA032965 scRNA-seq across 0h (-0.205), 0.5h (-0.175), 1.5h (+0.076), and 3h (+0.159; qsor1-NIL +0.204, 76.1% same-direction DEGs) post-clinorotation recovery, benchmarked against ISS OSD-193 (+0.347), CRA028515 (+0.320), OSD-565 root (+0.316), and leaf (-0.044). b, Uniformly reprocessed STAR+DeltaTE RNA-seq vs. Ribo-seq (21,797 loci: 586 buffered, 613 forwarded, 208 exclusive, 95 intensified) highlighting translational buffering of circadian/cell-wall/polyamine meta-genes (CCA1, RVE1, XTH31, SAMDC2)."
   },
   {
     badge: "Main Fig. 4",
     isMain: true,
-    src: "assets/fig_redox_auxin_phenomics.png",
-    title: "Figure 4 (Manuscript Fig. 5). Orbital Redox Divergence, Auxin-Carrier Modeling, and Calibrated Root Phenomics (a–g)",
-    caption: "Unified 7-panel synthesis of orbital redox load, auxin-transport remodeling, and calibrated root phenomics. a, Redox_decoder CVAE (20,869 AGI genes) mean reconstruction error across focal OSDR studies vs. 38-study spaceflight mean (0.274) and 3,453-sample ground baseline (0.131), showing 2.9-fold elevation in CARA (OSD-120, 0.385; p = 2.1e-66). b, Spearman rank alignment with CVAE redox-error weights across 17 bulk and scRNA-seq contexts (top 4 ranks are true orbital flight contrasts, rho = +0.239 to +0.344). c, Canonical ROS-species and scavenging marker heatmap (17 loci; Okabe-Ito scale capped at ±2.5 log2FC) showing the 7.4 log2FC light-gated APX2 polarity reversal (+4.8 CARA Dark vs. -2.6 Light) and columella RBOHF induction (+2.2). d, Cross-platform auxin carrier log2FC (PIN1-4, PIN7, AUX1, LAX2-3) confirming concordant PIN3/PIN7 repression in Columella (pin37 = 0.52; PIN7 -1.63***) and CARA Col-0 Dark (pin37 = 0.59) paired with PIN2/AUX1 induction in LRC/epidermis. e, Virtual Root gravity asymmetry curve across 0g (0%), Moon (10%), Mars (21%), Earth (36%), and hyper-g (41%). f, Calibrated directional phenomics confirming increased root-angle dispersion in orbital microgravity (OSD-121: 51.2 deg vs. 45.3 deg, p < 1e-4; ABRS corroboration). g, CARA RootNav length vs. diameter change across 6 genotype x light regimes (shorter in 6/6, narrower in 4/6), refuting obligate 'short-fat' radial swelling."
+    src: "assets/fig14_tissue_go_kegg_rpm_vs_iss.png",
+    title: "Figure 4. Tissue-Specific GO:BP & KEGG Pathway Enrichment (ISS vs. RPM / Clinostat)",
+    caption: "Act 3a (Tissue-Specific Ontologies): Diverging lollipop (a, GO:BP) and bar-lollipop (b, official Arabidopsis KEGG ath pathways) plots comparing induced (vermilion) and repressed (blue) DEGs across ten tissue contrasts spanning ISS spaceflight (OSD-120 Dark/Light root tip, OSD-193 8d root, OSD-251 seedling) and ground clinostats (CRA028515 RNA, CRA028542 Ribo, OSD-565 root & leaf, rice DRA013338 0h & 3h). Captures root-specific Ribosome (ath03010) induction, the rice 0h->3h ER-processing (ath04141) vs. ribosome-biogenesis (ath03008) flip, ISS photosystem/light repression, and organ-divergent phenylpropanoid (ath00940) remodeling (Tables S30-S31)."
   },
   {
     badge: "Main Fig. 5",
     isMain: true,
-    src: "assets/fig14_pathway_venn_3way.png",
-    title: "Figure 5. Three-Way Area-Proportional GO:BP Pathway Venns (ISS vs. Ground RPM vs. Rice)",
-    caption: "Uniform threshold-free fgseaMultilevel enrichment (1,741 Arabidopsis GO:BP sets, size 15-500, BH padj < 0.05) across Orbital Spaceflight (OSD-193 4d/8d, OSD-120 Light/Dark), Ground RPM/Clinostat Arabidopsis (CRA028515, OSD-565 root, CRA032965), and Rice 3D Clinostat (DRA013338 0h/3h, 4,238 strict 1:1 orthologs). a, Induced pathways: 24/37 rice pathways (64.9%) are conserved across all three regimes (ribosome/rRNA biogenesis), while ISS uniquely induces 191 oxidative/immune pathways and ground clinostats uniquely induce 74 jasmonate/fatty-acid pathways. b, Repressed pathways: ISS uniquely represses 390 DNA-repair, chromatin, and mitotic cell-cycle pathways."
+    src: "assets/fig05_unified_3way_venns.png",
+    title: "Figure 5. Unified Three-Way Pathway & Ortholog-Linked Gene Convergence",
+    caption: "Act 3b (Cross-Regime Conservation Boundaries): Unified 4-panel area-proportional Venns comparing ISS Orbital Spaceflight (vermilion), Ground RPM/Clinostat Arabidopsis roots (blue), and Rice 3D Clinostat (green). a-b, Threshold-free fgseaMultilevel GO:BP pathways (26/40 induced rice pathways conserved 3-way led by ribosome/rRNA biogenesis; 192 induced oxidative/immune and 389 repressed DNA-repair/mitotic pathways ISS-only; 71 jasmonate/fatty-acid pathways ground-only). c-d, Ortholog-linked individual DEGs across the 14,154-gene collapsed Compara 112 universe (194 induced and 160 repressed 3-way orthologs). Pairwise 2-way diagnostic Venns are in Figs. S23-S24."
   },
   {
     badge: "Main Fig. 6",
     isMain: true,
-    src: "assets/fig15_pathway_venn_2way_montage.png",
-    title: "Figure 6. Two-Way Area-Proportional GO:BP Pathway Venn Montage",
-    caption: "Pairwise fgseaMultilevel GO:BP overlaps (BH padj < 0.05) with Jaccard similarity (J): a, Induced pathways in Ground RPM/Clinostats vs. ISS flight (135 shared, 63.7% of ground, J = 0.329); b, Repressed pathways in Ground vs. ISS (129 shared, J = 0.203); c, 3D-clinostat bulk RNA-seq (CRA028515) vs. Ribo-seq (CRA028542: 47 shared, J = 0.490; 26 ion-homeostasis pathways buffered at mRNA; 23 lipid-modification pathways translation-exclusive); d, Intact bulk clinostat roots vs. protoplasted CRA032965 scRNA-seq (62 shared, 67.4% of scRNA, J = 0.144)."
+    src: "assets/fig06_scrna_atlas_niche_audit.png",
+    title: "Figure 6. Integrated Root-Tip Single-Cell Atlas, Niche Localization & Protoplasting Polarity Audit",
+    caption: "Act 4 (Single-Cell Resolution & Artifact Audit): Unified 4-panel vector montage of 27,653 CRA032965 Arabidopsis root-tip cells. a, Split UMAP (1g Control n = 13,696 vs. 3D Clinostat n = 13,957) showing LRC (19.7->32.8%), Atrichoblast (8.3->16.9%), and Columella (3.0->7.6%) expansion vs. 5x Trichoblast loss (19.5->3.8%). b, Canonical 9-lineage marker specificity dotplot. c, Conserved 143-gene meta-signature AddModuleScore shifts peaking in QC (+0.130), LRC (+0.050), and Atrichoblasts (+0.048). d, Cross-platform protoplasting polarity audit contrasting HSP17 and hypoxia inversion in CRA032965 protoplasts against intact snap-frozen CARA/OSD-193 flight roots."
   },
   {
     badge: "Main Fig. 7",
     isMain: true,
-    src: "assets/fig16_gene_venn_3way.png",
-    title: "Figure 7. Three-Way Ortholog-Linked Gene Venns (Rice & Arabidopsis)",
-    caption: "Area-proportional DEG overlaps restricted to the shared 14,154-gene collapsed Ensembl Plants Compara 112 rice-Arabidopsis ortholog universe (BH padj < 0.05; scRNA |log2FC| >= 0.25). a, Induced orthologs: 189 genes conserved across all three regimes (48 strict 1:1 including SAP1, AtPMEI11, EDF3, ATERDJ3B, RPL7A), 441 shared by Arabidopsis flight and ground analogues, and 1,035 shared by ground Arabidopsis and rice. b, Repressed orthologs: 150 genes conserved across all three regimes (20 strict 1:1 including APX1, HRU1, GAMMA-TIP, PIP2;2, HSP70-3)."
+    src: "assets/fig18_ggplantmap_gene_clusters.png",
+    title: "Figure 7. Spatial Root-Tip Mapping of Gene-Venn Clusters (ggPlantmap)",
+    caption: "Act 5a (Spatial Gene Anatomy): Paired Arabidopsis root-tip longitudinal (ggPm.At.roottip.longitudinal) and maturation cross-section (ggPm.At.rootmatur.crosssection) vector maps colored by CRA032965 AddModuleScore Delta (3D Clinostat minus 1g Control; 27,653 cells). a, 3-Way Conserved Up (n = 194) activates specifically in QC (+0.136, OR = 8.29), Atrichoblasts (+0.128, OR = 12.66), and LRC (+0.094, OR = 7.43), while Trichoblasts diverge (-0.009). b-f, 3-Way Down (n = 160), ISS-Only Up (n = 311) & Down (n = 705, flat on clinostats), Ground-Only Up (n = 1,891), and Ground+ISS Shared Down (n = 342). g-h, Perturbation shift + Fisher OR matrix and anatomical ROI key."
   },
   {
     badge: "Main Fig. 8",
     isMain: true,
-    src: "assets/fig17_gene_venn_2way_montage.png",
-    title: "Figure 8. Two-Way Genome-Wide Gene Venn Montage (Arabidopsis Roots)",
-    caption: "Full TAIR10 genome DEG overlaps (BH padj < 0.05): a, Ground RPM/Clinostats vs. ISS Induced DEGs (943 shared, 49.8% of ISS-induced, J = 0.151); b, Repressed DEGs (748 shared, 31.1% of ISS-repressed, J = 0.160); c, 3D-clinostat RNA-seq vs. Ribo-seq (705 shared, 80.1% of Ribo-seq DEGs; 3,934 RNA-only buffered = 84.8% of RNA DEGs); d, Intact bulk clinostats vs. protoplasted scRNA-seq (1,504 shared, J = 0.190)."
+    src: "assets/fig19_ggplantmap_pathway_clusters.png",
+    title: "Figure 8. Spatial Root-Tip & Whole-Seedling Mapping of Pathway-Venn Clusters",
+    caption: "Act 5b (Spatial Pathway & Organ Polarity): a-e, Paired ggPlantmap root-tip maps of CRA032965 AddModuleScore shifts for the five hallmark GO:BP pathway-Venn sectors: Ribosome & rRNA Biogenesis activates in QC/LRC/Atrichoblasts while turning negative in Trichoblasts; ISS-only Oxidative/Immune pathways are uniformly repressed under ground 3D clinorotation; Hypoxia Response is deeply repressed across the root tip. f, h, OSD-565 whole-seedling organ map (ggPm.At.seedling.saltdrought) revealing exact organ polarity reversal for Hypoxia Response (Leaf/Cotyledon mean log2FC = +0.16*** vs. Root -0.10***). g, Pathway x cell-type shift matrix."
   },
   {
     badge: "Main Fig. 9",
     isMain: true,
-    src: "assets/fig18_ggplantmap_gene_clusters.png",
-    title: "Figure 9. Spatial Root-Tip Mapping of Gene-Venn Clusters (ggPlantmap)",
-    caption: "Paired Arabidopsis root-tip longitudinal (ggPm.At.roottip.longitudinal) and maturation cross-section (ggPm.At.rootmatur.crosssection) vector maps colored by CRA032965 AddModuleScore Delta (3D Clinostat minus 1g Control; 27,653 cells; Wilcoxon BH FDR and one-sided Fisher exact DEG over-representation). a, 3-Way Conserved Up (n = 189) activates specifically in QC (+0.138, OR = 8.63), Atrichoblasts (+0.131, OR = 13.51), and LRC (+0.096, OR = 7.87), while Trichoblasts diverge. b-f, 3-Way Down, ISS-Only Up/Down (flat across ground clinostats), Ground-Only Up, and Ground+ISS Shared Down. g-h, Perturbation shift + Fisher OR matrix and unified 10-tissue ROI key."
+    src: "assets/fig20_cellchat_root_communication.png",
+    title: "Figure 9. Comparative Root-Tip Cell-Cell Communication (CellChat_4_plants)",
+    caption: "Act 6a (Whole-Organ Intercellular Coordination): CellChat v2 (dr-richard-barker/CellChat_4_plants) across all 9 root cell types in CRA032965 (973 expressed TAIR10 L-R pairs across 17 plant signaling pathways). a, Global signaling surges +52.0% in interaction count (1,724 -> 2,621) and +21.8% in weight (0.252 -> 0.307). b, Differential 9x9 sender-receiver heatmap isolating an intense reciprocal LRC <-> Atrichoblast hotspot (4.11x-10.74x) alongside weakened Pericycle -> Endodermis coupling. c, Pathway information flow showing gains in AUXIN_Transport (4.28x), BR_Signaling (23.8x), de novo ROS_eATP, and PEP_DAMP (2.79x), and repression of PIP_Immune (-42.6%) and RALF (-11.8%). d, Top 16 differential L-R pairs led by PIN2-AUX1, YUC9/YUC8-AUX1, JAR1-JAZ1, and CLE13-BAM1."
   },
   {
     badge: "Main Fig. 10",
     isMain: true,
-    src: "assets/fig19_ggplantmap_pathway_clusters.png",
-    title: "Figure 10. Spatial Root-Tip & Whole-Seedling Mapping of Pathway-Venn Clusters",
-    caption: "a-e, Paired ggPlantmap root-tip maps of CRA032965 AddModuleScore shifts for the five hallmark GO:BP pathway-Venn sectors: Ribosome & rRNA Biogenesis activates in QC/LRC/Atrichoblasts while turning negative in Trichoblasts; ISS-only Oxidative/Immune pathways are uniformly repressed under ground 3D clinorotation; Hypoxia Response is deeply repressed across the root tip. f, h, OSD-565 whole-seedling organ map (ggPm.At.seedling.saltdrought) revealing exact organ polarity reversal for Hypoxia Response (Leaf/Cotyledon mean log2FC = +0.16*** vs. Root -0.10***). g, Pathway x cell-type shift matrix."
+    src: "assets/fig21_ppa_cellchat_spatial.png",
+    title: "Figure 10. Plant Pathway Atlas Projection of CellChat & Spatial Niches (PPA-01..PPA-17)",
+    caption: "Act 6b (Pathway Node Mechanics): Declarative plantpath projections integrating CellChat_4_plants, CRA032965 scRNA-seq, and OSD-565 organ contrasts. a, Native PPA-17 Root-Tip Intercellular Signaling colored by CellChat log2 flow ratio (YUC/PIN/AUX1 +2.18 to +3.07, PEP_DAMP +1.32, ROS_eATP +0.79 vs. PIP_Immune -0.85, IDA -1.06). b, PPA-12 Transportome epidermal dichotomy (Atrichoblast - Trichoblast: TIP -1.85, PIP -1.51, AHA -1.46, V-ATPase -0.97). c, PPA-16 Plasmodesmata in Atrichoblasts (RALF-FERONIA -0.91 vs. CLV3/CLV1 +0.61, PDCB glucanases +0.39). d, Panoramic 17-map x 7-context spatial-niche and organ matrix."
   },
   {
     badge: "Main Fig. 11",
     isMain: true,
-    src: "assets/fig20_cellchat_root_communication.png",
-    title: "Figure 11. Comparative Root-Tip Cell-Cell Communication (CellChat_4_plants)",
-    caption: "CellChat v2 (dr-richard-barker/CellChat_4_plants) across all 9 root cell types in CRA032965 (1g Control n = 13,696 vs. 3D Clinostat n = 13,957; 973 expressed TAIR10 L-R pairs across 17 plant signaling pathways). a, Global signaling surges +52.0% in interaction count (1,724 -> 2,621) and +21.8% in weight (0.252 -> 0.307). b, Differential 9x9 sender-receiver heatmap isolating an intense reciprocal LRC <-> Atrichoblast hotspot (5.17x-10.74x) alongside weakened Pericycle -> Endodermis coupling. c, Pathway information flow showing significant gains in AUXIN_Transport (4.28x, padj = 1.06e-7), BR_Signaling (23.8x), de novo ROS_eATP, and PEP_DAMP (2.79x), and repression of PIP_Immune (-42.6%) and RALF (-11.8%). d, Top 16 differential L-R pairs led by PIN2-AUX1, YUC9/YUC8-AUX1, JAR1-JAZ1, and CLE13-BAM1."
+    src: "assets/fig_redox_auxin_phenomics.png",
+    title: "Figure 11. Orbital Redox Divergence, Auxin-Carrier Modeling, and Calibrated Root Phenomics (a-g)",
+    caption: "Act 7 (Physical & Orbital Translation): Unified 7-panel synthesis of orbital redox load, columella auxin biophysics, and calibrated root phenomics. a-b, Redox_decoder CVAE (20,869 AGI genes) 2.9-fold error elevation in CARA (OSD-120, 0.385 vs. 0.131; top 4 ranks are true orbital flight contrasts). c, ROS marker heatmap showing the 7.4 log2FC light-gated APX2 polarity reversal (+4.8 CARA Dark vs. -2.6 Light) and columella RBOHF induction (+2.2). d, Cross-platform auxin carrier heatmap confirming concordant PIN3/PIN7 repression in Columella (pin37 = 0.52) and CARA Dark (0.59). e, Virtual Root gravity asymmetry curve (0g 0%, Moon 10%, Mars 21%, Earth 36%). f-g, OSD-121 lost directional guidance (51.2 deg vs. 45.3 deg, p < 1e-4) and CARA RootNav diameter audit (narrower in 4/6 conditions), refuting obligate 'short-fat' radial swelling."
   },
   {
     badge: "Main Fig. 12",
     isMain: true,
-    src: "assets/fig21_ppa_cellchat_spatial.png",
-    title: "Figure 12. Plant Pathway Atlas Projection of CellChat & Spatial Niches (PPA-01..PPA-17)",
-    caption: "Declarative plantpath projections integrating CellChat_4_plants, CRA032965 scRNA-seq, and OSD-565 organ contrasts. a, Native PPA-17 Root-Tip Intercellular Signaling colored by CellChat log2 flow ratio (YUC/PIN/AUX1 +2.18 to +3.07, PEP_DAMP +1.32, ROS_eATP +0.79 vs. PIP_Immune -0.85, IDA -1.06). b, PPA-12 Transportome epidermal dichotomy (Atrichoblast - Trichoblast: TIP -1.85, PIP -1.51, AHA -1.46, V-ATPase -0.97). c, PPA-16 Plasmodesmata in Atrichoblasts (RALF-FERONIA -0.91 vs. CLV3/CLV1 +0.61, PDCB glucanases +0.39). d, Panoramic 17-map x 7-context spatial-niche and organ matrix."
-  },
-  {
-    badge: "Main Fig. 13",
-    isMain: true,
     src: "assets/fig22_systems_synthesis_montage.png",
-    title: "Figure 13. Systems-Level Synthesis Montage (Sankey, SPOKE KG & nf-metro Map)",
-    caption: "a, Quantitative 5-stage Sankey diagram tracing flows from gravity regimes through conserved/buffered filters, ggPlantmap spatial niches, and CellChat/PPA signaling axes to BLSS space agronomy outcomes. b, Five-layer SPOKE-Plant-GeneLab Knowledge Graph (67 nodes, 87 ontology edges conforming to Plant_OSDR_Model_Context_Protocol_-MCP-) uniting Factor (PECO), Study (OSDR/GSA/DDBJ), Anatomy (PO), Arabidopsis Gene (TAIR10), and rice MGene (RAP-DB, including qSOR1). c, Six-line nf-metro transit pipeline map. Interactive web explorers are linked directly above."
-  },
-  {
-    badge: "Main Fig. 14",
-    isMain: true,
-    src: "assets/fig14_tissue_go_kegg_rpm_vs_iss.png",
-    title: "Figure 14. Tissue-Specific GO:BP & KEGG Pathway Enrichment (ISS vs. RPM / Clinostat)",
-    caption: "Diverging lollipop (a, GO:BP) and bar-lollipop (b, official Arabidopsis KEGG ath pathways) plots comparing induced (vermilion) and repressed (blue) DEGs across ten tissue contrasts spanning ISS spaceflight (OSD-120 Dark/Light root tip, OSD-193 8d root, OSD-251 seedling) and ground clinostats (CRA028515 RNA, CRA028542 Ribo, OSD-565 root & leaf, rice DRA013338 0h & 3h). Captures root-specific Ribosome (ath03010) induction, the rice 0h->3h ER-processing (ath04141) vs. ribosome-biogenesis (ath03008) flip, ISS photosystem/light repression, and organ-divergent phenylpropanoid (ath00940) remodeling (Tables S30-S31)."
-  },
-  {
-    badge: "Main Fig. 15",
-    isMain: true,
-    src: "assets/fig15_wgcna_pca_systems_overview.png",
-    title: "Figure 15. Full-Matrix Signed WGCNA Co-Expression Modules & PCA Top-10 Driver Loci",
-    caption: "a, Signed WGCNA (beta = 12, N = 145 study-harmonized intact Arabidopsis samples, 8,000 variable genes) module-trait correlations across 8 modules (M1-M8; 48-69% within-module variance). b, Eigenvector dimensionality showing 8 WGCNA Module Eigengenes capture 68.0% of total variance alongside 7 Broken-Stick-significant PCs (50% in 3 PCs, 80% in 29 PCs). c-d, Full (N = 145) and Root-only (N = 110) harmonized PCA ordinations. e, Top 10 rotation-loading loci aligned with Full PC1 (AtGAD1 vs. leaf plastids), Full PC2, Root PC2 (TMK1, ACA8, ABCG35), and gravity-axis Root PC6 (R2 = 42.6%: WAV3, AtATR1, PDV1, LHY; Tables S33-S36)."
+    title: "Figure 12. Systems-Level Synthesis Montage (Sankey, SPOKE KG & nf-metro Map)",
+    caption: "Act 8 (Grand Systems Climax & BLSS Blueprint): a, Quantitative 5-stage Sankey diagram tracing flows from gravity regimes through conserved/buffered filters, ggPlantmap spatial niches, and CellChat/PPA signaling axes to BLSS space agronomy outcomes. b, Five-layer SPOKE-Plant-GeneLab Knowledge Graph (67 nodes, 87 ontology edges conforming to Plant_OSDR_Model_Context_Protocol_-MCP-) uniting Factor (PECO), Study (OSDR/GSA/DDBJ), Anatomy (PO), Arabidopsis Gene (TAIR10), and rice MGene (RAP-DB, including qSOR1). c, Six-line nf-metro transit pipeline map. Interactive web explorers are linked directly above."
   }
 ];
 
@@ -267,6 +232,20 @@ const SUPP_FIGURES = [
     src: "assets/figS22_wgcna_pca_diagnostics_top10.png",
     title: "Figure S22. WGCNA Soft-Threshold Diagnostics, 9-Cell-Type Projection, & Root PCA Top-10 Loci",
     caption: "a-b, Signed WGCNA soft-threshold scale-free R2 and mean connectivity (beta = 12). c, Spatial projection of WGCNA modules M1-M8 onto all 9 CRA032965 root cell types (M7 cell-cycle/kinesin QC surge +1.79; M5 hypoxia outer-layer LRC/Atrichoblast inversion vs. neutral QC; M8 KAI2/flavonoid cortex induction). d, Per-PC covariate R2 attribution comparing unadjusted vs. study-harmonized N = 145 matrices. e, Expanded Root-only (N = 110) PCA Top-10 driver loci across PC1-PC4 and gravity-axis PC6 (Tables S33-S36)."
+  },
+  {
+    badge: "Figure S23",
+    category: "cross-species",
+    src: "assets/fig15_pathway_venn_2way_montage.png",
+    title: "Figure S23. Two-Way Area-Proportional GO:BP Pathway Venn Diagnostic Montage",
+    caption: "Pairwise fgseaMultilevel GO:BP overlaps (BH padj < 0.05) with Jaccard similarity (J): a, Induced pathways in Ground RPM/Clinostats vs. ISS flight (134 shared, 64.4% of ground, J = 0.329); b, Repressed pathways in Ground vs. ISS (128 shared, J = 0.202); c, 3D-clinostat bulk RNA-seq (CRA028515) vs. Ribo-seq (CRA028542: 46 shared, J = 0.500; 22 buffered at mRNA; 24 translation-exclusive); d, Intact bulk clinostat roots vs. protoplasted CRA032965 scRNA-seq (61 shared, 66.3% of scRNA, J = 0.143)."
+  },
+  {
+    badge: "Figure S24",
+    category: "cross-species",
+    src: "assets/fig17_gene_venn_2way_montage.png",
+    title: "Figure S24. Two-Way Genome-Wide Arabidopsis Gene Venn Diagnostic Montage",
+    caption: "Full TAIR10 genome DEG overlaps (BH padj < 0.05; uniformly reprocessed STAR+DESeq2): a, Ground RPM/Clinostats vs. ISS Induced DEGs (974 shared, 51.4% of ISS-induced, J = 0.149); b, Repressed DEGs (804 shared, 33.5% of ISS-repressed, J = 0.159); c, 3D-clinostat RNA-seq vs. Ribo-seq (737 shared, 76.4% of Ribo-seq DEGs; 4,754 RNA-only buffered = 86.6% of RNA DEGs; 228 Ribo-only); d, Intact bulk clinostats vs. protoplasted scRNA-seq (1,634 shared, J = 0.189)."
   }
 ];
 

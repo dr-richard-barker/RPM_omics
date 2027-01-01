@@ -315,13 +315,17 @@ sub_g <- gene_stats %>% filter(cluster %in% target_gene_clusters)
 g_lim <- max(abs(sub_g$delta), na.rm = TRUE)
 g_lim <- ceiling(g_lim * 20) / 20
 
+n_by_cl <- gene_stats %>%
+  distinct(cluster, n_genes_total) %>%
+  deframe()
+
 gene_panel_titles <- c(
-  "a  3-Way Conserved Up (n=189)",
-  "b  3-Way Conserved Down (n=150)",
-  "c  ISS-Only Up (n=326)",
-  "d  ISS-Only Down (n=729)",
-  "e  Ground RPM-Only Up (n=1,793)",
-  "f  Ground+ISS Shared Down (n=318)"
+  sprintf("a  3-Way Conserved Up (n=%s)", scales::comma(n_by_cl["3-Way Conserved Up (111)"])),
+  sprintf("b  3-Way Conserved Down (n=%s)", scales::comma(n_by_cl["3-Way Conserved Down (111)"])),
+  sprintf("c  ISS-Only Up (n=%s)", scales::comma(n_by_cl["ISS-Only Up (100)"])),
+  sprintf("d  ISS-Only Down (n=%s)", scales::comma(n_by_cl["ISS-Only Down (100)"])),
+  sprintf("e  Ground RPM-Only Up (n=%s)", scales::comma(n_by_cl["Ground RPM-Only Up (010)"])),
+  sprintf("f  Ground+ISS Shared Down (n=%s)", scales::comma(n_by_cl["Ground+ISS Shared Down (110)"]))
 )
 
 g_pairs <- vector("list", length(target_gene_clusters))
