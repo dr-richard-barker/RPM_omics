@@ -1,7 +1,7 @@
 {
   "name": "RPM_omics Cross-Species Plant Spaceflight & Clinostat Knowledge Graph",
   "source": "RPM_omics (NASA OSDR + NGDC GSA + DDBJ DRA013338 + Ensembl Compara 112 + CellChat_4_plants)",
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "nodes": [
     {
       "id": "OSD-120",
@@ -1086,7 +1086,7 @@
       "relation": "MEASURED_DE",
       "label": "LFC=-2.14",
       "log2fc": -2.144,
-      "adj_p": 0.0048355837249417,
+      "adj_p": 0.00483558372494172,
       "contrast": "OSD-120_altered_vs_1g"
     },
     {
@@ -1101,27 +1101,17 @@
     },
     {
       "id": "e0027",
-      "source": "CRA028515",
-      "target": "AT5G37260",
-      "relation": "MEASURED_DE",
-      "label": "LFC=-0.45",
-      "log2fc": -0.449,
-      "adj_p": 1.51319441205319e-07,
-      "contrast": "CRA028515_altered_vs_1g"
-    },
-    {
-      "id": "e0028",
       "source": "CRA032965",
       "target": "AT5G37260",
       "relation": "MEASURED_DE",
       "label": "Columella -1.57",
       "log2fc": -1.574,
-      "adj_p": 0.0021226595248887,
+      "adj_p": 0.00212265952488876,
       "anatomy": "Columella",
       "contrast": "CRA032965_3D_vs_CK"
     },
     {
-      "id": "e0029",
+      "id": "e0028",
       "source": "OSD-120",
       "target": "AT2G46830",
       "relation": "MEASURED_DE",
@@ -1131,7 +1121,7 @@
       "contrast": "OSD-120_altered_vs_1g"
     },
     {
-      "id": "e0030",
+      "id": "e0029",
       "source": "OSD-120",
       "target": "AT5G17300",
       "relation": "MEASURED_DE",
@@ -1141,18 +1131,18 @@
       "contrast": "OSD-120_altered_vs_1g"
     },
     {
-      "id": "e0031",
+      "id": "e0030",
       "source": "CRA032965",
       "target": "AT5G17300",
       "relation": "MEASURED_DE",
       "label": "Pericycle +0.97",
       "log2fc": 0.968,
-      "adj_p": 3.2376769243490104e-25,
+      "adj_p": 3.23767692434901e-25,
       "anatomy": "Pericycle",
       "contrast": "CRA032965_3D_vs_CK"
     },
     {
-      "id": "e0032",
+      "id": "e0031",
       "source": "CRA032965",
       "target": "AT3G44990",
       "relation": "MEASURED_DE",
@@ -1163,13 +1153,23 @@
       "contrast": "CRA032965_3D_vs_CK"
     },
     {
+      "id": "e0032",
+      "source": "CRA028515",
+      "target": "AT4G08950",
+      "relation": "MEASURED_DE",
+      "label": "LFC=+0.44",
+      "log2fc": 0.445,
+      "adj_p": 5.102404182262675e-15,
+      "contrast": "CRA028515_altered_vs_1g"
+    },
+    {
       "id": "e0033",
       "source": "CRA032965",
       "target": "AT4G08950",
       "relation": "MEASURED_DE",
       "label": "Atrichoblast +0.87",
       "log2fc": 0.873,
-      "adj_p": 0.0001114886536967,
+      "adj_p": 0.000111488653696707,
       "anatomy": "Atrichoblast",
       "contrast": "CRA032965_3D_vs_CK"
     },
@@ -1191,7 +1191,7 @@
       "relation": "MEASURED_DE",
       "label": "Atrichoblast -1.46",
       "log2fc": -1.464,
-      "adj_p": 9.691781708737661e-14,
+      "adj_p": 9.69178170873766e-14,
       "anatomy": "Atrichoblast",
       "contrast": "CRA032965_3D_vs_CK"
     },
@@ -1202,7 +1202,7 @@
       "relation": "MEASURED_DE",
       "label": "Trichoblast -0.43",
       "log2fc": -0.434,
-      "adj_p": 1.6869035749182801e-15,
+      "adj_p": 1.68690357491828e-15,
       "anatomy": "Trichoblast",
       "contrast": "CRA032965_3D_vs_CK"
     },
@@ -1235,7 +1235,7 @@
       "relation": "MEASURED_DE",
       "label": "LFC=-0.83",
       "log2fc": -0.831,
-      "adj_p": 0.0022859363778565,
+      "adj_p": 0.00228593637785657,
       "contrast": "OSD-193_altered_vs_1g"
     },
     {
@@ -1256,7 +1256,7 @@
       "relation": "MEASURED_DE",
       "label": "QC +0.88",
       "log2fc": 0.876,
-      "adj_p": 8.755263454353991e-15,
+      "adj_p": 8.75526345435399e-15,
       "anatomy": "QC",
       "contrast": "CRA032965_3D_vs_CK"
     },
@@ -1322,7 +1322,7 @@
       "relation": "MEASURED_DE",
       "label": "Atrichoblast +0.49",
       "log2fc": 0.487,
-      "adj_p": 0.0002077183908104,
+      "adj_p": 0.000207718390810471,
       "anatomy": "Atrichoblast",
       "contrast": "CRA032965_3D_vs_CK"
     },
@@ -1342,9 +1342,9 @@
       "source": "CRA028515",
       "target": "AT1G19180",
       "relation": "MEASURED_DE",
-      "label": "LFC=+0.97",
-      "log2fc": 0.97,
-      "adj_p": 3.4267377311787694e-133,
+      "label": "LFC=+1.01",
+      "log2fc": 1.008,
+      "adj_p": 1.063964915508194e-130,
       "contrast": "CRA028515_altered_vs_1g"
     },
     {
@@ -1354,7 +1354,7 @@
       "relation": "MEASURED_DE",
       "label": "LRC -0.43",
       "log2fc": -0.429,
-      "adj_p": 1.9641453234262494e-40,
+      "adj_p": 1.96414532342625e-40,
       "anatomy": "LRC",
       "contrast": "CRA032965_3D_vs_CK"
     },
@@ -1363,9 +1363,9 @@
       "source": "CRA028515",
       "target": "AT5G64900",
       "relation": "MEASURED_DE",
-      "label": "LFC=+0.64",
-      "log2fc": 0.643,
-      "adj_p": 0.0339839100462044,
+      "label": "LFC=+0.70",
+      "log2fc": 0.698,
+      "adj_p": 0.0008197622313849126,
       "contrast": "CRA028515_altered_vs_1g"
     },
     {
@@ -1384,9 +1384,9 @@
       "source": "CRA028515",
       "target": "AT5G47910",
       "relation": "MEASURED_DE",
-      "label": "LFC=+0.64",
-      "log2fc": 0.637,
-      "adj_p": 8.40180354456667e-75,
+      "label": "LFC=+0.63",
+      "log2fc": 0.629,
+      "adj_p": 5.5708746668566565e-68,
       "contrast": "CRA028515_altered_vs_1g"
     },
     {
@@ -1418,7 +1418,7 @@
       "relation": "MEASURED_DE",
       "label": "Trichoblast -2.40",
       "log2fc": -2.403,
-      "adj_p": 0.0006542209766345,
+      "adj_p": 0.000654220976634544,
       "anatomy": "Trichoblast",
       "contrast": "CRA032965_3D_vs_CK"
     },
@@ -1440,7 +1440,7 @@
       "relation": "MEASURED_DE",
       "label": "LFC=-0.54",
       "log2fc": -0.539,
-      "adj_p": 0.0041156186723989,
+      "adj_p": 0.00411561867239899,
       "contrast": "OSD-193_altered_vs_1g"
     },
     {
@@ -1450,7 +1450,7 @@
       "relation": "MEASURED_DE",
       "label": "Atrichoblast -1.99",
       "log2fc": -1.991,
-      "adj_p": 9.653745296265349e-238,
+      "adj_p": 9.65374529626535e-238,
       "anatomy": "Atrichoblast",
       "contrast": "CRA032965_3D_vs_CK"
     },

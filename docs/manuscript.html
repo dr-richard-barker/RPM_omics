@@ -631,10 +631,11 @@ release-59 Compara 112 orthologs (29<span>,</span>076 total pairs;
 expressed in rice <code>DRA013338</code>). Combining one representative
 root/seedling RNA contrast per independent study across rice 3D
 clinorotation (<code>DRA013338</code>), <em>Arabidopsis</em> 3D
-clinorotation (<code>CRA028515</code>), 2D clinorotation
+clinorotation (<code>CRA028515</code>, uniformly reprocessed via
+<code>STAR 2.7.11b</code>+<code>DESeq2</code>), 2D clinorotation
 (<code>OSD-565</code>), and ISS orbital flight (<code>OSD-120</code>,
-<code>OSD-193</code>, <code>OSD-251</code>) identified <strong>127
-concordant meta-genes</strong> out of 26<span>,</span>998 tested in
+<code>OSD-193</code>, <code>OSD-251</code>) identified <strong>143
+concordant meta-genes</strong> out of 26<span>,</span>156 tested in
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\ge 2</annotation></semantics></math>
 studies (signed Stouffer
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">BH</mtext><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">\text{BH} &lt; 0.05</annotation></semantics></math>,
@@ -1298,6 +1299,17 @@ style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/
 </tr>
 <tr>
 <td
+style="text-align: left;"><code>CRA028515 </code><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="prefix">|</mo><annotation encoding="application/x-tex">|</annotation></semantics></math><code> ROOT_clino3D_vs_1g </code><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="prefix">|</mo><annotation encoding="application/x-tex">|</annotation></semantics></math><code> RNA</code></td>
+<td style="text-align: right;">5<span>,</span>214</td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.320</mn></mrow><annotation encoding="application/x-tex">+0.320</annotation></semantics></math></td>
+<td
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.4</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>124</mn></mrow></msup></mrow><annotation encoding="application/x-tex">2.4\times 10^{-124}</annotation></semantics></math></td>
+<td style="text-align: right;">1<span>,</span>570</td>
+<td style="text-align: right;">72.9%</td>
+</tr>
+<tr>
+<td
 style="text-align: left;"><code>OSD-565 </code><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="prefix">|</mo><annotation encoding="application/x-tex">|</annotation></semantics></math><code> ROOT_clino4min_vs_static </code><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="prefix">|</mo><annotation encoding="application/x-tex">|</annotation></semantics></math><code> RNA</code></td>
 <td style="text-align: right;">5<span>,</span>221</td>
 <td
@@ -1309,25 +1321,14 @@ style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/
 </tr>
 <tr>
 <td
-style="text-align: left;"><code>CRA028515 </code><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="prefix">|</mo><annotation encoding="application/x-tex">|</annotation></semantics></math><code> ROOT_clino3D_vs_1g </code><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="prefix">|</mo><annotation encoding="application/x-tex">|</annotation></semantics></math><code> RNA</code></td>
-<td style="text-align: right;">5<span>,</span>200</td>
-<td
-style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.316</mn></mrow><annotation encoding="application/x-tex">+0.316</annotation></semantics></math></td>
-<td
-style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.4</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>121</mn></mrow></msup></mrow><annotation encoding="application/x-tex">6.4\times 10^{-121}</annotation></semantics></math></td>
-<td style="text-align: right;">1<span>,</span>438</td>
-<td style="text-align: right;">73.6%</td>
-</tr>
-<tr>
-<td
 style="text-align: left;"><code>CRA028542 </code><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="prefix">|</mo><annotation encoding="application/x-tex">|</annotation></semantics></math><code> ROOT_clino3D_vs_1g </code><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo stretchy="false" form="prefix">|</mo><annotation encoding="application/x-tex">|</annotation></semantics></math><code> RIBO</code></td>
-<td style="text-align: right;">5<span>,</span>200</td>
+<td style="text-align: right;">5<span>,</span>199</td>
 <td
-style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.089</mn></mrow><annotation encoding="application/x-tex">+0.089</annotation></semantics></math></td>
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.087</mn></mrow><annotation encoding="application/x-tex">+0.087</annotation></semantics></math></td>
 <td
-style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.1</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>10</mn></mrow></msup></mrow><annotation encoding="application/x-tex">1.1\times 10^{-10}</annotation></semantics></math></td>
-<td style="text-align: right;">265</td>
-<td style="text-align: right;">59.6%</td>
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.8</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>10</mn></mrow></msup></mrow><annotation encoding="application/x-tex">2.8\times 10^{-10}</annotation></semantics></math></td>
+<td style="text-align: right;">269</td>
+<td style="text-align: right;">58.0%</td>
 </tr>
 <tr>
 <td
@@ -1457,13 +1458,14 @@ strongly
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mi>+</mi><mn>0.347</mn></mrow><annotation encoding="application/x-tex">\rho = +0.347</annotation></semantics></math>,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>4.4</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>148</mn></mrow></msup></mrow><annotation encoding="application/x-tex">p = 4.4 \times 10^{-148}</annotation></semantics></math>,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>75.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">75.0\%</annotation></semantics></math>
-same-direction DEGs), mirrored by <code>OSD-565</code> clinorotated
-roots
+same-direction DEGs), mirrored by uniformly reprocessed
+<code>CRA028515</code> 3D-clinostat roots
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mi>+</mi><mn>0.320</mn></mrow><annotation encoding="application/x-tex">\rho = +0.320</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>2.4</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>124</mn></mrow></msup></mrow><annotation encoding="application/x-tex">p = 2.4 \times 10^{-124}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>72.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">72.9\%</annotation></semantics></math>)
+and <code>OSD-565</code> 2D-clinostat roots
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mi>+</mi><mn>0.316</mn></mrow><annotation encoding="application/x-tex">\rho = +0.316</annotation></semantics></math>,
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>88.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">88.9\%</annotation></semantics></math>)
-and <code>CRA028515</code>
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mi>+</mi><mn>0.316</mn></mrow><annotation encoding="application/x-tex">\rho = +0.316</annotation></semantics></math>,
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>73.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">73.6\%</annotation></semantics></math>).
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>88.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">88.9\%</annotation></semantics></math>).
 By contrast, matched <code>OSD-565</code> leaf tissue sat near zero
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mi>−</mi><mn>0.044</mn></mrow><annotation encoding="application/x-tex">\rho = -0.044</annotation></semantics></math>),
 confirming root specificity, while whole-seedling fractional-gravity
@@ -2675,14 +2677,13 @@ graphs.</p>
 <section id="methodological-boundaries-and-caveats"
 class="level2 unnumbered">
 <h2 class="unnumbered" id="sec-16-methodological-boundaries-and-caveats">Methodological boundaries and caveats</h2>
-<p>Several transparent boundaries apply: rice <code>DRA013338</code> was
-quantified via native <code>STAR GeneCounts</code> rather than
-<code>RSEM</code> and restricted to 4<span>,</span>554 strict 1:1
-Ensembl Compara orthologs for unbiased correlation;
-<code>CRA028515</code>/<code>CRA028542</code> statistics currently
-derive from the authors’ genome-wide supplementary tables
-(<code>author_supplement</code>) pending raw FASTQ reprocessing; and
-absolute cell-proportion shifts in scRNA-seq remain sensitive to tissue
+<p>Several transparent boundaries apply: rice <code>DRA013338</code> and
+<em>Arabidopsis</em> <code>CRA028515</code>/<code>CRA028542</code> were
+quantified via native <code>STAR 2.7.11b GeneCounts</code> +
+<code>DESeq2</code>/<code>DeltaTE</code> rather than <code>RSEM</code>;
+cross-species correlation was restricted to 4<span>,</span>554 strict
+1:1 Ensembl Compara orthologs for unbiased concordance; and absolute
+cell-proportion shifts in scRNA-seq remain sensitive to tissue
 dissociation efficiency.</p>
 </section>
 </section>
@@ -2733,9 +2734,27 @@ class="level2 unnumbered">
 integration</h2>
 <p>NASA OSDR contrasts (<code>OSD-120</code>, <code>OSD-193</code>,
 <code>OSD-208</code>, <code>OSD-251</code>, <code>OSD-565</code>) and
-Zhang et al. (2026) genome-wide RNA/Ribo-seq tables
-(<code>CRA028515</code>/<code>CRA028542</code>) were standardized to
-altered-gravity
+uniformly reprocessed Zhang et al. (2026) raw FASTQ
+cohorts—<code>CRA028515</code> paired-end RNA-seq (6 runs, 242.9M read
+pairs, 83.7–86.3% uniquely mapped, reverse-stranded, 21<span>,</span>431
+expressed genes, 5<span>,</span>491 DEGs) and <code>CRA028542</code>
+Ribo-seq (6 R1 runs, 324.9M reads, TruSeq Small RNA 3’ adapter
+<code>TGGAATTCTCGGGTGCCAAGG</code> trimmed in <code>STAR 2.7.11b</code>,
+30.9–32.1 nt mean mapped footprint length, 95.9% sense-stranded,
+19<span>,</span>743 expressed genes, 965 DEGs; cross-validated against
+author supplements at Spearman
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.929</mn></mrow><annotation encoding="application/x-tex">\rho = 0.929</annotation></semantics></math>
+RNA,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.958</mn><annotation encoding="application/x-tex">0.958</annotation></semantics></math>
+Ribo, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.917</mn><annotation encoding="application/x-tex">0.917</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mtext mathvariant="normal">TE</mtext></mrow><annotation encoding="application/x-tex">\Delta\text{TE}</annotation></semantics></math>
+via joint <code>DESeq2</code> interaction model
+<code>~ condition + assay + condition:assay</code>, resolving 586
+significantly buffered, 613 forwarded, 208 translation-exclusive, and 95
+intensified loci at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mtext mathvariant="normal">BH </mtext><mspace width="0.333em"></mspace></mrow><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">\text{BH } p_{\text{adj}} &lt; 0.05</annotation></semantics></math>)—were
+standardized to altered-gravity
 vs. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>g</mi></mrow><annotation encoding="application/x-tex">1g</annotation></semantics></math>
 control on TAIR10 IDs. Signed Stouffer
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>-scores

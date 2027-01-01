@@ -1,0 +1,139 @@
+STAR version=2.7.11b
+STAR compilation time,server,dir= :/Users/drb_laptop/Documents/RPM_omics/.src/STAR-2.7.11b/source
+STAR git: 
+##### Command Line:
+/Users/drb_laptop/Documents/RPM_omics/.bin/STAR --runThreadN 8 --genomeDir /Users/drb_laptop/Documents/RPM_omics/data/ref/star_index_tair10 --readFilesIn /Users/drb_laptop/Documents/RPM_omics/studies/CRA028515_arabidopsis_rpm/data/raw_tmp/CRR2032854_r1.fq.gz --readFilesCommand gzcat --clip3pAdapterSeq TGGAATTCTCGGGTGCCAAGG --clip3pAdapterMMp 0.1 --outFilterMatchNmin 20 --outFilterMismatchNmax 2 --outFilterMultimapNmax 20 --alignEndsType Local --quantMode GeneCounts --outSAMtype None --outFileNamePrefix /Users/drb_laptop/Documents/RPM_omics/studies/CRA028515_arabidopsis_rpm/results/align_riboseq/CRR2032854_
+##### Initial USER parameters from Command Line:
+outFileNamePrefix                 /Users/drb_laptop/Documents/RPM_omics/studies/CRA028515_arabidopsis_rpm/results/align_riboseq/CRR2032854_
+###### All USER parameters from Command Line:
+runThreadN                    8     ~RE-DEFINED
+genomeDir                     /Users/drb_laptop/Documents/RPM_omics/data/ref/star_index_tair10     ~RE-DEFINED
+readFilesIn                   /Users/drb_laptop/Documents/RPM_omics/studies/CRA028515_arabidopsis_rpm/data/raw_tmp/CRR2032854_r1.fq.gz        ~RE-DEFINED
+readFilesCommand              gzcat        ~RE-DEFINED
+clip3pAdapterSeq              TGGAATTCTCGGGTGCCAAGG        ~RE-DEFINED
+clip3pAdapterMMp              0.1        ~RE-DEFINED
+outFilterMatchNmin            20     ~RE-DEFINED
+outFilterMismatchNmax         2     ~RE-DEFINED
+outFilterMultimapNmax         20     ~RE-DEFINED
+alignEndsType                 Local     ~RE-DEFINED
+quantMode                     GeneCounts        ~RE-DEFINED
+outSAMtype                    None        ~RE-DEFINED
+outFileNamePrefix             /Users/drb_laptop/Documents/RPM_omics/studies/CRA028515_arabidopsis_rpm/results/align_riboseq/CRR2032854_     ~RE-DEFINED
+##### Finished reading parameters from all sources
+
+##### Final user re-defined parameters-----------------:
+runThreadN                        8
+genomeDir                         /Users/drb_laptop/Documents/RPM_omics/data/ref/star_index_tair10
+readFilesIn                       /Users/drb_laptop/Documents/RPM_omics/studies/CRA028515_arabidopsis_rpm/data/raw_tmp/CRR2032854_r1.fq.gz   
+readFilesCommand                  gzcat   
+outFileNamePrefix                 /Users/drb_laptop/Documents/RPM_omics/studies/CRA028515_arabidopsis_rpm/results/align_riboseq/CRR2032854_
+outSAMtype                        None   
+outFilterMultimapNmax             20
+outFilterMatchNmin                20
+outFilterMismatchNmax             2
+clip3pAdapterSeq                  TGGAATTCTCGGGTGCCAAGG   
+clip3pAdapterMMp                  0.1   
+alignEndsType                     Local
+quantMode                         GeneCounts   
+
+-------------------------------
+##### Final effective command line:
+/Users/drb_laptop/Documents/RPM_omics/.bin/STAR   --runThreadN 8   --genomeDir /Users/drb_laptop/Documents/RPM_omics/data/ref/star_index_tair10   --readFilesIn /Users/drb_laptop/Documents/RPM_omics/studies/CRA028515_arabidopsis_rpm/data/raw_tmp/CRR2032854_r1.fq.gz      --readFilesCommand gzcat      --outFileNamePrefix /Users/drb_laptop/Documents/RPM_omics/studies/CRA028515_arabidopsis_rpm/results/align_riboseq/CRR2032854_   --outSAMtype None      --outFilterMultimapNmax 20   --outFilterMatchNmin 20   --outFilterMismatchNmax 2   --clip3pAdapterSeq TGGAATTCTCGGGTGCCAAGG      --clip3pAdapterMMp 0.1      --alignEndsType Local   --quantMode GeneCounts   
+----------------------------------------
+
+Number of fastq files for each mate = 1
+
+   Input read files for mate 1 :
+-rw-r--r--@ 1 drb_laptop  staff  2407281440 Dec 31 21:13 /Users/drb_laptop/Documents/RPM_omics/studies/CRA028515_arabidopsis_rpm/data/raw_tmp/CRR2032854_r1.fq.gz
+
+   readsCommandsFile:
+exec > "/Users/drb_laptop/Documents/RPM_omics/studies/CRA028515_arabidopsis_rpm/results/align_riboseq/CRR2032854__STARtmp/tmp.fifo.read1"
+echo FILE 0
+gzcat      "/Users/drb_laptop/Documents/RPM_omics/studies/CRA028515_arabidopsis_rpm/data/raw_tmp/CRR2032854_r1.fq.gz"
+
+ParametersSolo: --soloCellFilterType CellRanger2.2 filtering parameters:  3000 0.99 10
+Finished loading and checking parameters
+Reading genome generation parameters:
+### STAR   --runMode genomeGenerate      --runThreadN 14   --genomeDir /Users/drb_laptop/Documents/RPM_omics/data/ref/star_index_tair10   --genomeFastaFiles /Users/drb_laptop/Documents/RPM_omics/data/ref/Arabidopsis_thaliana.TAIR10.dna.toplevel.fa      --genomeSAindexNbases 12   --limitGenomeGenerateRAM 16000000000   --sjdbGTFfile /Users/drb_laptop/Documents/RPM_omics/data/ref/Arabidopsis_thaliana.TAIR10.59.gtf   --sjdbOverhang 149
+### GstrandBit=32
+versionGenome                 2.7.4a     ~RE-DEFINED
+genomeType                    Full     ~RE-DEFINED
+genomeFastaFiles              /Users/drb_laptop/Documents/RPM_omics/data/ref/Arabidopsis_thaliana.TAIR10.dna.toplevel.fa        ~RE-DEFINED
+genomeSAindexNbases           12     ~RE-DEFINED
+genomeChrBinNbits             18     ~RE-DEFINED
+genomeSAsparseD               1     ~RE-DEFINED
+genomeTransformType           None     ~RE-DEFINED
+genomeTransformVCF            -     ~RE-DEFINED
+sjdbOverhang                  149     ~RE-DEFINED
+sjdbFileChrStartEnd           -        ~RE-DEFINED
+sjdbGTFfile                   /Users/drb_laptop/Documents/RPM_omics/data/ref/Arabidopsis_thaliana.TAIR10.59.gtf     ~RE-DEFINED
+sjdbGTFchrPrefix              -     ~RE-DEFINED
+sjdbGTFfeatureExon            exon     ~RE-DEFINED
+sjdbGTFtagExonParentTranscripttranscript_id     ~RE-DEFINED
+sjdbGTFtagExonParentGene      gene_id     ~RE-DEFINED
+sjdbInsertSave                Basic     ~RE-DEFINED
+genomeFileSizes               160206431   1311495499        ~RE-DEFINED
+Genome version is compatible with current STAR
+Number of real (reference) chromosomes= 7
+1	1	30427671	0
+2	2	19698289	30670848
+3	3	23459830	50593792
+4	4	18585056	74186752
+5	5	26975502	92798976
+6	Mt	366924	119799808
+7	Pt	154478	120324096
+--sjdbOverhang = 149 taken from the generated genome
+Started loading the genome: Thu Dec 31 21:13:20 2026
+
+Genome: size given as a parameter = 160206431
+SA: size given as a parameter = 1311495499
+SAindex: size given as a parameter = 1
+Read from SAindex: pGe.gSAindexNbases=12  nSAi=22369620
+nGenome=160206431;  nSAbyte=1311495499
+GstrandBit=32   SA number of indices=317938302
+Shared memory is not used for genomes. Allocated a private copy of the genome.
+Genome file size: 160206431 bytes; state: good=1 eof=0 fail=0 bad=0
+Loading Genome ... done! state: good=1 eof=0 fail=0 bad=0; loaded 160206431 bytes
+SA file size: 1311495499 bytes; state: good=1 eof=0 fail=0 bad=0
+Loading SA ... done! state: good=1 eof=0 fail=0 bad=0; loaded 1311495499 bytes
+Loading SAindex ... done: 97867203 bytes
+Finished loading the genome: Thu Dec 31 21:13:20 2026
+
+Sum of all Genome bytes: 244380279
+Sum of all SA bytes: 141301976732
+Sum of all SAi bytes: 10045798649
+Processing splice junctions database sjdbN=132509,   pGe.sjdbOverhang=149 
+alignIntronMax=alignMatesGapMax=0, the max intron size will be approximately determined by (2^winBinNbits)*winAnchorDistNbins=589824
+Created thread # 1
+Created thread # 2
+Starting to map file # 0
+mate 1:   /Users/drb_laptop/Documents/RPM_omics/studies/CRA028515_arabidopsis_rpm/data/raw_tmp/CRR2032854_r1.fq.gz
+Starting to map file # 0
+mate 1:   /Users/drb_laptop/Documents/RPM_omics/studies/CRA028515_arabidopsis_rpm/data/raw_tmp/CRR2032854_r1.fq.gz
+Created thread # 3
+Created thread # 4
+Created thread # 5
+Created thread # 6
+Created thread # 7
+Thread #7 end of input stream, nextChar=-1
+Completed: thread #7
+Completed: thread #5
+Completed: thread #0
+Completed: thread #4
+Completed: thread #6
+Completed: thread #2
+Completed: thread #3
+Completed: thread #1
+Joined thread # 1
+Joined thread # 2
+Joined thread # 3
+Joined thread # 4
+Joined thread # 5
+Joined thread # 6
+Joined thread # 7
+Dec 31 21:15:30 ..... finished mapping
+RAM after mapping:
+
+RAM after freeing genome index memory:
+
+ALL DONE!

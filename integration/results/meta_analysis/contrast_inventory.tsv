@@ -1,6 +1,6 @@
 key	study_id	contrast	species_source	tissue	platform	assay_layer	stats_source	n_genes	n_padj05
-CRA028515|ROOT_clino3D_vs_1g|RNA	CRA028515	ROOT_clino3D_vs_1g	Arabidopsis thaliana (Col-0)	seedling_root	3D_clinostat	RNA	author_supplement	27628	4639
-CRA028542|ROOT_clino3D_vs_1g|RIBO	CRA028542	ROOT_clino3D_vs_1g	Arabidopsis thaliana (Col-0)	seedling_root	3D_clinostat	RIBO	author_supplement	27628	880
+CRA028515|ROOT_clino3D_vs_1g|RNA	CRA028515	ROOT_clino3D_vs_1g	Arabidopsis thaliana (Col-0)	seedling_root	3D_clinostat	RNA	OSDR_style_reprocessed	21431	5491
+CRA028542|ROOT_clino3D_vs_1g|RIBO	CRA028542	ROOT_clino3D_vs_1g	Arabidopsis thaliana (Col-0)	seedling_root	3D_clinostat	RIBO	OSDR_style_reprocessed	19739	965
 DRA013338|Sasanishiki_SMG0.5h_vs_1g|RNA	DRA013338	Sasanishiki_SMG0.5h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4237	689
 DRA013338|Sasanishiki_SMG0h_vs_1g|RNA	DRA013338	Sasanishiki_SMG0h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4237	898
 DRA013338|Sasanishiki_SMG1.5h_vs_1g|RNA	DRA013338	Sasanishiki_SMG1.5h_vs_1g	Oryza sativa (1:1 ortholog-mapped)	root_tip	3D_clinostat_plus_gravistimulation	RNA	OSDR_style_reprocessed	4237	330

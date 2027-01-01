@@ -130,20 +130,19 @@ if (file.exists(f208)) {
 
 message("[Standardize] Zhang et al. 2026 (CRA028515 RNA-seq / CRA028542 Ribo-seq)")
 cra_dir <- file.path(repo_root, "studies", "CRA028515_arabidopsis_rpm", "results", "de")
-reprocessed <- list.files(cra_dir, pattern = "^CRA028515_deseq2_.*\\.csv$", full.names = TRUE)
-if (length(reprocessed) > 0) {
-  read_csv(reprocessed[1], show_col_types = FALSE) %>% select(gene_id, log2FoldChange, pvalue, padj) %>%
-    write_std("CRA028515", "ROOT_clino3D_vs_1g", "Arabidopsis thaliana (Col-0)", "seedling_root",
-              "3D_clinostat", "RNA", "OSDR_style_reprocessed")
-} else {
-  for (layer in c("rnaseq", "riboseq")) {
-    acc <- if (layer == "rnaseq") "CRA028515" else "CRA028542"
-    f <- file.path(cra_dir, paste0(acc, "_", layer, "_author_CLINO3D_vs_CK.csv"))
-    if (file.exists(f)) {
-      read_csv(f, show_col_types = FALSE) %>% select(gene_id, log2FoldChange, pvalue, padj) %>%
-        write_std(acc, "ROOT_clino3D_vs_1g", "Arabidopsis thaliana (Col-0)", "seedling_root", "3D_clinostat",
-                  if (layer == "rnaseq") "RNA" else "RIBO", "author_supplement")
-    }
+for (layer in c("rnaseq", "riboseq")) {
+  acc <- if (layer == "rnaseq") "CRA028515" else "CRA028542"
+  assay_lbl <- if (layer == "rnaseq") "RNA" else "RIBO"
+  f_reproc <- file.path(cra_dir, paste0(acc, "_deseq2_CLINO3D_vs_CK.csv"))
+  f_author <- file.path(cra_dir, paste0(acc, "_", layer, "_author_CLINO3D_vs_CK.csv"))
+  if (file.exists(f_reproc)) {
+    read_csv(f_reproc, show_col_types = FALSE) %>% select(gene_id, log2FoldChange, pvalue, padj) %>%
+      write_std(acc, "ROOT_clino3D_vs_1g", "Arabidopsis thaliana (Col-0)", "seedling_root",
+                "3D_clinostat", assay_lbl, "OSDR_style_reprocessed")
+  } else if (file.exists(f_author)) {
+    read_csv(f_author, show_col_types = FALSE) %>% select(gene_id, log2FoldChange, pvalue, padj) %>%
+      write_std(acc, "ROOT_clino3D_vs_1g", "Arabidopsis thaliana (Col-0)", "seedling_root",
+                "3D_clinostat", assay_lbl, "author_supplement")
   }
 }
 

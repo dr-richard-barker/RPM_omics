@@ -132,162 +132,162 @@
     {
       "bulk_study": "CRA028515|ROOT_clino3D_vs_1g|RNA",
       "n_shared_genes": 5200,
-      "spearman_rho": 0.31599353194104446,
-      "spearman_p": 6.39092335606654e-121,
+      "spearman_rho": 0.316,
+      "spearman_p": 6.3909e-121,
       "n_both_sig": 1438,
-      "same_dir_frac": 0.7357440890125174
+      "same_dir_frac": 0.7357
     },
     {
       "bulk_study": "CRA028542|ROOT_clino3D_vs_1g|RIBO",
       "n_shared_genes": 5200,
-      "spearman_rho": 0.08936268556573174,
-      "spearman_p": 1.0793076279128774e-10,
+      "spearman_rho": 0.0894,
+      "spearman_p": 1.0793e-10,
       "n_both_sig": 265,
-      "same_dir_frac": 0.5962264150943396
+      "same_dir_frac": 0.5962
     },
     {
       "bulk_study": "DRA013338|pooled_SMG0.5h_vs_1g|RNA",
       "n_shared_genes": 998,
-      "spearman_rho": -0.17543754651872592,
-      "spearman_p": 2.4239682485766942e-08,
+      "spearman_rho": -0.1754,
+      "spearman_p": 2.424e-08,
       "n_both_sig": 402,
-      "same_dir_frac": 0.29850746268656714
+      "same_dir_frac": 0.2985
     },
     {
       "bulk_study": "DRA013338|pooled_SMG0h_vs_1g|RNA",
       "n_shared_genes": 998,
-      "spearman_rho": -0.20496698651202244,
-      "spearman_p": 6.295641754798679e-11,
+      "spearman_rho": -0.205,
+      "spearman_p": 6.2956e-11,
       "n_both_sig": 376,
-      "same_dir_frac": 0.3058510638297872
+      "same_dir_frac": 0.3059
     },
     {
       "bulk_study": "DRA013338|pooled_SMG1.5h_vs_1g|RNA",
       "n_shared_genes": 998,
-      "spearman_rho": 0.07568918095889793,
-      "spearman_p": 0.016777764905625304,
+      "spearman_rho": 0.0757,
+      "spearman_p": 0.0168,
       "n_both_sig": 232,
-      "same_dir_frac": 0.5258620689655172
+      "same_dir_frac": 0.5259
     },
     {
       "bulk_study": "DRA013338|pooled_SMG3h_vs_1g|RNA",
       "n_shared_genes": 998,
-      "spearman_rho": 0.15885315047129148,
-      "spearman_p": 4.55603707581088e-07,
+      "spearman_rho": 0.1589,
+      "spearman_p": 4.556e-07,
       "n_both_sig": 219,
-      "same_dir_frac": 0.6712328767123288
+      "same_dir_frac": 0.6712
     },
     {
       "bulk_study": "DRA013338|qsor1_NIL_SMG0.5h_vs_1g|RNA",
       "n_shared_genes": 998,
-      "spearman_rho": -0.1344860678673741,
-      "spearman_p": 2.0204232629363782e-05,
+      "spearman_rho": -0.1345,
+      "spearman_p": 0,
       "n_both_sig": 262,
-      "same_dir_frac": 0.25190839694656486
+      "same_dir_frac": 0.2519
     },
     {
       "bulk_study": "DRA013338|qsor1_NIL_SMG0h_vs_1g|RNA",
       "n_shared_genes": 998,
-      "spearman_rho": -0.1716099148094533,
-      "spearman_p": 4.895213175822073e-08,
+      "spearman_rho": -0.1716,
+      "spearman_p": 4.8952e-08,
       "n_both_sig": 222,
-      "same_dir_frac": 0.2927927927927928
+      "same_dir_frac": 0.2928
     },
     {
       "bulk_study": "DRA013338|qsor1_NIL_SMG1.5h_vs_1g|RNA",
       "n_shared_genes": 998,
-      "spearman_rho": 0.1563813588967206,
-      "spearman_p": 6.882559571685089e-07,
+      "spearman_rho": 0.1564,
+      "spearman_p": 6.8826e-07,
       "n_both_sig": 112,
-      "same_dir_frac": 0.5982142857142857
+      "same_dir_frac": 0.5982
     },
     {
       "bulk_study": "DRA013338|qsor1_NIL_SMG3h_vs_1g|RNA",
       "n_shared_genes": 998,
-      "spearman_rho": 0.2036044703948214,
-      "spearman_p": 8.461626051026117e-11,
+      "spearman_rho": 0.2036,
+      "spearman_p": 8.4616e-11,
       "n_both_sig": 109,
-      "same_dir_frac": 0.7614678899082569
+      "same_dir_frac": 0.7615
     },
     {
       "bulk_study": "DRA013338|Sasanishiki_SMG0.5h_vs_1g|RNA",
       "n_shared_genes": 998,
-      "spearman_rho": -0.19375435398856364,
-      "spearman_p": 6.750595237532571e-10,
+      "spearman_rho": -0.1938,
+      "spearman_p": 6.7506e-10,
       "n_both_sig": 193,
-      "same_dir_frac": 0.2538860103626943
+      "same_dir_frac": 0.2539
     },
     {
       "bulk_study": "DRA013338|Sasanishiki_SMG0h_vs_1g|RNA",
       "n_shared_genes": 998,
-      "spearman_rho": -0.21813688913786802,
-      "spearman_p": 3.2465020525200137e-12,
+      "spearman_rho": -0.2181,
+      "spearman_p": 3.2465e-12,
       "n_both_sig": 237,
-      "same_dir_frac": 0.26582278481012656
+      "same_dir_frac": 0.2658
     },
     {
       "bulk_study": "DRA013338|Sasanishiki_SMG1.5h_vs_1g|RNA",
       "n_shared_genes": 998,
-      "spearman_rho": -0.019790105057932588,
-      "spearman_p": 0.5323192371987678,
+      "spearman_rho": -0.0198,
+      "spearman_p": 0.5323,
       "n_both_sig": 89,
-      "same_dir_frac": 0.3707865168539326
+      "same_dir_frac": 0.3708
     },
     {
       "bulk_study": "DRA013338|Sasanishiki_SMG3h_vs_1g|RNA",
       "n_shared_genes": 998,
-      "spearman_rho": 0.06154271368149475,
-      "spearman_p": 0.051942453069253006,
+      "spearman_rho": 0.0615,
+      "spearman_p": 0.0519,
       "n_both_sig": 105,
-      "same_dir_frac": 0.5904761904761905
+      "same_dir_frac": 0.5905
     },
     {
       "bulk_study": "OSD-120|CARA_Col0_Dark_FLT_vs_GC|RNA",
       "n_shared_genes": 5225,
-      "spearman_rho": -0.23482589284328156,
-      "spearman_p": 2.183188673672415e-66,
+      "spearman_rho": -0.2348,
+      "spearman_p": 2.1832e-66,
       "n_both_sig": 18,
-      "same_dir_frac": 0.3888888888888889
+      "same_dir_frac": 0.3889
     },
     {
       "bulk_study": "OSD-120|CARA_Col0_Light_FLT_vs_GC|RNA",
       "n_shared_genes": 5225,
-      "spearman_rho": 0.009786149859645137,
-      "spearman_p": 0.47942273746990816,
+      "spearman_rho": 0.0098,
+      "spearman_p": 0.4794,
       "n_both_sig": 92,
-      "same_dir_frac": 0.40217391304347827
+      "same_dir_frac": 0.4022
     },
     {
       "bulk_study": "OSD-193|Col0_Root_8d_FLT_vs_GC|RNA",
       "n_shared_genes": 5231,
-      "spearman_rho": 0.34720536809813457,
-      "spearman_p": 4.3606992184176214e-148,
+      "spearman_rho": 0.3472,
+      "spearman_p": 4.3607e-148,
       "n_both_sig": 160,
       "same_dir_frac": 0.75
     },
     {
       "bulk_study": "OSD-251|FLT_uG_vs_FLT_1G|RNA",
       "n_shared_genes": 5217,
-      "spearman_rho": 0.07976126897597396,
-      "spearman_p": 7.980346000721168e-09,
+      "spearman_rho": 0.0798,
+      "spearman_p": 7.9803e-09,
       "n_both_sig": 3,
-      "same_dir_frac": 0.0
+      "same_dir_frac": 0
     },
     {
       "bulk_study": "OSD-565|LEAF_clino4min_vs_static|RNA",
       "n_shared_genes": 5221,
-      "spearman_rho": -0.043606753321198,
-      "spearman_p": 0.0016236994991403238,
+      "spearman_rho": -0.0436,
+      "spearman_p": 0.0016,
       "n_both_sig": 125,
       "same_dir_frac": 0.576
     },
     {
       "bulk_study": "OSD-565|ROOT_clino4min_vs_static|RNA",
       "n_shared_genes": 5221,
-      "spearman_rho": 0.315957612296894,
-      "spearman_p": 2.2574355882939105e-121,
+      "spearman_rho": 0.316,
+      "spearman_p": 2.2574e-121,
       "n_both_sig": 90,
-      "same_dir_frac": 0.8888888888888888
+      "same_dir_frac": 0.8889
     }
   ],
   "variance_partition": [
@@ -1229,7 +1229,7 @@
     "pin37_parameters": [
       {
         "source": "CARA OSD-120 Bulk",
-        "context": "Col-0 \u00b7 Dark",
+        "context": "Col-0 · Dark",
         "PIN3_log2FC": -0.65,
         "PIN7_log2FC": -0.86,
         "mean_linear_FC": 0.594,
@@ -1237,7 +1237,7 @@
       },
       {
         "source": "CARA OSD-120 Bulk",
-        "context": "Col-0 \u00b7 Light",
+        "context": "Col-0 · Light",
         "PIN3_log2FC": -0.04,
         "PIN7_log2FC": -0.33,
         "mean_linear_FC": 0.884,
@@ -1245,7 +1245,7 @@
       },
       {
         "source": "CARA OSD-120 Bulk",
-        "context": "Col-0 PhyD \u00b7 Dark",
+        "context": "Col-0 PhyD · Dark",
         "PIN3_log2FC": 0.55,
         "PIN7_log2FC": 1.03,
         "mean_linear_FC": 1.753,
@@ -1253,7 +1253,7 @@
       },
       {
         "source": "CARA OSD-120 Bulk",
-        "context": "Col-0 PhyD \u00b7 Light",
+        "context": "Col-0 PhyD · Light",
         "PIN3_log2FC": -0.99,
         "PIN7_log2FC": -0.63,
         "mean_linear_FC": 0.575,
@@ -1261,7 +1261,7 @@
       },
       {
         "source": "CARA OSD-120 Bulk",
-        "context": "WS \u00b7 Dark",
+        "context": "WS · Dark",
         "PIN3_log2FC": 0.29,
         "PIN7_log2FC": 0.15,
         "mean_linear_FC": 1.166,
@@ -1269,7 +1269,7 @@
       },
       {
         "source": "CARA OSD-120 Bulk",
-        "context": "WS \u00b7 Light",
+        "context": "WS · Light",
         "PIN3_log2FC": -0.3,
         "PIN7_log2FC": -0.41,
         "mean_linear_FC": 0.782,
@@ -1405,23 +1405,23 @@
         "platform": "Intact Bulk",
         "regime": "Clinostat",
         "context": "CRA028515 3D-Clino Root",
-        "n_genes": 20844,
-        "n_top500": 497,
-        "n_top500_sig": 40,
-        "rho": 0.205,
-        "fold_enrich": 2.22,
-        "mean_signed_top500": 0.494
+        "n_genes": 17394,
+        "n_top500": 288,
+        "n_top500_sig": 47,
+        "rho": 0.192,
+        "fold_enrich": 2.19,
+        "mean_signed_top500": 0.258
       },
       {
         "platform": "Intact Bulk",
         "regime": "Clinostat",
         "context": "CRA028542 3D-Clino Ribo",
-        "n_genes": 20844,
-        "n_top500": 497,
-        "n_top500_sig": 14,
-        "rho": 0.197,
-        "fold_enrich": 2.68,
-        "mean_signed_top500": 0.535
+        "n_genes": 16683,
+        "n_top500": 220,
+        "n_top500_sig": 11,
+        "rho": 0.19,
+        "fold_enrich": 1.74,
+        "mean_signed_top500": 0.127
       },
       {
         "platform": "Intact Bulk",
@@ -1567,131 +1567,131 @@
           "gene_id": "AT5G37260",
           "symbol": "CIR1/RVE2",
           "k": 6,
-          "mean_log2FC": -1.0521474076407231,
-          "stouffer_z": -8.610122429113648,
-          "stouffer_padj": 3.375388664028109e-15,
-          "ribo_log2FC": -0.421351273211046,
-          "ribo_padj": 0.449046728018284
+          "mean_log2FC": -1.0521,
+          "stouffer_z": -8.6101,
+          "stouffer_padj": 3.3754e-15,
+          "ribo_log2FC": -0.4214,
+          "ribo_padj": 0.449
         },
         {
           "gene_id": "AT5G35940",
-          "symbol": "\u2014",
+          "symbol": "—",
           "k": 6,
-          "mean_log2FC": 1.0891095149937644,
-          "stouffer_z": 7.725357445498483,
-          "stouffer_padj": 3.9448383573844516e-12,
-          "ribo_log2FC": 0.587256455812806,
-          "ribo_padj": 0.121536721883911
+          "mean_log2FC": 1.0891,
+          "stouffer_z": 7.7254,
+          "stouffer_padj": 3.9448e-12,
+          "ribo_log2FC": 0.5873,
+          "ribo_padj": 0.1215
         },
         {
           "gene_id": "AT2G25735",
-          "symbol": "\u2014",
+          "symbol": "—",
           "k": 6,
-          "mean_log2FC": 1.0243604804071096,
-          "stouffer_z": 7.705647827605875,
-          "stouffer_padj": 4.5505891365784435e-12,
-          "ribo_log2FC": 1.42293767027487,
-          "ribo_padj": 2.93750237620959e-16
+          "mean_log2FC": 1.0244,
+          "stouffer_z": 7.7056,
+          "stouffer_padj": 4.5506e-12,
+          "ribo_log2FC": 1.4229,
+          "ribo_padj": 2.9375e-16
         },
         {
           "gene_id": "AT4G18030",
-          "symbol": "\u2014",
+          "symbol": "—",
           "k": 7,
-          "mean_log2FC": 0.22710942231396786,
-          "stouffer_z": 6.9540175037332945,
-          "stouffer_padj": 8.607127103472047e-10,
-          "ribo_log2FC": 0.347667212342106,
-          "ribo_padj": 0.0746090684750646
+          "mean_log2FC": 0.2271,
+          "stouffer_z": 6.954,
+          "stouffer_padj": 8.6071e-10,
+          "ribo_log2FC": 0.3477,
+          "ribo_padj": 0.0746
         },
         {
           "gene_id": "AT2G21660",
           "symbol": "GRP7/CCR2",
           "k": 6,
-          "mean_log2FC": 0.5165661242349774,
-          "stouffer_z": 6.921896008142161,
-          "stouffer_padj": 1.054864571690444e-09,
-          "ribo_log2FC": -0.102452124774085,
-          "ribo_padj": 0.744681151552754
+          "mean_log2FC": 0.5166,
+          "stouffer_z": 6.9219,
+          "stouffer_padj": 1.0549e-09,
+          "ribo_log2FC": -0.1025,
+          "ribo_padj": 0.7447
         },
         {
           "gene_id": "AT1G50740",
-          "symbol": "\u2014",
+          "symbol": "—",
           "k": 6,
-          "mean_log2FC": 0.30602729480733626,
-          "stouffer_z": 6.911165201380963,
-          "stouffer_padj": 1.1289428641117007e-09,
-          "ribo_log2FC": 0.735730441083176,
-          "ribo_padj": 1.48678652945289e-05
+          "mean_log2FC": 0.306,
+          "stouffer_z": 6.9112,
+          "stouffer_padj": 1.1289e-09,
+          "ribo_log2FC": 0.7357,
+          "ribo_padj": 0
         },
         {
           "gene_id": "AT5G15950",
           "symbol": "SAMDC2",
           "k": 6,
-          "mean_log2FC": -1.1536853017947686,
-          "stouffer_z": -6.903306465336571,
-          "stouffer_padj": 1.1839734205907152e-09,
-          "ribo_log2FC": -0.65638807831918,
-          "ribo_padj": 0.61128706430067
+          "mean_log2FC": -1.1537,
+          "stouffer_z": -6.9033,
+          "stouffer_padj": 1.184e-09,
+          "ribo_log2FC": -0.6564,
+          "ribo_padj": 0.6113
         },
         {
           "gene_id": "AT2G46830",
           "symbol": "CCA1",
           "k": 6,
-          "mean_log2FC": -1.7394140871932993,
-          "stouffer_z": -6.782272791266744,
-          "stouffer_padj": 2.4696731535146557e-09,
-          "ribo_log2FC": 0.0,
-          "ribo_padj": 0.98543536387635
+          "mean_log2FC": -1.7394,
+          "stouffer_z": -6.7823,
+          "stouffer_padj": 2.4697e-09,
+          "ribo_log2FC": 0,
+          "ribo_padj": 0.9854
         },
         {
           "gene_id": "AT1G79270",
           "symbol": "ECT8",
           "k": 7,
-          "mean_log2FC": -0.36836401655086326,
-          "stouffer_z": -6.3895609023712145,
-          "stouffer_padj": 2.793965144312001e-08,
-          "ribo_log2FC": 0.0922658499756873,
-          "ribo_padj": 0.895907707560973
+          "mean_log2FC": -0.3684,
+          "stouffer_z": -6.3896,
+          "stouffer_padj": 2.794e-08,
+          "ribo_log2FC": 0.0923,
+          "ribo_padj": 0.8959
         },
         {
           "gene_id": "AT3G44990",
           "symbol": "XTH31/XTR8",
           "k": 6,
-          "mean_log2FC": -2.4474956162031614,
-          "stouffer_z": -6.2101312709340375,
-          "stouffer_padj": 8.119862528703456e-08,
-          "ribo_log2FC": -0.248121291794549,
-          "ribo_padj": 0.4759134788761
+          "mean_log2FC": -2.4475,
+          "stouffer_z": -6.2101,
+          "stouffer_padj": 8.1199e-08,
+          "ribo_log2FC": -0.2481,
+          "ribo_padj": 0.4759
         },
         {
           "gene_id": "AT5G17300",
           "symbol": "RVE1",
           "k": 6,
-          "mean_log2FC": -1.120755588974116,
-          "stouffer_z": -6.159928235268197,
-          "stouffer_padj": 1.0994219920570407e-07,
-          "ribo_log2FC": 0.0417445409445041,
-          "ribo_padj": 0.981704977768303
+          "mean_log2FC": -1.1208,
+          "stouffer_z": -6.1599,
+          "stouffer_padj": 1.0994e-07,
+          "ribo_log2FC": 0.0417,
+          "ribo_padj": 0.9817
         },
         {
           "gene_id": "AT4G37910",
           "symbol": "HSP70-9",
           "k": 7,
-          "mean_log2FC": 0.24006940764461057,
-          "stouffer_z": 5.959045485512221,
-          "stouffer_padj": 3.3898643295275184e-07,
-          "ribo_log2FC": 0.234840506839025,
-          "ribo_padj": 0.262350698966214
+          "mean_log2FC": 0.2401,
+          "stouffer_z": 5.959,
+          "stouffer_padj": 3.3899e-07,
+          "ribo_log2FC": 0.2348,
+          "ribo_padj": 0.2624
         },
         {
           "gene_id": "AT4G08950",
           "symbol": "EXO",
           "k": 6,
-          "mean_log2FC": 0.4162180017167338,
-          "stouffer_z": 5.929506614355063,
-          "stouffer_padj": 4.0062397688000166e-07,
-          "ribo_log2FC": 0.378969789784948,
-          "ribo_padj": 0.338488150966189
+          "mean_log2FC": 0.4162,
+          "stouffer_z": 5.9295,
+          "stouffer_padj": 4.0062e-07,
+          "ribo_log2FC": 0.379,
+          "ribo_padj": 0.3385
         }
       ],
       "go_bp_up": [
@@ -1699,57 +1699,57 @@
           "id": "GO:0006457",
           "description": "protein folding",
           "gene_ratio": "5/48",
-          "fold_enrichment": 14.023771367521368,
-          "pvalue": 2.805839011154367e-05
+          "fold_enrichment": 14.0238,
+          "pvalue": 0
         },
         {
           "id": "GO:0006526",
           "description": "L-arginine biosynthetic process",
           "gene_ratio": "2/48",
-          "fold_enrichment": 87.50833333333333,
-          "pvalue": 0.0002274972904734363
+          "fold_enrichment": 87.5083,
+          "pvalue": 0.0002
         },
         {
           "id": "GO:0001731",
           "description": "formation of translation preinitiation complex",
           "gene_ratio": "2/48",
-          "fold_enrichment": 72.9236111111111,
-          "pvalue": 0.0003326901167151316
+          "fold_enrichment": 72.9236,
+          "pvalue": 0.0003
         },
         {
           "id": "GO:0051604",
           "description": "protein maturation",
           "gene_ratio": "5/48",
-          "fold_enrichment": 8.132744733581166,
-          "pvalue": 0.0003626087615280207
+          "fold_enrichment": 8.1327,
+          "pvalue": 0.0004
         },
         {
           "id": "GO:0006525",
           "description": "arginine metabolic process",
           "gene_ratio": "2/48",
-          "fold_enrichment": 62.50595238095238,
-          "pvalue": 0.00045737242867871687
+          "fold_enrichment": 62.506,
+          "pvalue": 0.0005
         },
         {
           "id": "GO:0031126",
           "description": "sno(s)RNA 3'-end processing",
           "gene_ratio": "2/48",
-          "fold_enrichment": 58.33888888888889,
-          "pvalue": 0.000526968118241381
+          "fold_enrichment": 58.3389,
+          "pvalue": 0.0005
         },
         {
           "id": "GO:0016074",
           "description": "sno(s)RNA metabolic process",
           "gene_ratio": "2/48",
-          "fold_enrichment": 43.75416666666666,
-          "pvalue": 0.0009466344858160882
+          "fold_enrichment": 43.7542,
+          "pvalue": 0.0009
         },
         {
           "id": "GO:0043144",
           "description": "sno(s)RNA processing",
           "gene_ratio": "2/48",
-          "fold_enrichment": 43.75416666666666,
-          "pvalue": 0.0009466344858160882
+          "fold_enrichment": 43.7542,
+          "pvalue": 0.0009
         }
       ]
     },
@@ -1757,308 +1757,308 @@
       {
         "bulk_study": "CRA028515|ROOT_clino3D_vs_1g|RNA",
         "n_shared_genes": 5200,
-        "spearman_rho": 0.31599353194104446,
-        "spearman_p": 6.39092335606654e-121,
+        "spearman_rho": 0.316,
+        "spearman_p": 6.3909e-121,
         "n_both_sig": 1438,
-        "same_dir_frac": 0.7357440890125174
+        "same_dir_frac": 0.7357
       },
       {
         "bulk_study": "CRA028542|ROOT_clino3D_vs_1g|RIBO",
         "n_shared_genes": 5200,
-        "spearman_rho": 0.08936268556573174,
-        "spearman_p": 1.0793076279128774e-10,
+        "spearman_rho": 0.0894,
+        "spearman_p": 1.0793e-10,
         "n_both_sig": 265,
-        "same_dir_frac": 0.5962264150943396
+        "same_dir_frac": 0.5962
       },
       {
         "bulk_study": "DRA013338|pooled_SMG0.5h_vs_1g|RNA",
         "n_shared_genes": 998,
-        "spearman_rho": -0.17543754651872592,
-        "spearman_p": 2.4239682485766942e-08,
+        "spearman_rho": -0.1754,
+        "spearman_p": 2.424e-08,
         "n_both_sig": 402,
-        "same_dir_frac": 0.29850746268656714
+        "same_dir_frac": 0.2985
       },
       {
         "bulk_study": "DRA013338|pooled_SMG0h_vs_1g|RNA",
         "n_shared_genes": 998,
-        "spearman_rho": -0.20496698651202244,
-        "spearman_p": 6.295641754798679e-11,
+        "spearman_rho": -0.205,
+        "spearman_p": 6.2956e-11,
         "n_both_sig": 376,
-        "same_dir_frac": 0.3058510638297872
+        "same_dir_frac": 0.3059
       },
       {
         "bulk_study": "DRA013338|pooled_SMG1.5h_vs_1g|RNA",
         "n_shared_genes": 998,
-        "spearman_rho": 0.07568918095889793,
-        "spearman_p": 0.016777764905625304,
+        "spearman_rho": 0.0757,
+        "spearman_p": 0.0168,
         "n_both_sig": 232,
-        "same_dir_frac": 0.5258620689655172
+        "same_dir_frac": 0.5259
       },
       {
         "bulk_study": "DRA013338|pooled_SMG3h_vs_1g|RNA",
         "n_shared_genes": 998,
-        "spearman_rho": 0.15885315047129148,
-        "spearman_p": 4.55603707581088e-07,
+        "spearman_rho": 0.1589,
+        "spearman_p": 4.556e-07,
         "n_both_sig": 219,
-        "same_dir_frac": 0.6712328767123288
+        "same_dir_frac": 0.6712
       },
       {
         "bulk_study": "DRA013338|qsor1_NIL_SMG0.5h_vs_1g|RNA",
         "n_shared_genes": 998,
-        "spearman_rho": -0.1344860678673741,
-        "spearman_p": 2.0204232629363782e-05,
+        "spearman_rho": -0.1345,
+        "spearman_p": 0,
         "n_both_sig": 262,
-        "same_dir_frac": 0.25190839694656486
+        "same_dir_frac": 0.2519
       },
       {
         "bulk_study": "DRA013338|qsor1_NIL_SMG0h_vs_1g|RNA",
         "n_shared_genes": 998,
-        "spearman_rho": -0.1716099148094533,
-        "spearman_p": 4.895213175822073e-08,
+        "spearman_rho": -0.1716,
+        "spearman_p": 4.8952e-08,
         "n_both_sig": 222,
-        "same_dir_frac": 0.2927927927927928
+        "same_dir_frac": 0.2928
       },
       {
         "bulk_study": "DRA013338|qsor1_NIL_SMG1.5h_vs_1g|RNA",
         "n_shared_genes": 998,
-        "spearman_rho": 0.1563813588967206,
-        "spearman_p": 6.882559571685089e-07,
+        "spearman_rho": 0.1564,
+        "spearman_p": 6.8826e-07,
         "n_both_sig": 112,
-        "same_dir_frac": 0.5982142857142857
+        "same_dir_frac": 0.5982
       },
       {
         "bulk_study": "DRA013338|qsor1_NIL_SMG3h_vs_1g|RNA",
         "n_shared_genes": 998,
-        "spearman_rho": 0.2036044703948214,
-        "spearman_p": 8.461626051026117e-11,
+        "spearman_rho": 0.2036,
+        "spearman_p": 8.4616e-11,
         "n_both_sig": 109,
-        "same_dir_frac": 0.7614678899082569
+        "same_dir_frac": 0.7615
       },
       {
         "bulk_study": "DRA013338|Sasanishiki_SMG0.5h_vs_1g|RNA",
         "n_shared_genes": 998,
-        "spearman_rho": -0.19375435398856364,
-        "spearman_p": 6.750595237532571e-10,
+        "spearman_rho": -0.1938,
+        "spearman_p": 6.7506e-10,
         "n_both_sig": 193,
-        "same_dir_frac": 0.2538860103626943
+        "same_dir_frac": 0.2539
       },
       {
         "bulk_study": "DRA013338|Sasanishiki_SMG0h_vs_1g|RNA",
         "n_shared_genes": 998,
-        "spearman_rho": -0.21813688913786802,
-        "spearman_p": 3.2465020525200137e-12,
+        "spearman_rho": -0.2181,
+        "spearman_p": 3.2465e-12,
         "n_both_sig": 237,
-        "same_dir_frac": 0.26582278481012656
+        "same_dir_frac": 0.2658
       },
       {
         "bulk_study": "DRA013338|Sasanishiki_SMG1.5h_vs_1g|RNA",
         "n_shared_genes": 998,
-        "spearman_rho": -0.019790105057932588,
-        "spearman_p": 0.5323192371987678,
+        "spearman_rho": -0.0198,
+        "spearman_p": 0.5323,
         "n_both_sig": 89,
-        "same_dir_frac": 0.3707865168539326
+        "same_dir_frac": 0.3708
       },
       {
         "bulk_study": "DRA013338|Sasanishiki_SMG3h_vs_1g|RNA",
         "n_shared_genes": 998,
-        "spearman_rho": 0.06154271368149475,
-        "spearman_p": 0.051942453069253006,
+        "spearman_rho": 0.0615,
+        "spearman_p": 0.0519,
         "n_both_sig": 105,
-        "same_dir_frac": 0.5904761904761905
+        "same_dir_frac": 0.5905
       },
       {
         "bulk_study": "OSD-120|CARA_Col0_Dark_FLT_vs_GC|RNA",
         "n_shared_genes": 5225,
-        "spearman_rho": -0.23482589284328156,
-        "spearman_p": 2.183188673672415e-66,
+        "spearman_rho": -0.2348,
+        "spearman_p": 2.1832e-66,
         "n_both_sig": 18,
-        "same_dir_frac": 0.3888888888888889
+        "same_dir_frac": 0.3889
       },
       {
         "bulk_study": "OSD-120|CARA_Col0_Light_FLT_vs_GC|RNA",
         "n_shared_genes": 5225,
-        "spearman_rho": 0.009786149859645137,
-        "spearman_p": 0.47942273746990816,
+        "spearman_rho": 0.0098,
+        "spearman_p": 0.4794,
         "n_both_sig": 92,
-        "same_dir_frac": 0.40217391304347827
+        "same_dir_frac": 0.4022
       },
       {
         "bulk_study": "OSD-193|Col0_Root_8d_FLT_vs_GC|RNA",
         "n_shared_genes": 5231,
-        "spearman_rho": 0.34720536809813457,
-        "spearman_p": 4.3606992184176214e-148,
+        "spearman_rho": 0.3472,
+        "spearman_p": 4.3607e-148,
         "n_both_sig": 160,
         "same_dir_frac": 0.75
       },
       {
         "bulk_study": "OSD-251|FLT_uG_vs_FLT_1G|RNA",
         "n_shared_genes": 5217,
-        "spearman_rho": 0.07976126897597396,
-        "spearman_p": 7.980346000721168e-09,
+        "spearman_rho": 0.0798,
+        "spearman_p": 7.9803e-09,
         "n_both_sig": 3,
-        "same_dir_frac": 0.0
+        "same_dir_frac": 0
       },
       {
         "bulk_study": "OSD-565|LEAF_clino4min_vs_static|RNA",
         "n_shared_genes": 5221,
-        "spearman_rho": -0.043606753321198,
-        "spearman_p": 0.0016236994991403238,
+        "spearman_rho": -0.0436,
+        "spearman_p": 0.0016,
         "n_both_sig": 125,
         "same_dir_frac": 0.576
       },
       {
         "bulk_study": "OSD-565|ROOT_clino4min_vs_static|RNA",
         "n_shared_genes": 5221,
-        "spearman_rho": 0.315957612296894,
-        "spearman_p": 2.2574355882939105e-121,
+        "spearman_rho": 0.316,
+        "spearman_p": 2.2574e-121,
         "n_both_sig": 90,
-        "same_dir_frac": 0.8888888888888888
+        "same_dir_frac": 0.8889
       }
     ],
     "module_score_shifts": [
       {
         "cell_type": "Columella",
         "signature": "Conserved_RPM_Down1",
-        "mean_CK": -0.030171188421370034,
-        "mean_3D": -0.03030023473013265,
-        "delta_3D_minus_CK": -0.00012904630876261688,
-        "wilcox_padj": 0.036635532029974806
+        "mean_CK": -0.0302,
+        "mean_3D": -0.0303,
+        "delta_3D_minus_CK": -0.0001,
+        "wilcox_padj": 0.0366
       },
       {
         "cell_type": "Cortex",
         "signature": "Conserved_RPM_Down1",
-        "mean_CK": 0.003456881815203035,
-        "mean_3D": -0.0008455542046552255,
-        "delta_3D_minus_CK": -0.004302436019858261,
-        "wilcox_padj": 0.046223349780791456
+        "mean_CK": 0.0035,
+        "mean_3D": -0.0008,
+        "delta_3D_minus_CK": -0.0043,
+        "wilcox_padj": 0.0462
       },
       {
         "cell_type": "Endodermis",
         "signature": "Conserved_RPM_Down1",
-        "mean_CK": 0.02420366332492755,
-        "mean_3D": 0.017126675631083915,
-        "delta_3D_minus_CK": -0.007076987693843635,
-        "wilcox_padj": 0.11620546321051745
+        "mean_CK": 0.0242,
+        "mean_3D": 0.0171,
+        "delta_3D_minus_CK": -0.0071,
+        "wilcox_padj": 0.1162
       },
       {
         "cell_type": "Pericycle",
         "signature": "Conserved_RPM_Down1",
-        "mean_CK": 0.028360773010924042,
-        "mean_3D": 0.016165445029900007,
-        "delta_3D_minus_CK": -0.012195327981024035,
-        "wilcox_padj": 2.864828497973207e-14
+        "mean_CK": 0.0284,
+        "mean_3D": 0.0162,
+        "delta_3D_minus_CK": -0.0122,
+        "wilcox_padj": 2.8648e-14
       },
       {
         "cell_type": "LRC",
         "signature": "Conserved_RPM_Down1",
-        "mean_CK": -0.016173298904144377,
-        "mean_3D": -0.03362880900808098,
-        "delta_3D_minus_CK": -0.017455510103936606,
-        "wilcox_padj": 6.478560317682618e-116
+        "mean_CK": -0.0162,
+        "mean_3D": -0.0336,
+        "delta_3D_minus_CK": -0.0175,
+        "wilcox_padj": 6.4786e-116
       },
       {
         "cell_type": "Vascular",
         "signature": "Conserved_RPM_Down1",
-        "mean_CK": 0.035345942536176796,
-        "mean_3D": 0.016867565023873984,
-        "delta_3D_minus_CK": -0.018478377512302812,
-        "wilcox_padj": 1.4882663504768663e-16
+        "mean_CK": 0.0353,
+        "mean_3D": 0.0169,
+        "delta_3D_minus_CK": -0.0185,
+        "wilcox_padj": 1.4883e-16
       },
       {
         "cell_type": "Atrichoblast",
         "signature": "Conserved_RPM_Down1",
-        "mean_CK": -0.02421405946488246,
-        "mean_3D": -0.05167857980245583,
-        "delta_3D_minus_CK": -0.027464520337573375,
-        "wilcox_padj": 3.1082700990808664e-97
+        "mean_CK": -0.0242,
+        "mean_3D": -0.0517,
+        "delta_3D_minus_CK": -0.0275,
+        "wilcox_padj": 3.1083e-97
       },
       {
         "cell_type": "Trichoblast",
         "signature": "Conserved_RPM_Down1",
-        "mean_CK": 0.005945722545444555,
-        "mean_3D": -0.025140501830766916,
-        "delta_3D_minus_CK": -0.03108622437621147,
-        "wilcox_padj": 3.799425333269363e-45
+        "mean_CK": 0.0059,
+        "mean_3D": -0.0251,
+        "delta_3D_minus_CK": -0.0311,
+        "wilcox_padj": 3.7994e-45
       },
       {
         "cell_type": "QC",
         "signature": "Conserved_RPM_Down1",
-        "mean_CK": 0.040295608730040774,
-        "mean_3D": -0.009084601559032884,
-        "delta_3D_minus_CK": -0.04938021028907366,
-        "wilcox_padj": 3.4334856311918644e-27
+        "mean_CK": 0.0403,
+        "mean_3D": -0.0091,
+        "delta_3D_minus_CK": -0.0494,
+        "wilcox_padj": 3.4335e-27
       },
       {
         "cell_type": "QC",
         "signature": "Conserved_RPM_Up1",
-        "mean_CK": -0.03241708853015988,
-        "mean_3D": 0.07710712417407961,
-        "delta_3D_minus_CK": 0.10952421270423948,
-        "wilcox_padj": 0.0
+        "mean_CK": -0.0324,
+        "mean_3D": 0.0771,
+        "delta_3D_minus_CK": 0.1095,
+        "wilcox_padj": 0
       },
       {
         "cell_type": "LRC",
         "signature": "Conserved_RPM_Up1",
-        "mean_CK": 0.032995300892664274,
-        "mean_3D": 0.11310853322844824,
-        "delta_3D_minus_CK": 0.08011323233578396,
-        "wilcox_padj": 0.0
+        "mean_CK": 0.033,
+        "mean_3D": 0.1131,
+        "delta_3D_minus_CK": 0.0801,
+        "wilcox_padj": 0
       },
       {
         "cell_type": "Atrichoblast",
         "signature": "Conserved_RPM_Up1",
-        "mean_CK": 0.02616926836541628,
-        "mean_3D": 0.10403804088193205,
-        "delta_3D_minus_CK": 0.07786877251651578,
-        "wilcox_padj": 0.0
+        "mean_CK": 0.0262,
+        "mean_3D": 0.104,
+        "delta_3D_minus_CK": 0.0779,
+        "wilcox_padj": 0
       },
       {
         "cell_type": "Trichoblast",
         "signature": "Conserved_RPM_Up1",
-        "mean_CK": 0.017773128163065643,
-        "mean_3D": 0.056497799017852096,
-        "delta_3D_minus_CK": 0.03872467085478645,
-        "wilcox_padj": 1.6452206264006008e-10
+        "mean_CK": 0.0178,
+        "mean_3D": 0.0565,
+        "delta_3D_minus_CK": 0.0387,
+        "wilcox_padj": 1.6452e-10
       },
       {
         "cell_type": "Cortex",
         "signature": "Conserved_RPM_Up1",
-        "mean_CK": -0.06444798516445303,
-        "mean_3D": -0.03777989449621211,
-        "delta_3D_minus_CK": 0.026668090668240926,
-        "wilcox_padj": 0.03358429219444375
+        "mean_CK": -0.0644,
+        "mean_3D": -0.0378,
+        "delta_3D_minus_CK": 0.0267,
+        "wilcox_padj": 0.0336
       },
       {
         "cell_type": "Columella",
         "signature": "Conserved_RPM_Up1",
-        "mean_CK": 0.03320646615339713,
-        "mean_3D": 0.047686263704043746,
-        "delta_3D_minus_CK": 0.014479797550646614,
-        "wilcox_padj": 0.028647086350829295
+        "mean_CK": 0.0332,
+        "mean_3D": 0.0477,
+        "delta_3D_minus_CK": 0.0145,
+        "wilcox_padj": 0.0286
       },
       {
         "cell_type": "Endodermis",
         "signature": "Conserved_RPM_Up1",
-        "mean_CK": -0.07381204049098229,
-        "mean_3D": -0.07106786226610955,
-        "delta_3D_minus_CK": 0.0027441782248727453,
-        "wilcox_padj": 0.502567743789385
+        "mean_CK": -0.0738,
+        "mean_3D": -0.0711,
+        "delta_3D_minus_CK": 0.0027,
+        "wilcox_padj": 0.5026
       },
       {
         "cell_type": "Pericycle",
         "signature": "Conserved_RPM_Up1",
-        "mean_CK": -0.021790983867506154,
-        "mean_3D": -0.04819535429959526,
-        "delta_3D_minus_CK": -0.026404370432089107,
-        "wilcox_padj": 2.0512787599955703e-25
+        "mean_CK": -0.0218,
+        "mean_3D": -0.0482,
+        "delta_3D_minus_CK": -0.0264,
+        "wilcox_padj": 2.0513e-25
       },
       {
         "cell_type": "Vascular",
         "signature": "Conserved_RPM_Up1",
-        "mean_CK": -0.033286843751612276,
-        "mean_3D": -0.07141904505247004,
-        "delta_3D_minus_CK": -0.03813220130085777,
-        "wilcox_padj": 1.5432853664413473e-23
+        "mean_CK": -0.0333,
+        "mean_3D": -0.0714,
+        "delta_3D_minus_CK": -0.0381,
+        "wilcox_padj": 1.5433e-23
       }
     ]
   }

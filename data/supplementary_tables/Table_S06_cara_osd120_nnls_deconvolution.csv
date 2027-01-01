@@ -1,325 +1,325 @@
 sample,cell_type,fraction,fit_r,condition,genotype,flight,light
-Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,Atrichoblast,0.4331207744900156,0.3195746007712277,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,Columella,0.1522926774627121,0.3195746007712277,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,Cortex,0.1501118227794389,0.3195746007712277,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,Endodermis,0.0,0.3195746007712277,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,LRC,0.0,0.3195746007712277,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,Pericycle,0.2495432431091779,0.3195746007712277,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,QC,0.0,0.3195746007712277,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,Trichoblast,0.0,0.3195746007712277,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,Vascular,0.0149314821586553,0.3195746007712277,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,Atrichoblast,0.4331207744900156,0.31957460077122773,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,Columella,0.1522926774627121,0.31957460077122773,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,Cortex,0.1501118227794389,0.31957460077122773,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,Endodermis,0.0,0.31957460077122773,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,LRC,0.0,0.31957460077122773,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,Pericycle,0.24954324310917794,0.31957460077122773,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,QC,0.0,0.31957460077122773,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,Trichoblast,0.0,0.31957460077122773,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13,Vascular,0.014931482158655328,0.31957460077122773,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
 Atha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13,Atrichoblast,0.5452232592320392,0.4980533773419231,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13,Columella,0.0407204415618609,0.4980533773419231,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13,Cortex,0.1311805717191608,0.4980533773419231,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13,Endodermis,0.0179366099181947,0.4980533773419231,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13,Columella,0.04072044156186096,0.4980533773419231,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13,Cortex,0.13118057171916087,0.4980533773419231,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13,Endodermis,0.01793660991819475,0.4980533773419231,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
 Atha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13,LRC,0.0,0.4980533773419231,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
 Atha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13,Pericycle,0.224839517059726,0.4980533773419231,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
 Atha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13,QC,0.0,0.4980533773419231,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13,Trichoblast,0.0024884418451388,0.4980533773419231,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13,Vascular,0.0376111586638793,0.4980533773419231,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,Atrichoblast,0.6294583456345834,0.4921695752593739,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,Columella,0.0913708420586795,0.4921695752593739,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,Cortex,0.1193018121493854,0.4921695752593739,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,Endodermis,0.0,0.4921695752593739,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,LRC,0.0,0.4921695752593739,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,Pericycle,0.1598690001573517,0.4921695752593739,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,QC,0.0,0.4921695752593739,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,Trichoblast,0.0,0.4921695752593739,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,Vascular,0.0,0.4921695752593739,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13,Trichoblast,0.0024884418451388934,0.4980533773419231,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13,Vascular,0.037611158663879395,0.4980533773419231,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,Atrichoblast,0.6294583456345834,0.49216957525937394,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,Columella,0.09137084205867955,0.49216957525937394,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,Cortex,0.11930181214938543,0.49216957525937394,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,Endodermis,0.0,0.49216957525937394,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,LRC,0.0,0.49216957525937394,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,Pericycle,0.15986900015735175,0.49216957525937394,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,QC,0.0,0.49216957525937394,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,Trichoblast,0.0,0.49216957525937394,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13,Vascular,0.0,0.49216957525937394,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
 Atha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13,Atrichoblast,0.5369192490047722,0.5437245558782648,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
 Atha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13,Columella,0.0680376978258525,0.5437245558782648,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13,Cortex,0.2294972284614329,0.5437245558782648,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13,Endodermis,0.0093461502362957,0.5437245558782648,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13,Cortex,0.22949722846143292,0.5437245558782648,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13,Endodermis,0.009346150236295713,0.5437245558782648,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
 Atha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13,LRC,0.0,0.5437245558782648,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
 Atha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13,Pericycle,0.1128488494373561,0.5437245558782648,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13,QC,0.003200464562898,0.5437245558782648,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13,QC,0.003200464562898024,0.5437245558782648,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
 Atha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13,Trichoblast,0.0,0.5437245558782648,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13,Vascular,0.0401503604713924,0.5437245558782648,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13,Vascular,0.04015036047139245,0.5437245558782648,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
 Atha_Ws_root_GC_Alight_Rep3_GSM2493764_Day13,Atrichoblast,0.4001819976297639,0.3271976636391184,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep3_GSM2493764_Day13,Columella,0.0912162020478432,0.3271976636391184,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep3_GSM2493764_Day13,Cortex,0.1336906802532703,0.3271976636391184,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep3_GSM2493764_Day13,Endodermis,0.0156442812957191,0.3271976636391184,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep3_GSM2493764_Day13,Columella,0.09121620204784327,0.3271976636391184,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep3_GSM2493764_Day13,Cortex,0.13369068025327033,0.3271976636391184,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Ws_root_GC_Alight_Rep3_GSM2493764_Day13,Endodermis,0.01564428129571916,0.3271976636391184,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
 Atha_Ws_root_GC_Alight_Rep3_GSM2493764_Day13,LRC,0.0,0.3271976636391184,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
 Atha_Ws_root_GC_Alight_Rep3_GSM2493764_Day13,Pericycle,0.309521503994707,0.3271976636391184,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
 Atha_Ws_root_GC_Alight_Rep3_GSM2493764_Day13,QC,0.0,0.3271976636391184,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
 Atha_Ws_root_GC_Alight_Rep3_GSM2493764_Day13,Trichoblast,0.0,0.3271976636391184,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Ws_root_GC_Alight_Rep3_GSM2493764_Day13,Vascular,0.0497453347786962,0.3271976636391184,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,Atrichoblast,0.4300982524498327,0.3051807579682777,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,Columella,0.1238249349304816,0.3051807579682777,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,Cortex,0.0374992738547973,0.3051807579682777,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,Endodermis,0.1705241301801565,0.3051807579682777,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,LRC,0.0,0.3051807579682777,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,Pericycle,0.1987503310334817,0.3051807579682777,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,QC,0.0,0.3051807579682777,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,Trichoblast,0.0,0.3051807579682777,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,Vascular,0.03930307755125,0.3051807579682777,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,Atrichoblast,0.2256393477391744,0.2298252911358224,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,Columella,0.0678204842970454,0.2298252911358224,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,Cortex,0.1146975501775271,0.2298252911358224,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,Endodermis,0.1679721988260472,0.2298252911358224,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,LRC,0.0,0.2298252911358224,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,Pericycle,0.3481847778722246,0.2298252911358224,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,QC,0.0146873259608582,0.2298252911358224,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,Trichoblast,0.0169368565454581,0.2298252911358224,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,Vascular,0.0440614585816646,0.2298252911358224,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Ws_root_GC_Alight_Rep3_GSM2493764_Day13,Vascular,0.04974533477869625,0.3271976636391184,Wassilewskija.ecotype...Ground.Control...Light.Treatment,Ws,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,Atrichoblast,0.4300982524498327,0.30518075796827776,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,Columella,0.1238249349304816,0.30518075796827776,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,Cortex,0.03749927385479734,0.30518075796827776,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,Endodermis,0.1705241301801565,0.30518075796827776,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,LRC,0.0,0.30518075796827776,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,Pericycle,0.19875033103348175,0.30518075796827776,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,QC,0.0,0.30518075796827776,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,Trichoblast,0.0,0.30518075796827776,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13,Vascular,0.03930307755125009,0.30518075796827776,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,Atrichoblast,0.22563934773917446,0.22982529113582245,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,Columella,0.06782048429704547,0.22982529113582245,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,Cortex,0.1146975501775271,0.22982529113582245,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,Endodermis,0.16797219882604725,0.22982529113582245,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,LRC,0.0,0.22982529113582245,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,Pericycle,0.3481847778722246,0.22982529113582245,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,QC,0.014687325960858214,0.22982529113582245,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,Trichoblast,0.016936856545458172,0.22982529113582245,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13,Vascular,0.04406145858166467,0.22982529113582245,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
 Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,Atrichoblast,0.3296962762539696,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,Columella,0.111577030022896,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,Cortex,0.1555792532769647,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,Endodermis,0.0193159002722625,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,Columella,0.11157703002289603,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,Cortex,0.15557925327696479,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,Endodermis,0.019315900272262588,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
 Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,LRC,0.0,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,Pericycle,0.3132771085433297,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,QC,0.0130549110997968,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,Pericycle,0.31327710854332974,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,QC,0.013054911099796878,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
 Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,Trichoblast,0.0,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
-Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,Vascular,0.0574995205307804,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
+Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13,Vascular,0.057499520530780404,0.3266894028679883,Col.0.PhyD...Ground.Control...Light.Treatment,Col-0 phyD,GC,Light
 Atha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13,Atrichoblast,0.6764165193379592,0.5622461311293419,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13,Columella,0.0724359766520555,0.5622461311293419,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13,Cortex,0.1127343771383683,0.5622461311293419,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13,Endodermis,0.0325222777815129,0.5622461311293419,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13,Columella,0.07243597665205558,0.5622461311293419,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13,Cortex,0.11273437713836834,0.5622461311293419,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13,Endodermis,0.03252227778151297,0.5622461311293419,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
 Atha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13,LRC,0.0,0.5622461311293419,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13,Pericycle,0.0699182982185988,0.5622461311293419,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13,Pericycle,0.06991829821859882,0.5622461311293419,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
 Atha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13,QC,0.0,0.5622461311293419,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
 Atha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13,Trichoblast,0.0,0.5622461311293419,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13,Vascular,0.0359725508715049,0.5622461311293419,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13,Vascular,0.03597255087150497,0.5622461311293419,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
 Atha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13,Atrichoblast,0.7740396137867973,0.5715037003628941,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13,Columella,0.1339327938746564,0.5715037003628941,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13,Cortex,0.0550549288407613,0.5715037003628941,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13,Endodermis,0.0100700612143539,0.5715037003628941,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13,Columella,0.13393279387465648,0.5715037003628941,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13,Cortex,0.05505492884076132,0.5715037003628941,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13,Endodermis,0.010070061214353906,0.5715037003628941,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
 Atha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13,LRC,0.0,0.5715037003628941,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13,Pericycle,0.0133291090715416,0.5715037003628941,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13,Pericycle,0.013329109071541672,0.5715037003628941,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
 Atha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13,QC,0.0,0.5715037003628941,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
 Atha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13,Trichoblast,0.0,0.5715037003628941,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
 Atha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13,Vascular,0.0135734932118893,0.5715037003628941,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,Atrichoblast,0.517852884384786,0.3867944366005625,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,Columella,0.0371162690911932,0.3867944366005625,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,Cortex,0.0474775543983763,0.3867944366005625,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,Endodermis,0.2025811828142988,0.3867944366005625,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,LRC,0.0,0.3867944366005625,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,Pericycle,0.1121518346631586,0.3867944366005625,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,QC,0.0,0.3867944366005625,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,Trichoblast,0.0,0.3867944366005625,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
-Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,Vascular,0.0828202746481867,0.3867944366005625,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,Atrichoblast,0.517852884384786,0.38679443660056256,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,Columella,0.03711626909119326,0.38679443660056256,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,Cortex,0.04747755439837637,0.38679443660056256,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,Endodermis,0.20258118281429888,0.38679443660056256,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,LRC,0.0,0.38679443660056256,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,Pericycle,0.11215183466315866,0.38679443660056256,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,QC,0.0,0.38679443660056256,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,Trichoblast,0.0,0.38679443660056256,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
+Atha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13,Vascular,0.08282027464818678,0.38679443660056256,Col.0...Ground.Control...Dark.Treatment,Col-0,GC,Dark
 Atha_Ws_root_GC_dark_Rep1_GSM2493771_Day13,Atrichoblast,0.7142729118389662,0.541104592424244,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
-Atha_Ws_root_GC_dark_Rep1_GSM2493771_Day13,Columella,0.1008247107397011,0.541104592424244,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
+Atha_Ws_root_GC_dark_Rep1_GSM2493771_Day13,Columella,0.10082471073970113,0.541104592424244,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep1_GSM2493771_Day13,Cortex,0.1823731583759535,0.541104592424244,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep1_GSM2493771_Day13,Endodermis,0.0,0.541104592424244,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep1_GSM2493771_Day13,LRC,0.0,0.541104592424244,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep1_GSM2493771_Day13,Pericycle,0.0,0.541104592424244,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep1_GSM2493771_Day13,QC,0.0,0.541104592424244,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep1_GSM2493771_Day13,Trichoblast,0.0,0.541104592424244,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
-Atha_Ws_root_GC_dark_Rep1_GSM2493771_Day13,Vascular,0.0025292190453792,0.541104592424244,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
+Atha_Ws_root_GC_dark_Rep1_GSM2493771_Day13,Vascular,0.0025292190453792243,0.541104592424244,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep2_GSM2493772_Day13,Atrichoblast,0.7841624240143593,0.6186802282789025,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
-Atha_Ws_root_GC_dark_Rep2_GSM2493772_Day13,Columella,0.0371478005272767,0.6186802282789025,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
-Atha_Ws_root_GC_dark_Rep2_GSM2493772_Day13,Cortex,0.115858650493371,0.6186802282789025,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
+Atha_Ws_root_GC_dark_Rep2_GSM2493772_Day13,Columella,0.03714780052727671,0.6186802282789025,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
+Atha_Ws_root_GC_dark_Rep2_GSM2493772_Day13,Cortex,0.11585865049337107,0.6186802282789025,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep2_GSM2493772_Day13,Endodermis,0.0,0.6186802282789025,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep2_GSM2493772_Day13,LRC,0.0,0.6186802282789025,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
-Atha_Ws_root_GC_dark_Rep2_GSM2493772_Day13,Pericycle,0.0435376043125549,0.6186802282789025,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
+Atha_Ws_root_GC_dark_Rep2_GSM2493772_Day13,Pericycle,0.043537604312554955,0.6186802282789025,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep2_GSM2493772_Day13,QC,0.0,0.6186802282789025,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep2_GSM2493772_Day13,Trichoblast,0.0,0.6186802282789025,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
-Atha_Ws_root_GC_dark_Rep2_GSM2493772_Day13,Vascular,0.0192935206524379,0.6186802282789025,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
+Atha_Ws_root_GC_dark_Rep2_GSM2493772_Day13,Vascular,0.019293520652437918,0.6186802282789025,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13,Atrichoblast,0.6053300689056687,0.5161759206792857,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
-Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13,Columella,0.0719431660917212,0.5161759206792857,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
+Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13,Columella,0.07194316609172122,0.5161759206792857,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13,Cortex,0.0924922266483766,0.5161759206792857,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
-Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13,Endodermis,0.0181265245530915,0.5161759206792857,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
+Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13,Endodermis,0.018126524553091546,0.5161759206792857,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13,LRC,0.0,0.5161759206792857,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
-Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13,Pericycle,0.1586610448253813,0.5161759206792857,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
+Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13,Pericycle,0.15866104482538132,0.5161759206792857,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13,QC,0.0,0.5161759206792857,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13,Trichoblast,0.0,0.5161759206792857,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
-Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13,Vascular,0.0534469689757605,0.5161759206792857,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
+Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13,Vascular,0.053446968975760525,0.5161759206792857,Wassilewskija.ecotype...Ground.Control...Dark.Treatment,Ws,GC,Dark
 Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,Atrichoblast,0.3203419420496315,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,Columella,0.1150707273201901,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,Cortex,0.2593418114561006,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,Columella,0.11507072732019019,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,Cortex,0.25934181145610063,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
 Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,Endodermis,0.06913355059055,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
 Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,LRC,0.0,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,Pericycle,0.1419053630247622,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,QC,0.0187556613792823,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,Trichoblast,0.0166486517985238,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,Vascular,0.058802292380959,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,Pericycle,0.14190536302476228,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,QC,0.01875566137928231,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,Trichoblast,0.01664865179852389,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13,Vascular,0.05880229238095903,0.299664781648287,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
 Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775_Day13,Atrichoblast,0.4828938685493559,0.3190876285536894,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
 Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775_Day13,Columella,0.0695763075528521,0.3190876285536894,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775_Day13,Cortex,0.0964891689830559,0.3190876285536894,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775_Day13,Endodermis,0.2807823520266674,0.3190876285536894,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775_Day13,Cortex,0.09648916898305591,0.3190876285536894,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775_Day13,Endodermis,0.28078235202666746,0.3190876285536894,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
 Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775_Day13,LRC,0.0,0.3190876285536894,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775_Day13,Pericycle,0.0496902570655426,0.3190876285536894,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775_Day13,Pericycle,0.049690257065542684,0.3190876285536894,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
 Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775_Day13,QC,0.0,0.3190876285536894,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
 Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775_Day13,Trichoblast,0.0,0.3190876285536894,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775_Day13,Vascular,0.0205680458225258,0.3190876285536894,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775_Day13,Vascular,0.020568045822525884,0.3190876285536894,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
 Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13,Atrichoblast,0.4800690972139984,0.3593535090569441,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13,Columella,0.0616153727416303,0.3593535090569441,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13,Cortex,0.0469925666458836,0.3593535090569441,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13,Endodermis,0.2612215784143641,0.3593535090569441,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13,Columella,0.06161537274163036,0.3593535090569441,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13,Cortex,0.04699256664588365,0.3593535090569441,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13,Endodermis,0.26122157841436416,0.3593535090569441,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
 Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13,LRC,0.0,0.3593535090569441,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13,Pericycle,0.0973044336756858,0.3593535090569441,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13,Pericycle,0.09730443367568589,0.3593535090569441,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
 Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13,QC,0.0,0.3593535090569441,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
 Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13,Trichoblast,0.0,0.3593535090569441,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13,Vascular,0.0527969513084377,0.3593535090569441,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
-Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,Atrichoblast,0.4191101188004102,0.3513113664048907,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,Columella,0.1542871710252345,0.3513113664048907,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,Cortex,0.1720172132205086,0.3513113664048907,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,Endodermis,0.0115505674410991,0.3513113664048907,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,LRC,0.0,0.3513113664048907,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,Pericycle,0.2162214208141631,0.3513113664048907,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,QC,0.0,0.3513113664048907,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,Trichoblast,0.0012047253298838,0.3513113664048907,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,Vascular,0.0256087833687007,0.3513113664048907,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,Atrichoblast,0.3639277177142042,0.2574117370572139,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,Columella,0.10529566733312,0.2574117370572139,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,Cortex,0.1400830179779887,0.2574117370572139,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,Endodermis,0.0,0.2574117370572139,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,LRC,0.0,0.2574117370572139,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,Pericycle,0.3086574215439954,0.2574117370572139,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,QC,0.0,0.2574117370572139,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,Trichoblast,0.0305502628124277,0.2574117370572139,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,Vascular,0.0514859126182638,0.2574117370572139,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,Atrichoblast,0.5518267534077332,0.4915221317153547,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,Columella,0.0698151403758297,0.4915221317153547,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,Cortex,0.1087172871462224,0.4915221317153547,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,Endodermis,0.0164927277865065,0.4915221317153547,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,LRC,0.0,0.4915221317153547,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,Pericycle,0.1633555832952489,0.4915221317153547,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,QC,0.0408184624428097,0.4915221317153547,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,Trichoblast,0.0218389351196594,0.4915221317153547,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
-Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,Vascular,0.0271351104259898,0.4915221317153547,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13,Vascular,0.05279695130843772,0.3593535090569441,Col.0.PhyD...Ground.Control...Dark.Treatment,Col-0 phyD,GC,Dark
+Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,Atrichoblast,0.4191101188004102,0.35131136640489075,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,Columella,0.1542871710252345,0.35131136640489075,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,Cortex,0.17201721322050867,0.35131136640489075,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,Endodermis,0.011550567441099125,0.35131136640489075,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,LRC,0.0,0.35131136640489075,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,Pericycle,0.2162214208141631,0.35131136640489075,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,QC,0.0,0.35131136640489075,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,Trichoblast,0.0012047253298838171,0.35131136640489075,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13,Vascular,0.025608783368700712,0.35131136640489075,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,Atrichoblast,0.3639277177142042,0.25741173705721393,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,Columella,0.10529566733312007,0.25741173705721393,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,Cortex,0.1400830179779887,0.25741173705721393,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,Endodermis,0.0,0.25741173705721393,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,LRC,0.0,0.25741173705721393,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,Pericycle,0.30865742154399545,0.25741173705721393,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,QC,0.0,0.25741173705721393,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,Trichoblast,0.030550262812427734,0.25741173705721393,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day13,Vascular,0.051485912618263886,0.25741173705721393,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,Atrichoblast,0.5518267534077332,0.49152213171535475,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,Columella,0.06981514037582978,0.49152213171535475,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,Cortex,0.10871728714622246,0.49152213171535475,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,Endodermis,0.016492727786506508,0.49152213171535475,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,LRC,0.0,0.49152213171535475,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,Pericycle,0.16335558329524896,0.49152213171535475,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,QC,0.04081846244280977,0.49152213171535475,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,Trichoblast,0.021838935119659487,0.49152213171535475,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
+Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day13,Vascular,0.027135110425989838,0.49152213171535475,Col.0...Space.Flight...Light.Treatment,Col-0,FLT,Light
 Atha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13,Atrichoblast,0.4904353419396966,0.4021207457705357,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13,Columella,0.0968933128701523,0.4021207457705357,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13,Columella,0.09689331287015239,0.4021207457705357,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
 Atha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13,Cortex,0.2133405289631069,0.4021207457705357,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13,Endodermis,0.005871286036619,0.4021207457705357,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13,Endodermis,0.005871286036619092,0.4021207457705357,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
 Atha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13,LRC,0.0,0.4021207457705357,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13,Pericycle,0.1503676006147583,0.4021207457705357,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13,Pericycle,0.15036760061475832,0.4021207457705357,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
 Atha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13,QC,0.0,0.4021207457705357,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13,Trichoblast,0.008678191811186,0.4021207457705357,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13,Vascular,0.0344137377644805,0.4021207457705357,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,Atrichoblast,0.5639809929284821,0.4535566462199079,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,Columella,0.0430625299990247,0.4535566462199079,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,Cortex,0.1102319639666921,0.4535566462199079,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,Endodermis,0.0158827942901754,0.4535566462199079,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,LRC,0.0,0.4535566462199079,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,Pericycle,0.1723181836881605,0.4535566462199079,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,QC,0.0350723803370046,0.4535566462199079,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,Trichoblast,0.0089130174967469,0.4535566462199079,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,Vascular,0.0505381372937134,0.4535566462199079,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,Atrichoblast,0.5164768463073175,0.4206945716445717,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,Columella,0.0767266774049158,0.4206945716445717,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,Cortex,0.1600171586771042,0.4206945716445717,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,Endodermis,0.0121874264836527,0.4206945716445717,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,LRC,0.0,0.4206945716445717,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,Pericycle,0.1752373003650883,0.4206945716445717,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,QC,0.0091978330124498,0.4206945716445717,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,Trichoblast,0.0090947537571835,0.4206945716445717,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,Vascular,0.0410620039922879,0.4206945716445717,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,Atrichoblast,0.5291244516033755,0.4363164385999308,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,Columella,0.0489080434639618,0.4363164385999308,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,Cortex,0.0923801963190399,0.4363164385999308,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,Endodermis,0.0521508827393947,0.4363164385999308,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,LRC,0.0,0.4363164385999308,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,Pericycle,0.2284278970913696,0.4363164385999308,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,QC,0.0183816892146145,0.4363164385999308,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,Trichoblast,0.0,0.4363164385999308,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,Vascular,0.0306268395682437,0.4363164385999308,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,Atrichoblast,0.383839824377031,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,Columella,0.0639824841356854,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,Cortex,0.0899950150245443,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,Endodermis,0.1291028867344087,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13,Trichoblast,0.008678191811186097,0.4021207457705357,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13,Vascular,0.03441373776448056,0.4021207457705357,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,Atrichoblast,0.5639809929284821,0.45355664621990793,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,Columella,0.04306252999902474,0.45355664621990793,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,Cortex,0.11023196396669215,0.45355664621990793,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,Endodermis,0.01588279429017542,0.45355664621990793,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,LRC,0.0,0.45355664621990793,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,Pericycle,0.17231818368816057,0.45355664621990793,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,QC,0.035072380337004695,0.45355664621990793,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,Trichoblast,0.008913017496746986,0.45355664621990793,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13,Vascular,0.0505381372937134,0.45355664621990793,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,Atrichoblast,0.5164768463073175,0.42069457164457175,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,Columella,0.0767266774049158,0.42069457164457175,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,Cortex,0.16001715867710425,0.42069457164457175,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,Endodermis,0.012187426483652706,0.42069457164457175,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,LRC,0.0,0.42069457164457175,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,Pericycle,0.17523730036508833,0.42069457164457175,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,QC,0.009197833012449887,0.42069457164457175,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,Trichoblast,0.009094753757183585,0.42069457164457175,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13,Vascular,0.04106200399228795,0.42069457164457175,Wassilewskija.ecotype...Space.Flight...Light.Treatment,Ws,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,Atrichoblast,0.5291244516033755,0.43631643859993086,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,Columella,0.048908043463961805,0.43631643859993086,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,Cortex,0.09238019631903993,0.43631643859993086,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,Endodermis,0.05215088273939471,0.43631643859993086,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,LRC,0.0,0.43631643859993086,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,Pericycle,0.22842789709136965,0.43631643859993086,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,QC,0.018381689214614562,0.43631643859993086,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,Trichoblast,0.0,0.43631643859993086,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13,Vascular,0.030626839568243726,0.43631643859993086,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,Atrichoblast,0.38383982437703107,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,Columella,0.06398248413568547,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,Cortex,0.08999501502454431,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,Endodermis,0.12910288673440878,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
 Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,LRC,0.0,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,Pericycle,0.2715259902349087,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,Pericycle,0.27152599023490875,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
 Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,QC,0.0357671871235362,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,Trichoblast,0.0127452026443926,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,Vascular,0.0130414097254926,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,Atrichoblast,0.3440271114042216,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,Columella,0.090130390726053,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,Cortex,0.1127648387382041,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,Endodermis,0.0508550636607152,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,Trichoblast,0.012745202644392635,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13,Vascular,0.013041409725492668,0.3599606482573615,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,Atrichoblast,0.34402711140422165,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,Columella,0.09013039072605304,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,Cortex,0.11276483873820413,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,Endodermis,0.05085506366071527,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
 Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,LRC,0.0,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,Pericycle,0.2682283562191966,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,QC,0.0830360637248983,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,Trichoblast,0.0073121542501323,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,Vascular,0.0436460212765786,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
-Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,Atrichoblast,0.4971621168017466,0.4422091768191196,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,Columella,0.1129099926483509,0.4422091768191196,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,Cortex,0.1426591677741211,0.4422091768191196,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,Endodermis,0.0267746988832691,0.4422091768191196,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,LRC,0.0,0.4422091768191196,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,Pericycle,0.099268485028207,0.4422091768191196,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,QC,0.0176856436886501,0.4422091768191196,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,Trichoblast,0.0785111703074069,0.4422091768191196,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,Vascular,0.0250287248682481,0.4422091768191196,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,Pericycle,0.26822835621919666,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,QC,0.08303606372489833,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,Trichoblast,0.007312154250132301,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13,Vascular,0.043646021276578614,0.2672014773155139,Col.0.PhyD...Space.Flight...Light.Treatment,Col-0 phyD,FLT,Light
+Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,Atrichoblast,0.4971621168017466,0.44220917681911964,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,Columella,0.11290999264835092,0.44220917681911964,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,Cortex,0.1426591677741211,0.44220917681911964,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,Endodermis,0.026774698883269134,0.44220917681911964,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,LRC,0.0,0.44220917681911964,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,Pericycle,0.09926848502820702,0.44220917681911964,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,QC,0.01768564368865019,0.44220917681911964,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,Trichoblast,0.07851117030740698,0.44220917681911964,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13,Vascular,0.025028724868248142,0.44220917681911964,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
 Atha_Col-0_root_FLT_dark_Rep2_GSM2493787_Day13,Atrichoblast,0.6466513859994678,0.5452450560924765,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep2_GSM2493787_Day13,Columella,0.0798945840106049,0.5452450560924765,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep2_GSM2493787_Day13,Cortex,0.2339864668518448,0.5452450560924765,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep2_GSM2493787_Day13,Columella,0.07989458401060494,0.5452450560924765,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep2_GSM2493787_Day13,Cortex,0.23398646685184482,0.5452450560924765,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
 Atha_Col-0_root_FLT_dark_Rep2_GSM2493787_Day13,Endodermis,0.0,0.5452450560924765,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
 Atha_Col-0_root_FLT_dark_Rep2_GSM2493787_Day13,LRC,0.0,0.5452450560924765,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep2_GSM2493787_Day13,Pericycle,0.0265818372433547,0.5452450560924765,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep2_GSM2493787_Day13,Pericycle,0.026581837243354705,0.5452450560924765,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
 Atha_Col-0_root_FLT_dark_Rep2_GSM2493787_Day13,QC,0.0,0.5452450560924765,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
 Atha_Col-0_root_FLT_dark_Rep2_GSM2493787_Day13,Trichoblast,0.0,0.5452450560924765,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep2_GSM2493787_Day13,Vascular,0.0128857258947277,0.5452450560924765,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,Atrichoblast,0.4733742570324766,0.2472785020294955,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,Columella,0.1089263695838081,0.2472785020294955,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,Cortex,0.0624790688872047,0.2472785020294955,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,Endodermis,0.2071437259409593,0.2472785020294955,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,LRC,0.0,0.2472785020294955,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,Pericycle,0.0914466793997566,0.2472785020294955,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,QC,0.0188969798932399,0.2472785020294955,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,Trichoblast,0.0124483318495837,0.2472785020294955,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
-Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,Vascular,0.0252845874129705,0.2472785020294955,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep2_GSM2493787_Day13,Vascular,0.012885725894727751,0.5452450560924765,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,Atrichoblast,0.47337425703247665,0.24727850202949556,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,Columella,0.10892636958380819,0.24727850202949556,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,Cortex,0.062479068887204746,0.24727850202949556,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,Endodermis,0.20714372594095937,0.24727850202949556,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,LRC,0.0,0.24727850202949556,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,Pericycle,0.09144667939975668,0.24727850202949556,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,QC,0.01889697989323994,0.24727850202949556,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,Trichoblast,0.012448331849583778,0.24727850202949556,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
+Atha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13,Vascular,0.02528458741297052,0.24727850202949556,Col.0...Space.Flight...Dark.Treatment,Col-0,FLT,Dark
 Atha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13,Atrichoblast,0.7084510949726445,0.5630028050540232,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
 Atha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13,Columella,0.0880825504592572,0.5630028050540232,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
-Atha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13,Cortex,0.1790623543194806,0.5630028050540232,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
+Atha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13,Cortex,0.17906235431948064,0.5630028050540232,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
 Atha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13,Endodermis,0.0,0.5630028050540232,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
 Atha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13,LRC,0.0,0.5630028050540232,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
 Atha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13,Pericycle,0.0,0.5630028050540232,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
 Atha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13,QC,0.0,0.5630028050540232,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
-Atha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13,Trichoblast,0.0206263402514229,0.5630028050540232,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
-Atha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13,Vascular,0.0037776599971946,0.5630028050540232,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
+Atha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13,Trichoblast,0.020626340251422914,0.5630028050540232,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
+Atha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13,Vascular,0.00377765999719463,0.5630028050540232,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
 Atha_Ws_root_FLT_dark_Rep2_GSM2493790_Day13,Atrichoblast,0.5760334551811056,0.5230496796344638,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
-Atha_Ws_root_FLT_dark_Rep2_GSM2493790_Day13,Columella,0.0496750877264444,0.5230496796344638,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
-Atha_Ws_root_FLT_dark_Rep2_GSM2493790_Day13,Cortex,0.1711932086826049,0.5230496796344638,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
-Atha_Ws_root_FLT_dark_Rep2_GSM2493790_Day13,Endodermis,0.0192948365515103,0.5230496796344638,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
+Atha_Ws_root_FLT_dark_Rep2_GSM2493790_Day13,Columella,0.04967508772644445,0.5230496796344638,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
+Atha_Ws_root_FLT_dark_Rep2_GSM2493790_Day13,Cortex,0.17119320868260499,0.5230496796344638,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
+Atha_Ws_root_FLT_dark_Rep2_GSM2493790_Day13,Endodermis,0.019294836551510312,0.5230496796344638,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
 Atha_Ws_root_FLT_dark_Rep2_GSM2493790_Day13,LRC,0.0,0.5230496796344638,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
-Atha_Ws_root_FLT_dark_Rep2_GSM2493790_Day13,Pericycle,0.1294665667373247,0.5230496796344638,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
+Atha_Ws_root_FLT_dark_Rep2_GSM2493790_Day13,Pericycle,0.12946656673732476,0.5230496796344638,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
 Atha_Ws_root_FLT_dark_Rep2_GSM2493790_Day13,QC,0.0,0.5230496796344638,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
 Atha_Ws_root_FLT_dark_Rep2_GSM2493790_Day13,Trichoblast,0.031805408411509,0.5230496796344638,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
 Atha_Ws_root_FLT_dark_Rep2_GSM2493790_Day13,Vascular,0.0225314367095009,0.5230496796344638,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
 Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,Atrichoblast,0.5652428494200817,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
-Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,Columella,0.0315591663276093,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
-Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,Cortex,0.1221978857179251,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
-Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,Endodermis,0.0525122762608274,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
+Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,Columella,0.031559166327609356,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
+Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,Cortex,0.12219788571792514,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
+Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,Endodermis,0.05251227626082744,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
 Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,LRC,0.0,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
-Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,Pericycle,0.1218676624963666,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
+Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,Pericycle,0.12186766249636666,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
 Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,QC,0.0,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
-Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,Trichoblast,0.0596157682956285,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
-Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,Vascular,0.0470043914815609,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
+Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,Trichoblast,0.05961576829562856,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
+Atha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13,Vascular,0.04700439148156094,0.5155967142892258,Wassilewskija.ecotype...Space.Flight...Dark.Treatment,Ws,FLT,Dark
 Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13,Atrichoblast,0.3638583486213233,0.164275162353144,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13,Columella,0.0732433575756091,0.164275162353144,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13,Cortex,0.0309884520140112,0.164275162353144,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13,Columella,0.07324335757560911,0.164275162353144,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13,Cortex,0.030988452014011268,0.164275162353144,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
 Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13,Endodermis,0.2518912773284997,0.164275162353144,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
 Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13,LRC,0.0,0.164275162353144,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13,Pericycle,0.0797428915421702,0.164275162353144,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13,Pericycle,0.07974289154217025,0.164275162353144,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
 Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13,QC,0.0898061588957972,0.164275162353144,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
 Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13,Trichoblast,0.0870831605632573,0.164275162353144,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13,Vascular,0.0233863534593319,0.164275162353144,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,Atrichoblast,0.5167185583288461,0.3873843980235709,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,Columella,0.1526206685617873,0.3873843980235709,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,Cortex,0.1557404977172515,0.3873843980235709,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,Endodermis,0.0020044017881178,0.3873843980235709,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,LRC,0.0,0.3873843980235709,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,Pericycle,0.1689572129697132,0.3873843980235709,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,QC,0.0,0.3873843980235709,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,Trichoblast,0.0,0.3873843980235709,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,Vascular,0.003958660634284,0.3873843980235709,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,Atrichoblast,0.199004824193289,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,Columella,0.4239927263321817,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,Cortex,0.1624801701295793,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,Endodermis,0.0939574100788753,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13,Vascular,0.02338635345933198,0.164275162353144,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,Atrichoblast,0.5167185583288461,0.38738439802357094,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,Columella,0.15262066856178733,0.38738439802357094,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,Cortex,0.15574049771725157,0.38738439802357094,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,Endodermis,0.0020044017881178044,0.38738439802357094,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,LRC,0.0,0.38738439802357094,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,Pericycle,0.16895721296971322,0.38738439802357094,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,QC,0.0,0.38738439802357094,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,Trichoblast,0.0,0.38738439802357094,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13,Vascular,0.003958660634284016,0.38738439802357094,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,Atrichoblast,0.19900482419328908,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,Columella,0.42399272633218177,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,Cortex,0.16248017012957933,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,Endodermis,0.09395741007887533,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
 Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,LRC,0.0,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,Pericycle,0.0700791534284824,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,Pericycle,0.07007915342848241,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
 Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,QC,0.0,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
 Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,Trichoblast,0.0,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
-Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,Vascular,0.0504857158375918,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
+Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13,Vascular,0.05048571583759185,0.2691719059656666,Col.0.PhyD...Space.Flight...Dark.Treatment,Col-0 phyD,FLT,Dark
 Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13,Atrichoblast,0.5017145744587325,0.4344034535218374,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13,Columella,0.0746172155062941,0.4344034535218374,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13,Cortex,0.119202317543539,0.4344034535218374,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13,Endodermis,0.0213582686745499,0.4344034535218374,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13,Columella,0.07461721550629412,0.4344034535218374,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13,Cortex,0.11920231754353906,0.4344034535218374,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13,Endodermis,0.021358268674549902,0.4344034535218374,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
 Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13,LRC,0.0,0.4344034535218374,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
 Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13,Pericycle,0.2500202445191078,0.4344034535218374,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
 Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13,QC,0.0,0.4344034535218374,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
 Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13,Trichoblast,0.0,0.4344034535218374,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
-Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13,Vascular,0.0330873792977766,0.4344034535218374,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light
+Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13,Vascular,0.03308737929777663,0.4344034535218374,Col.0...Ground.Control...Light.Treatment,Col-0,GC,Light

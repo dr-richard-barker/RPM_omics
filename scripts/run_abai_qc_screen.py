@@ -145,8 +145,8 @@ def run_screen() -> bool:
         t2 = pd.read_csv(ROOT / "data/main_tables/Table_2_conserved_127_meta_genes.csv")
         t_cc = pd.read_csv(ROOT / "data/supplementary_tables/Table_S21_cellchat_pathway_information_flow.csv")
         t_ppa = pd.read_csv(ROOT / "data/supplementary_tables/Table_S25_ppa_17map_spatial_niche_matrix.csv")
-        if len(t2) != 127:
-            print(f"  FAIL: Expected 127 conserved meta-genes, found {len(t2)}")
+        if len(t2) != 143:
+            print(f"  FAIL: Expected 143 conserved meta-genes, found {len(t2)}")
             data_ok = False
         if len(t_cc) < 10 or "AUXIN_Transport" not in set(t_cc["pathway_name"]):
             print("  FAIL: CellChat pathway table missing expected pathways.")
