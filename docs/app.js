@@ -28,18 +28,11 @@ const MAIN_FIGURES = [
     caption: "Resolves the sign inversion between protoplasted CRA032965 scRNA-seq lineages and intact snap-frozen CARA (OSD-120) spaceflight root tips: HSP17 class-I/II small heat-shock chaperones and core hypoxia enzymes (ADH1, PDC1, SUS1) are strongly downregulated (-1.87 to -2.50 log2FC) in 3D-clinostat protoplasts relative to 1g protoplasts, opposite to intact snap-frozen orbital roots, establishing handling/dissociation time as a critical experimental confounder."
   },
   {
-    badge: "Main Fig. 4a",
+    badge: "Main Fig. 4",
     isMain: true,
-    src: "assets/fig9_redox_decoder_root_response.png",
-    title: "Figure 4a. Redox_decoder CVAE: Orbital Redox Load vs. Ground Clinostats",
-    caption: "Conditional variational autoencoder (Redox_decoder; 20,869 AGI genes) projection showing that intact orbital CARA (OSD-120) root tips exhibit 2.9-fold elevated redox reconstruction error over ground baselines (0.385 vs. 0.131), true orbital flight contrasts occupy the top four Spearman ranks (OSD-193, OSD-120 Dark, OSD-251, OSD-120 Light; rho = +0.266 to +0.344), and APX2 undergoes a 7.4 log2FC light-gated polarity reversal (+4.8 CARA Dark vs. -2.6 CARA Light)."
-  },
-  {
-    badge: "Main Fig. 4b",
-    isMain: true,
-    src: "assets/fig7_auxin_pin37_and_phenomics.png",
-    title: "Figure 4b. Columella PIN3/PIN7 Repression & Calibrated Root Phenomics",
-    caption: "Concordant downregulation of auxin efflux carriers PIN3 and PIN7 in CRA032965 Columella statocytes (pin37 = 0.52; PIN7 log2FC = -1.63) and bulk CARA Col-0 Dark roots (pin37 = 0.59), integrated with calibrated CARA-lineage morphometrics (OSD-121 root-angle dispersion 51.2 deg vs. 45.3 deg, p < 1e-4; RootNav length and diameter across 6 genotype x light regimes confirming randomized growth direction while refuting obligate radial swelling)."
+    src: "assets/fig_redox_auxin_phenomics.png",
+    title: "Figure 4 (Manuscript Fig. 5). Orbital Redox Divergence, Auxin-Carrier Modeling, and Calibrated Root Phenomics (a–g)",
+    caption: "Unified 7-panel synthesis of orbital redox load, auxin-transport remodeling, and calibrated root phenomics. a, Redox_decoder CVAE (20,869 AGI genes) mean reconstruction error across focal OSDR studies vs. 38-study spaceflight mean (0.274) and 3,453-sample ground baseline (0.131), showing 2.9-fold elevation in CARA (OSD-120, 0.385; p = 2.1e-66). b, Spearman rank alignment with CVAE redox-error weights across 17 bulk and scRNA-seq contexts (top 4 ranks are true orbital flight contrasts, rho = +0.239 to +0.344). c, Canonical ROS-species and scavenging marker heatmap (17 loci; Okabe-Ito scale capped at ±2.5 log2FC) showing the 7.4 log2FC light-gated APX2 polarity reversal (+4.8 CARA Dark vs. -2.6 Light) and columella RBOHF induction (+2.2). d, Cross-platform auxin carrier log2FC (PIN1-4, PIN7, AUX1, LAX2-3) confirming concordant PIN3/PIN7 repression in Columella (pin37 = 0.52; PIN7 -1.63***) and CARA Col-0 Dark (pin37 = 0.59) paired with PIN2/AUX1 induction in LRC/epidermis. e, Virtual Root gravity asymmetry curve across 0g (0%), Moon (10%), Mars (21%), Earth (36%), and hyper-g (41%). f, Calibrated directional phenomics confirming increased root-angle dispersion in orbital microgravity (OSD-121: 51.2 deg vs. 45.3 deg, p < 1e-4; ABRS corroboration). g, CARA RootNav length vs. diameter change across 6 genotype x light regimes (shorter in 6/6, narrower in 4/6), refuting obligate 'short-fat' radial swelling."
   },
   {
     badge: "Main Fig. 5",
