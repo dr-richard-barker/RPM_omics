@@ -448,13 +448,13 @@
         <ul class="toc-list">
           <li><a href="#sec-1-introduction">Introduction</a></li>
           <li><a href="#sec-2-results">Results</a></li>
-          <li><a href="#sec-11-discussion">Discussion</a></li>
-          <li><a href="#sec-20-methods">Methods</a></li>
-          <li><a href="#sec-24-data-availability">Data availability</a></li>
-          <li><a href="#sec-25-code-availability">Code availability</a></li>
-          <li><a href="#sec-26-acknowledgements">Acknowledgements</a></li>
-          <li><a href="#sec-27-author-contributions">Author contributions</a></li>
-          <li><a href="#sec-28-competing-interests">Competing interests</a></li>
+          <li><a href="#sec-13-discussion">Discussion</a></li>
+          <li><a href="#sec-23-methods">Methods</a></li>
+          <li><a href="#sec-29-data-availability">Data availability</a></li>
+          <li><a href="#sec-30-code-availability">Code availability</a></li>
+          <li><a href="#sec-31-acknowledgements">Acknowledgements</a></li>
+          <li><a href="#sec-32-author-contributions">Author contributions</a></li>
+          <li><a href="#sec-33-competing-interests">Competing interests</a></li>
           <li><a href="#sec-references">References</a></li>
         </ul>
       </div>
@@ -2532,13 +2532,397 @@ verification. Interactive web versions are hosted on the companion
 GitHub Pages showcase.</figcaption>
 </figure>
 </section>
+<section
+id="tissue--and-cell-type-specific-go-and-kegg-pathway-signatures-across-rpms-and-true-microgravity"
+class="level2 unnumbered">
+<h2 class="unnumbered" id="sec-11-tissue-and-cell-type-specific-go-and-keg">Tissue- and cell-type-specific GO and KEGG
+pathway signatures across RPMs and true microgravity</h2>
+<p>To systematically resolve which functional ontologies and
+metabolic/signaling pathways respond within each discrete tissue and
+cell lineage under ground RPM/clinostats versus true orbital
+microgravity, we performed Gene Ontology (<code>GO:BP</code>,
+<code>GO:MF</code>, <code>GO:CC</code>) and official
+<em>Arabidopsis</em> KEGG (<code>ath</code>; 163 pathways,
+6<span>,</span>577 loci) over-representation analysis
+(<code>clusterProfiler</code> 4.0 <span class="citation"
+data-cites="wu2021clusterprofiler kanehisa2023kegg">(Wu et al. 2021;
+Kanehisa et al. 2023)</span>) separately on induced and repressed DEGs
+across ten bulk tissue contrasts (Tables S30–S31; 1<span>,</span>254
+significant GO and 50 KEGG terms) and all nine <code>CRA032965</code>
+root-tip cell types (Table S32; 1<span>,</span>939 GO and KEGG terms;
+Figure <a href="#fig:tissue_go_kegg" data-reference-type="ref"
+data-reference="fig:tissue_go_kegg">15</a> and Supplementary
+Figure S21).</p>
+<p>Across bulk tissues (Figure <a href="#fig:tissue_go_kegg"
+data-reference-type="ref" data-reference="fig:tissue_go_kegg">15</a>),
+KEGG and GO:BP enrichment cleanly separated shared root translational
+remodeling from platform- and organ-specific burdens:</p>
+<ul>
+<li><p><strong>True orbital microgravity (ISS) tissues:</strong>
+<code>OSD-120</code> ISS root tips altered <em>Circadian rhythm –
+plant</em> (<code>ath04712</code>; Dark) and repressed <em>Ribosome</em>
+(<code>ath03010</code>) and <em>Proteasome</em> (<code>ath03050</code>;
+Light), whereas <code>OSD-193</code> 8 d ISS seedling roots and
+<code>OSD-251</code> ISS seedlings
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">\mu g</annotation></semantics></math>
+vs. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>g</mi></mrow><annotation encoding="application/x-tex">1g</annotation></semantics></math>)
+strongly repressed <em>Photosynthesis – antenna proteins</em>
+(<code>ath00196</code>), <em>Photosynthesis</em>
+(<code>ath00195</code>), <em>Carotenoid biosynthesis</em>
+(<code>ath00906</code>), and <em>cellular response to
+radiation/light</em>, alongside deep <em>response to hypoxia</em>
+repression in <code>OSD-251</code>.</p></li>
+<li><p><strong>Ground RPM/clinostat tissues and organ polarity:</strong>
+Both 3D-clinostat (<code>CRA028515</code>) and 2D-clinostat
+(<code>OSD-565</code>) roots strongly induced <em>Ribosome</em>
+(<code>ath03010</code>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>10</mn></msub><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub><mo>&gt;</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">-\log_{10} p_{\text{adj}} &gt; 13</annotation></semantics></math>)
+and <em>Spliceosome</em> (<code>ath03040</code>) while repressing
+<em>Phenylpropanoid biosynthesis</em> (<code>ath00940</code>), <em>Plant
+hormone signal transduction</em> (<code>ath04075</code>), <em>Flavonoid
+biosynthesis</em> (<code>ath00941</code>), and <em>Oxidative
+phosphorylation</em> (<code>ath00190</code>). By contrast, matched
+<code>OSD-565</code> 2D-clinostat leaves lacked the root ribosome surge
+and selectively repressed <em>cell wall organization</em> and
+<em>Phenylpropanoid biosynthesis</em> (<code>ath00940</code>).</p></li>
+<li><p><strong>Monocot rice <code>0 h</code>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math>
+<code>3 h</code> KEGG polarity flip:</strong> Rice
+<code>DRA013338</code> root tips exhibited a textbook
+180<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mo>∘</mo></msup><annotation encoding="application/x-tex">^\circ</annotation></semantics></math>
+KEGG reversal during post-clinorotation recovery: acute <code>0 h</code>
+roots induced <em>Protein processing in endoplasmic reticulum</em>
+(<code>ath04141</code>) while repressing <em>Ribosome</em>
+(<code>ath03010</code>), whereas <code>3 h</code> roots switched to
+massive induction of <em>Ribosome biogenesis in eukaryotes</em>
+(<code>ath03008</code>) and <em>Nucleocytoplasmic transport</em>
+(<code>ath03013</code>) paired with repression of <em>Protein processing
+in ER</em> (<code>ath04141</code>).</p></li>
+</ul>
+<p>At single-cell resolution across all nine <code>CRA032965</code> root
+lineages (Supplementary Figure S21, Table S32), KEGG analysis uncovered
+dramatic lineage-specific specialization invisible in bulk homogenates:
+non-hair <strong>atrichoblasts</strong> and hair-forming
+<strong>trichoblasts</strong> displayed an exact
+180<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mo>∘</mo></msup><annotation encoding="application/x-tex">^\circ</annotation></semantics></math>
+metabolic mirror image—<em>Ribosome</em> (<code>ath03010</code>) and
+<em>Spliceosome</em> (<code>ath03040</code>) were massively induced
+while <em>Oxidative phosphorylation</em> (<code>ath00190</code>) was
+repressed in atrichoblasts, whereas trichoblasts strongly induced
+<em>Oxidative phosphorylation</em> (<code>ath00190</code>) and <em>cell
+wall organization</em> while repressing <em>Ribosome</em> and
+<em>Spliceosome</em>. Simultaneously, <strong>columella
+statocytes</strong> uniquely induced <em>intracellular pH reduction</em>
+and <em>vacuolar acidification</em> (<em>Lysosome biogenesis</em>
+<code>ath04142</code>) while repressing <em>Glutathione metabolism</em>
+(<code>ath00480</code>); <strong>cortex</strong> uniquely induced
+<em>Circadian rhythm – plant</em> (<code>ath04712</code>) and
+<em>Flavonoid biosynthesis</em> (<code>ath00941</code>);
+<strong>endodermis</strong> induced <em>Sulfur metabolism</em>
+(<code>ath00920</code>) alongside repressed <em>Phenylpropanoid
+biosynthesis</em> (<code>ath00940</code>); and internal
+<strong>vascular/stele</strong> cells uniquely induced
+<em>Phosphatidylinositol signaling</em> (<code>ath04070</code>) and
+<em>Inositol phosphate metabolism</em> (<code>ath00562</code>).</p>
+<figure id="fig:tissue_go_kegg" data-latex-placement="t!">
+<img loading="lazy" decoding="async" class="article-fig-img" src="assets/fig14_tissue_go_kegg_rpm_vs_iss.png" />
+<figcaption><strong>Tissue-specific GO:BP and KEGG pathway enrichment
+across true orbital microgravity (ISS) and ground RPM/clinostat
+contrasts.</strong> Over-representation analysis
+(<code>clusterProfiler</code> 4.0 <span class="citation"
+data-cites="wu2021clusterprofiler">(Wu et al. 2021)</span>; BH
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">p_{\text{adj}} &lt; 0.05</annotation></semantics></math>)
+run separately on induced (vermilion, right) and repressed (blue, left)
+DEGs across ten tissue/regime contrasts spanning ISS flight
+(<code>OSD-120</code> root tip Dark/Light, <code>OSD-193</code> 8 d
+root, <code>OSD-251</code> seedling
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">\mu g</annotation></semantics></math>
+vs. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>g</mi></mrow><annotation encoding="application/x-tex">1g</annotation></semantics></math>)
+and ground clinostats (<code>CRA028515</code> RNA,
+<code>CRA028542</code> Ribo, <code>OSD-565</code> root and leaf, rice
+<code>DRA013338</code> <code>0 h</code> and <code>3 h</code>).
+<strong>a</strong>, Diverging lollipop plot of top tissue-specific
+<code>GO:BP</code> terms (signed
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>10</mn></msub><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub></mrow><annotation encoding="application/x-tex">-\log_{10} p_{\text{adj}}</annotation></semantics></math>,
+capped at 20; circle area proportional to DEG count).
+<strong>b</strong>, Diverging bar-and-lollipop plot of top enriched
+official <em>Arabidopsis</em> KEGG pathways (<code>ath</code>; capped at
+15), highlighting root-specific <em>Ribosome</em>
+(<code>ath03010</code>) and <em>Spliceosome</em> (<code>ath03040</code>)
+induction, the rice <code>0 h</code>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math>
+<code>3 h</code> <em>ER protein processing</em> (<code>ath04141</code>)
+vs. <em>Ribosome biogenesis</em> (<code>ath03008</code>) inversion, ISS
+light/photosystem repression
+(<code>ath00195</code>/<code>ath00196</code>), and organ-divergent
+<em>Phenylpropanoid</em> (<code>ath00940</code>) remodeling. Complete
+tables are archived in Tables S30–S31, and the 9-cell-type
+<code>CRA032965</code> GO/KEGG lollipop atlas in Supplementary
+Figure S21 and Table S32.</figcaption>
+</figure>
+</section>
+<section
+id="full-matrix-signed-wgcna-co-expression-modules-and-pca-eigenvector-top-10-driver-loci"
+class="level2 unnumbered">
+<h2 class="unnumbered" id="sec-12-full-matrix-signed-wgcna-co-expression-m">Full-matrix signed WGCNA co-expression modules
+and PCA eigenvector top-10 driver loci</h2>
+<p>To quantify the global variance structure, co-expression modularity,
+and leading genetic drivers across the full multi-study expression
+matrix, we assembled all <strong>145 intact <em>Arabidopsis</em> RNA-seq
+samples</strong> across six studies (<code>OSD-120</code>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">n=36</annotation></semantics></math>;
+<code>OSD-193</code>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">n=32</annotation></semantics></math>;
+<code>OSD-208</code>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">n=6</annotation></semantics></math>;
+<code>OSD-251</code>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">n=20</annotation></semantics></math>;
+<code>OSD-565</code>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">n=45</annotation></semantics></math>;
+<code>CRA028515</code>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">n=6</annotation></semantics></math>)
+on their intersection of <strong>19<span>,</span>314 shared expressed
+TAIR10 loci</strong>, applying full-rank study harmonization
+(<code>limma::removeBatchEffect</code> preserving leaf/root, gravity
+regime, and light covariates) alongside a dedicated <strong>110-sample
+root-only harmonized matrix</strong> (Figure <a href="#fig:wgcna_pca"
+data-reference-type="ref" data-reference="fig:wgcna_pca">16</a>,
+Supplementary Figure S22, Tables S33–S36).</p>
+<p>Signed WGCNA <span class="citation"
+data-cites="langfelder2008wgcna">(Langfelder and Horvath 2008)</span>
+across the top 8<span>,</span>000 most variable genes (soft-thresholding
+power
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">\beta = 12</annotation></semantics></math>,
+signed scale-free
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.64</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.64</annotation></semantics></math>,
+mean connectivity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>273</mn></mrow><annotation encoding="application/x-tex">k = 273</annotation></semantics></math>)
+partitioned the transcriptome into <strong>8 coherent co-expression
+modules</strong> (<code>M1</code>–<code>M8</code>; 774 unassigned grey
+loci; Table S33). Each Module Eigengene
+(<code>ME1</code>–<code>ME8</code>) captured
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>48.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">48.1\%</annotation></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>68.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">68.9\%</annotation></semantics></math>
+of within-module expression variance, and collectively just <strong>8
+module eigengenes explained 68.0% of total variance</strong> across the
+8<span>,</span>000-gene matrix—closely tracking the theoretical upper
+bound of unconstrained PCA (Figure <a href="#fig:wgcna_pca"
+data-reference-type="ref" data-reference="fig:wgcna_pca">16</a>a,b).
+Module–trait correlations and projection onto the nine
+<code>CRA032965</code> root cell types (Supplementary Figure S22c)
+linked each eigengene to specific biological circuits and top
+intramodular hub loci
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><mtext mathvariant="normal">ME</mtext></msub><annotation encoding="application/x-tex">k_{\text{ME}}</annotation></semantics></math>,
+Table S34):</p>
+<ul>
+<li><p><strong><code>M1</code> (3<span>,</span>598 genes; 56.7%
+within-module var):</strong> <em>Root system development</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub><mo>=</mo><mn>4.1</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>13</mn></mrow></msup></mrow><annotation encoding="application/x-tex">p_{\text{adj}} = 4.1 \times 10^{-13}</annotation></semantics></math>)
+and <em>Phenylpropanoid biosynthesis</em> (<code>ath00940</code>);
+strongly root-enriched (Leaf
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>−</mi><msup><mn>0.96</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">r = -0.96^{***}</annotation></semantics></math>,
+Whole Root
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>+</mi><msup><mn>0.31</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">r = +0.31^{***}</annotation></semantics></math>)
+and divergently correlated with ISS Flight
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>+</mi><msup><mn>0.20</mn><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">r = +0.20^{*}</annotation></semantics></math>)
+versus RPM/Clinostat
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>−</mi><msup><mn>0.21</mn><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">r = -0.21^{*}</annotation></semantics></math>),
+anchored by hubs <em>AtGAD1</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mtext mathvariant="normal">ME</mtext></msub><mo>=</mo><mn>0.98</mn></mrow><annotation encoding="application/x-tex">k_{\text{ME}} = 0.98</annotation></semantics></math>,
+glutamate decarboxylase), <em>AtHMP24</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.98</mn><annotation encoding="application/x-tex">0.98</annotation></semantics></math>),
+and <em>AtGXMT1</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.97</mn><annotation encoding="application/x-tex">0.97</annotation></semantics></math>).</p></li>
+<li><p><strong><code>M2</code> (2<span>,</span>294 genes; 58.7%
+var):</strong> <em>Photosynthesis</em> (<code>ath00195</code>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub><mo>=</mo><mn>3.3</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>69</mn></mrow></msup></mrow><annotation encoding="application/x-tex">p_{\text{adj}} = 3.3 \times 10^{-69}</annotation></semantics></math>;
+Leaf
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>+</mi><msup><mn>0.98</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">r = +0.98^{***}</annotation></semantics></math>),
+repressed in ISS Flight
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>−</mi><msup><mn>0.21</mn><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">r = -0.21^{*}</annotation></semantics></math>)
+and Dark
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>−</mi><msup><mn>0.22</mn><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">r = -0.22^{*}</annotation></semantics></math>)
+yet elevated in ground clinostats
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>+</mi><msup><mn>0.22</mn><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">r = +0.22^{*}</annotation></semantics></math>),
+led by <em>bL17c</em>, <em>EMB3137</em>, and <em>PSB29</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mtext mathvariant="normal">ME</mtext></msub><mo>=</mo><mn>0.99</mn></mrow><annotation encoding="application/x-tex">k_{\text{ME}} = 0.99</annotation></semantics></math>).</p></li>
+<li><p><strong><code>M3</code> (431 genes; 48.1% var) &amp;
+<code>M4</code> (283 genes; 56.3% var):</strong> <code>M3</code>
+captures a root-enriched
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>+</mi><msup><mn>0.27</mn><mrow><mi>*</mi><mo>*</mo></mrow></msup></mrow><annotation encoding="application/x-tex">r = +0.27^{**}</annotation></semantics></math>,
+Dark
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>−</mi><msup><mn>0.32</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">r = -0.32^{***}</annotation></semantics></math>)
+auxin–endocytosis module (<em>SAUR32</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.94</mn><annotation encoding="application/x-tex">0.94</annotation></semantics></math>,
+clathrin adaptor <em>PICALM10a</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.93</mn><annotation encoding="application/x-tex">0.93</annotation></semantics></math>)
+deeply repressed in atrichoblasts
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1.21</mn></mrow><annotation encoding="application/x-tex">-1.21</annotation></semantics></math>)
+and LRC
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.82</mn></mrow><annotation encoding="application/x-tex">-0.82</annotation></semantics></math>),
+whereas <code>M4</code> captures <em>RNA modification</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub><mo>=</mo><mn>1.1</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>23</mn></mrow></msup></mrow><annotation encoding="application/x-tex">p_{\text{adj}} = 1.1 \times 10^{-23}</annotation></semantics></math>)
+and <em>Homologous recombination</em> (<code>ath03440</code>; hub
+<em>ATCDT1A</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.94</mn><annotation encoding="application/x-tex">0.94</annotation></semantics></math>),
+induced in endodermis
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.64</mn></mrow><annotation encoding="application/x-tex">+0.64</annotation></semantics></math>),
+QC
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.59</mn></mrow><annotation encoding="application/x-tex">+0.59</annotation></semantics></math>),
+and atrichoblasts
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.46</mn></mrow><annotation encoding="application/x-tex">+0.46</annotation></semantics></math>)
+but repressed in trichoblasts
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.47</mn></mrow><annotation encoding="application/x-tex">-0.47</annotation></semantics></math>).</p></li>
+<li><p><strong><code>M5</code> (217 genes; 56.7% var) &amp;
+<code>M7</code> (173 genes; 56.4% var):</strong> <code>M5</code> encodes
+<em>cellular response to hypoxia</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub><mo>=</mo><mn>7.3</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>11</mn></mrow></msup></mrow><annotation encoding="application/x-tex">p_{\text{adj}} = 7.3 \times 10^{-11}</annotation></semantics></math>;
+hubs <em>MASS1</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.96</mn><annotation encoding="application/x-tex">0.96</annotation></semantics></math>,
+<em>TMPU</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.94</mn><annotation encoding="application/x-tex">0.94</annotation></semantics></math>),
+independently reproducing the organ polarity flip (Leaf
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>+</mi><msup><mn>0.32</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">r = +0.32^{***}</annotation></semantics></math>
+vs. Root Tip
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>−</mi><msup><mn>0.38</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">r = -0.38^{***}</annotation></semantics></math>,
+Dark
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>−</mi><msup><mn>0.60</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">r = -0.60^{***}</annotation></semantics></math>)
+and localizing protoplasting repression to exposed outer LRC
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.89</mn></mrow><annotation encoding="application/x-tex">-0.89</annotation></semantics></math>)
+and atrichoblasts
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.86</mn></mrow><annotation encoding="application/x-tex">-0.86</annotation></semantics></math>)
+while the inner QC remains buffered
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.03</mn></mrow><annotation encoding="application/x-tex">-0.03</annotation></semantics></math>).
+<code>M7</code> encodes <em>cell cycle</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub><mo>=</mo><mn>7.1</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>26</mn></mrow></msup></mrow><annotation encoding="application/x-tex">p_{\text{adj}} = 7.1 \times 10^{-26}</annotation></semantics></math>)
+and <em>Motor proteins</em> (<code>ath04814</code>) and surges
+selectively in QC
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>1.79</mn></mrow><annotation encoding="application/x-tex">+1.79</annotation></semantics></math>),
+trichoblasts
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.74</mn></mrow><annotation encoding="application/x-tex">+0.74</annotation></semantics></math>),
+and LRC
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.68</mn></mrow><annotation encoding="application/x-tex">+0.68</annotation></semantics></math>).</p></li>
+<li><p><strong><code>M8</code> (38 genes; 68.9% var):</strong>
+<em>Response to light stimulus</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub><mo>=</mo><mn>1.9</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>6</mn></mrow></msup></mrow><annotation encoding="application/x-tex">p_{\text{adj}} = 1.9 \times 10^{-6}</annotation></semantics></math>)
+and <em>Flavonoid biosynthesis</em> (<code>ath00941</code>), strongly
+associated with Dark
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>−</mi><msup><mn>0.88</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">r = -0.88^{***}</annotation></semantics></math>),
+Root Tip
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>−</mi><msup><mn>0.56</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">r = -0.56^{***}</annotation></semantics></math>),
+and ISS Flight
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>−</mi><msup><mn>0.32</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">r = -0.32^{***}</annotation></semantics></math>),
+anchored by <em>CeQORH</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.95</mn><annotation encoding="application/x-tex">0.95</annotation></semantics></math>),
+the root-skewing karrikin receptor <em>KAI2</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.95</mn><annotation encoding="application/x-tex">0.95</annotation></semantics></math>
+<span class="citation" data-cites="swarbreck2019kai2">(Swarbreck et al.
+2019)</span>), and <em>AtHBP2</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.95</mn><annotation encoding="application/x-tex">0.95</annotation></semantics></math>),
+and specifically induced in cortex, endodermis, and pericycle
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.25</mn></mrow><annotation encoding="application/x-tex">+0.25</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.26</mn></mrow><annotation encoding="application/x-tex">+0.26</annotation></semantics></math>)
+while repressed in LRC
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.97</mn></mrow><annotation encoding="application/x-tex">-0.97</annotation></semantics></math>).</p></li>
+</ul>
+<p>Full SVD/PCA across all 19<span>,</span>314 shared genes (Figure <a
+href="#fig:wgcna_pca" data-reference-type="ref"
+data-reference="fig:wgcna_pca">16</a>b–e, Table S35) established exact
+transcriptome dimensionality: in the 145-sample study-harmonized matrix,
+exactly <strong>7 eigenvectors</strong> exceeded the Broken-Stick null
+expectation (with <strong>3 PCs</strong> capturing 50%, <strong>29
+PCs</strong> capturing 80%, and <strong>59 PCs</strong> capturing 90</p>
+<ul>
+<li><p><strong>Full <code>PC1</code> (30.8%; Tissue
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>96.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R^2 = 96.2\%</annotation></semantics></math>):</strong>
+Separates aerial leaf plastid/ribosomal translation (<em>ATRBP31</em>,
+<em>EMB3137</em>, <em>cL37</em>, <em>bL9c</em>, <em>bS20c</em>,
+<em>RPL15</em>; all <code>M2</code>) from root glutamate/GABA metabolism
+(<em>AtGAD1</em>, <code>M1</code>).</p></li>
+<li><p><strong>Full <code>PC2</code> (14.2%; Light
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>18.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R^2 = 18.1\%</annotation></semantics></math>)
+&amp; <code>PC3</code> (5.3%):</strong> Driven by hypoxia/signaling
+regulators (<em>TMPU</em>, <em>BLH3</em>, <em>EXL2</em>, <em>STR16</em>,
+<em>ATVAMP711</em>) on <code>PC2</code>, and by the canonical auxin
+transcriptional co-repressor <em>TOPLESS</em> (<em>TPL</em> <span
+class="citation" data-cites="szemenyei2008topless">(Szemenyei et al.
+2008)</span>) and xyloglucan synthase <em>ATCSLC05</em> on
+<code>PC3</code>.</p></li>
+<li><p><strong>Root-Only <code>PC2</code> (7.2%; Light
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>23.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R^2 = 23.6\%</annotation></semantics></math>)
+&amp; <code>PC4</code> (5.3%; Gravity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>9.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R^2 = 9.5\%</annotation></semantics></math>):</strong>
+Top-10 drivers include the cell-surface auxin receptor kinase
+<em>TMK1</em> <span class="citation" data-cites="cao2019tmk1">(Cao et
+al. 2019)</span>, plasma-membrane
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mtext mathvariant="normal">Ca</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup><annotation encoding="application/x-tex">\text{Ca}^{2+}</annotation></semantics></math>-ATPase
+<em>ACA8</em>, and pleiotropic transporter <em>ABCG35</em> on Root
+<code>PC2</code>, alongside
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>-tubulin
+<em>TUB5</em>, root arabinogalactan protein <em>AGP30</em>, cell-wall
+<em>ATRGP1</em>, and redox/glycolytic enzymes (<em>GAPC</em>,
+<em>AtFBA8</em>, <em>ATPDI5</em>) on Root <code>PC4</code>.</p></li>
+<li><p><strong>Root-Only <code>PC6</code> (3.6%; primary Gravity Regime
+eigenvector,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>42.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R^2 = 42.6\%</annotation></semantics></math>):</strong>
+Its top-10 aligned loci unite the root-gravitropism E3 ubiquitin ligase
+<em>WAV3</em> (<em>WAVY GROWTH 3</em> <span class="citation"
+data-cites="sakai2012wav3">(Sakai et al. 2012)</span>), the
+tryptophan–auxin regulator <em>AtATR1</em>/<em>MYB34</em>,
+plastid-division ring component <em>PDV1</em>, cell-wall invertase
+<em>ATBFRUCT1</em>, and the core morning circadian oscillator
+<em>LHY</em>—with <strong>five of the top six loci peaking specifically
+in the quiescent center (QC)</strong> in <code>CRA032965</code>
+(Table S36).</p></li>
+</ul>
+<figure id="fig:wgcna_pca" data-latex-placement="t!">
+<img loading="lazy" decoding="async" class="article-fig-img" src="assets/fig15_wgcna_pca_systems_overview.png" />
+<figcaption><strong>Full-matrix signed WGCNA co-expression modules,
+eigenvector variance structure, and PCA top-10 driver loci across 145
+intact <em>Arabidopsis</em> samples.</strong> <strong>a</strong>,
+Module–trait Pearson correlation heatmap for all 8 signed WGCNA modules
+(<code>M1</code>–<code>M8</code>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">\beta = 12</annotation></semantics></math>,
+top 8<span>,</span>000 variable genes across
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>145</mn></mrow><annotation encoding="application/x-tex">N = 145</annotation></semantics></math>
+study-harmonized samples; row labels show module size and within-module
+variance explained by each Module Eigengene; asterisks indicate BH
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub><annotation encoding="application/x-tex">p_{\text{adj}}</annotation></semantics></math>:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi></mi><mo>*</mo></msup><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">^{*}&lt;0.05</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi></mi><mrow><mi>*</mi><mo>*</mo></mrow></msup><mo>&lt;</mo><mn>0.01</mn></mrow><annotation encoding="application/x-tex">^{**}&lt;0.01</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi></mi><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup><mo>&lt;</mo><mn>0.001</mn></mrow><annotation encoding="application/x-tex">^{***}&lt;0.001</annotation></semantics></math>).
+<strong>b</strong>, Eigenvector dimensionality and cumulative variance
+explained comparing unconstrained 19<span>,</span>314-gene PCA (blue
+circles; grey scree bars; 7 eigenvectors exceeding the dashed
+Broken-Stick null; 50% in 3 PCs, 80% in 29 PCs) against the 8 WGCNA
+Module Eigengenes (vermilion triangles; 68.0% cumulative variance).
+<strong>c</strong>, <strong>d</strong>, Study-harmonized PCA ordinations
+for the full multi-tissue matrix
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>145</mn></mrow><annotation encoding="application/x-tex">N = 145</annotation></semantics></math>)
+and root-only subset
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>110</mn></mrow><annotation encoding="application/x-tex">N = 110</annotation></semantics></math>),
+colored by gravity regime and shaped by tissue or light treatment.
+<strong>e</strong>, Signed rotation-loading lollipops for the top 10
+loci aligned with <code>Full PC1</code> (30.8%, organ axis),
+<code>Full PC2</code> (14.2%, light/hypoxia), <code>Root PC2</code>
+(7.2%, <em>TMK1</em>/<em>ACA8</em>/<em>ABCG35</em>), and
+<code>Root PC6</code> (3.6%, primary gravity-regime eigenvector
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>42.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R^2 = 42.6\%</annotation></semantics></math>:
+<em>WAV3</em>, <em>AtATR1</em>, <em>PDV1</em>, <em>LHY</em>). WGCNA
+diagnostics, 9-cell-type spatial module projections, unadjusted
+vs. harmonized covariate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>,
+and expanded <code>Root PC1</code>–<code>PC6</code> top-10 loadings are
+shown in Supplementary Figure S22 and Tables S33–S36.</figcaption>
+</figure>
+</section>
 </section>
 <section id="discussion" class="level1 unnumbered">
-<h1 class="unnumbered" id="sec-11-discussion">Discussion</h1>
+<h1 class="unnumbered" id="sec-13-discussion">Discussion</h1>
 <section
 id="an-integrated-molecularcellularphysical-model-of-plant-root-microgravity-adaptation"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-12-an-integrated-molecular-cellular-physica">An integrated molecular–cellular–physical model
+<h2 class="unnumbered" id="sec-14-an-integrated-molecular-cellular-physica">An integrated molecular–cellular–physical model
 of plant root microgravity adaptation</h2>
 <p>Synthesizing six data modalities across monocot rice and eudicot
 <em>Arabidopsis</em> resolves how plant roots reorganize across
@@ -2581,7 +2965,7 @@ and mechano-danger/ROS–eATP relays (<em>PROPEP</em>–<em>PEPR</em>,
 <section
 id="molecular-choreography-circadian-decoupling-epitranscriptomic-and-translational-buffering-and-cell-wall-mechanics"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-13-molecular-choreography-circadian-decoupl">Molecular choreography: circadian decoupling,
+<h2 class="unnumbered" id="sec-15-molecular-choreography-circadian-decoupl">Molecular choreography: circadian decoupling,
 epitranscriptomic and translational buffering, and cell-wall
 mechanics</h2>
 <p>The strong, directional repression of morning/evening MYB oscillator
@@ -2691,7 +3075,7 @@ anisotropy rather than passive structural collapse.</p>
 <section
 id="anatomical-compartmentalization-distinct-tissue-specific-adaptations-across-the-root-apex-and-seedling-axis"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-14-anatomical-compartmentalization-distinct">Anatomical compartmentalization: distinct
+<h2 class="unnumbered" id="sec-16-anatomical-compartmentalization-distinct">Anatomical compartmentalization: distinct
 tissue-specific adaptations across the root apex and seedling axis</h2>
 <p>A central advance of coupling <code>CRA032965</code> single-cell
 transcriptomics with <code>ggPlantmap</code> <span class="citation"
@@ -2746,13 +3130,18 @@ Concurrently, columella was the <em>only</em> root lineage to strongly
 induce the plasma-membrane NADPH oxidase <em>RBOHF</em>
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>2.2</mn><mspace width="0.222em"></mspace><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mtext mathvariant="normal">FC</mtext></mrow><annotation encoding="application/x-tex">+2.2~\log_2\text{FC}</annotation></semantics></math>,
 Figure <a href="#fig:redox_phenomics" data-reference-type="ref"
-data-reference="fig:redox_phenomics">5</a>c). Because localized
-auxin-triggered ROS bursts act as rapid second messengers during root
-gravitropic bending <span class="citation"
-data-cites="joo2001rosgravitropism">(Joo et al. 2001)</span>, this
-decoupled signature—repressed <em>PIN3</em>/<em>PIN7</em> paired with
-elevated statocyte <em>RBOHF</em>—captures statocytes locked in a
-frustrated gravistimulation state without a coherent directional auxin
+data-reference="fig:redox_phenomics">5</a>c) alongside
+columella-exclusive GO/KEGG enrichment for <em>intracellular pH
+reduction</em> and <em>vacuolar acidification</em>
+(<code>ath04142</code>) paired with repressed <em>Glutathione
+metabolism</em> (<code>ath00480</code>, Supplementary Figure S21).
+Because rapid cytosolic/vacuolar pH shifts and localized auxin-triggered
+ROS bursts act as immediate second messengers during root gravitropic
+bending <span class="citation" data-cites="joo2001rosgravitropism">(Joo
+et al. 2001)</span>, this decoupled signature—repressed
+<em>PIN3</em>/<em>PIN7</em> paired with statocyte <em>RBOHF</em> and
+vacuolar acidification—captures statocytes locked in a frustrated
+gravistimulation state without a coherent directional auxin
 exit.</p></li>
 <li><p><strong>Lateral root cap (LRC) expansion and sloughing
 suppression:</strong> The LRC serves both as the shootward auxin conduit
@@ -2777,7 +3166,9 @@ flow) provides a direct mechanistic explanation for the dramatic LRC
 lineage expansion
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>19.7</mn><mi>%</mi><mo>→</mo><mn>32.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">19.7\% \to 32.8\%</annotation></semantics></math>)
 under 3D clinorotation: delaying distal cap sloughing retains a larger
-sensory and auxin-conducting LRC sheath around the apex.</p></li>
+sensory and auxin-conducting LRC sheath around the apex, accompanied by
+LRC-specific <em>Ribosome</em> (<code>ath03010</code>) and
+<em>Proteasome</em> (<code>ath03050</code>) induction.</p></li>
 <li><p><strong>Epidermal dichotomy (Atrichoblast
 vs. Trichoblast):</strong> The maturation-zone cross-section exposed
 perhaps the most striking anatomical contrast in our atlas: non-hair
@@ -2793,7 +3184,19 @@ modules, whereas adjacent hair-forming trichoblasts contracted fivefold
 repressed the root-hair-specific expansin <em>ATEXP7</em> <span
 class="citation" data-cites="cho2002exp7">(Cho and Cosgrove
 2002)</span>, and turned negative for conserved ribosome biogenesis.
-Projecting the <code>Atrichoblast</code>
+Single-cell KEGG analysis confirmed an exact
+180<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mo>∘</mo></msup><annotation encoding="application/x-tex">^\circ</annotation></semantics></math>
+bioenergetic mirror image (Supplementary Figure S21): atrichoblasts
+induced <em>Ribosome</em> (<code>ath03010</code>) and
+<em>Spliceosome</em> (<code>ath03040</code>) while repressing
+<em>Oxidative phosphorylation</em> (<code>ath00190</code>) and WGCNA
+<code>M3</code> auxin-endocytosis (<em>SAUR32</em>/<em>PICALM10a</em>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1.21</mn></mrow><annotation encoding="application/x-tex">-1.21</annotation></semantics></math>),
+whereas trichoblasts inverted every one of these pathways, upregulating
+<em>Oxidative phosphorylation</em> (<code>ath00190</code>) and <em>cell
+wall organization</em> while repressing
+<em>Ribosome</em>/<em>Spliceosome</em>. Projecting the
+<code>Atrichoblast</code>
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math>
 <code>Trichoblast</code> contrast onto <code>PPA-12</code> (Plant
 Transportome) uncovered the biophysical basis of this split:
@@ -2824,33 +3227,58 @@ transcription in atrichoblasts while losing hair-forming trichoblasts
 reflects a hydraulic reallocation away from delicate tip-growing hairs
 toward mechanically reinforced, hormone-active non-hair
 epidermis.</p></li>
-<li><p><strong>Stele/pericycle insulation and whole-seedling hypoxia
-polarity:</strong> Internal pericycle and vascular tissues exhibited
-muted or inverted conserved-core scores
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mi>−</mi><mn>0.005</mn></mrow><annotation encoding="application/x-tex">\Delta = -0.005</annotation></semantics></math>
-to
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.002</mn></mrow><annotation encoding="application/x-tex">-0.002</annotation></semantics></math>)
-and weakened <code>Pericycle</code>
+<li><p><strong>Ground-tissue/stele specialization and whole-seedling
+hypoxia polarity:</strong> Internal ground and vascular layers displayed
+distinct metabolic programs rather than uniform quiescence:
+<strong>cortex</strong> uniquely induced <em>Circadian rhythm –
+plant</em> (<code>ath04712</code>) and <em>Flavonoid biosynthesis</em>
+(<code>ath00941</code>)—mirroring WGCNA module <code>M8</code>
+(<em>KAI2</em>/<em>CeQORH</em>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.26</mn></mrow><annotation encoding="application/x-tex">+0.26</annotation></semantics></math>
+in cortex/endodermis/pericycle); <strong>endodermis</strong> induced
+<em>Sulfur metabolism</em> (<code>ath00920</code>) and WGCNA
+<code>M4</code> RNA-modification/DNA-repair
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.64</mn></mrow><annotation encoding="application/x-tex">+0.64</annotation></semantics></math>)
+while suppressing <em>Phenylpropanoid</em> (<code>ath00940</code>)
+Casparian-strip lignification; and <strong>vascular/stele</strong> cells
+uniquely activated <em>Phosphatidylinositol signaling</em>
+(<code>ath04070</code>) and <em>Inositol phosphate metabolism</em>
+(<code>ath00562</code>)—the canonical
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mtext mathvariant="normal">InsP</mtext><mn>3</mn></msub><annotation encoding="application/x-tex">\text{InsP}_3</annotation></semantics></math>/<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mtext mathvariant="normal">Ca</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup><annotation encoding="application/x-tex">\text{Ca}^{2+}</annotation></semantics></math>
+second-messenger cascade linked to early gravity transduction—even as
+<code>Pericycle</code>
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math>
-<code>Endodermis</code> signaling, indicating that outer sensory layers
-(LRC and epidermis) buffer the central conducting cylinder from
-mechanical sweeping. At the whole-plant scale, <code>OSD-565</code>
-revealed an exact organ-level polarity reversal for <em>Hypoxia and
-anaerobic response</em> (Leaf/Cotyledon
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.16</mn></mrow><annotation encoding="application/x-tex">+0.16</annotation></semantics></math>
+<code>Endodermis</code> L–R coupling weakened. At the whole-plant scale,
+both <code>OSD-565</code> and WGCNA hypoxia module <code>M5</code>
+independently confirmed an organ-level polarity reversal for <em>Hypoxia
+and anaerobic response</em> (Leaf/Cotyledon
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.16</mn></mrow><annotation encoding="application/x-tex">+0.16</annotation></semantics></math>,
+<code>M5</code>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>+</mi><msup><mn>0.32</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">r = +0.32^{***}</annotation></semantics></math>
 vs. Root
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.10</mn></mrow><annotation encoding="application/x-tex">-0.10</annotation></semantics></math>,
+<code>M5</code> Root Tip
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>−</mi><msup><mn>0.38</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">r = -0.38^{***}</annotation></semantics></math>,
 Figure <a href="#fig:ggplantmap_pathway" data-reference-type="ref"
-data-reference="fig:ggplantmap_pathway">11</a>f,h), alongside conserved
-3-way root repression of the anoxia-responsive universal stress protein
-<em>HRU1</em>—which directly couples N-end rule <em>ERF-VII</em> oxygen
-sensing <span class="citation" data-cites="licausi2011oxygen">(Licausi
-et al. 2011)</span> to <em>RBOHD</em>-mediated ROS homeostasis under
-anoxia <span class="citation" data-cites="gonzali2015hru1">(Gonzali et
-al. 2015)</span>. This split aligns with spaceflight biophysics: in
-microgravity, the absence of buoyancy-driven thermal convection thickens
-unstirred gas boundary layers around transpiring aerial leaves <span
-class="citation"
+data-reference="fig:ggplantmap_pathway">11</a>f,h and Figure <a
+href="#fig:wgcna_pca" data-reference-type="ref"
+data-reference="fig:wgcna_pca">16</a>a), while single-cell
+<code>M5</code> projection localized protoplasting hypoxia repression
+specifically to exposed outer LRC
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.89</mn></mrow><annotation encoding="application/x-tex">-0.89</annotation></semantics></math>)
+and atrichoblast
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.86</mn></mrow><annotation encoding="application/x-tex">-0.86</annotation></semantics></math>)
+layers while the shielded inner QC stayed neutral
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.03</mn></mrow><annotation encoding="application/x-tex">-0.03</annotation></semantics></math>).
+Paired with conserved 3-way root repression of the anoxia-responsive
+universal stress protein <em>HRU1</em>—which couples N-end rule
+<em>ERF-VII</em> oxygen sensing <span class="citation"
+data-cites="licausi2011oxygen">(Licausi et al. 2011)</span> to
+<em>RBOHD</em>-mediated ROS homeostasis <span class="citation"
+data-cites="gonzali2015hru1">(Gonzali et al. 2015)</span>—this spatial
+pattern aligns with spaceflight biophysics: absent buoyant convection
+thickens unstirred gas boundary layers around transpiring aerial leaves
+<span class="citation"
 data-cites="monje2003farming kitaya2006gasexchange">(Monje et al. 2003;
 Kitaya et al. 2006)</span>, whereas root hypoxia depends critically on
 substrate liquid-film
@@ -2863,7 +3291,7 @@ latency.</p></li>
 <section
 id="whole-organ-coordination-through-intercellular-cellchat_4_plants-and-symplastic-ppa-16ppa-17-signaling-networks"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-15-whole-organ-coordination-through-interce">Whole-organ coordination through intercellular
+<h2 class="unnumbered" id="sec-17-whole-organ-coordination-through-interce">Whole-organ coordination through intercellular
 (<code>CellChat_4_plants</code>) and symplastic
 (<code>PPA-16</code>/<code>PPA-17</code>) signaling networks</h2>
 <p>A longstanding question in gravitational biology is how local gravity
@@ -3017,9 +3445,106 @@ auxin, metabolites, and small RNAs across the root apex to synchronize
 whole-organ physiology.</p>
 </section>
 <section
+id="transcriptome-variance-architecture-wgcna-co-expression-hubs-and-pca-eigenvector-drivers"
+class="level2 unnumbered">
+<h2 class="unnumbered" id="sec-18-transcriptome-variance-architecture-wgcn">Transcriptome variance architecture: WGCNA
+co-expression hubs and PCA eigenvector drivers</h2>
+<p>Decomposing the full 145-sample intact RNA-seq compendium through
+unsupervised signed WGCNA <span class="citation"
+data-cites="langfelder2008wgcna">(Langfelder and Horvath 2008)</span>
+and full-matrix PCA (Figure <a href="#fig:wgcna_pca"
+data-reference-type="ref" data-reference="fig:wgcna_pca">16</a>,
+Supplementary Figure S22) provides an independent, hypothesis-free
+validation of our multi-scale root model while nominating previously
+unrecognized hub regulators. First, the finding that just <strong>8
+WGCNA Module Eigengenes capture 68.0% of variable transcriptome
+variance</strong>—closely shadowing the <strong>7
+Broken-Stick-significant multi-tissue PCs</strong> (and <strong>10
+significant root-only PCs</strong>)—proves that plant responses to
+simulated and orbital microgravity are governed by a low-dimensional set
+of tightly co-regulated biological circuits rather than stochastic
+genome-wide noise. Crucially, study-level harmonization confirms that
+organ identity (<code>Full PC1</code>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">30.8\%</annotation></semantics></math>,
+Tissue
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>96.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R^2 = 96.2\%</annotation></semantics></math>;
+<code>M1</code> Root vs. <code>M2</code> Leaf) dominates global
+variance, demonstrating quantitatively why whole-seedling assays dilute
+root-specific gravity signals.</p>
+<p>Second, the top intramodular hubs
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><mtext mathvariant="normal">ME</mtext></msub><annotation encoding="application/x-tex">k_{\text{ME}}</annotation></semantics></math>)
+and top-10 eigenvector driver loci pinpoint the exact molecular switches
+linking environmental inputs to root morphogenesis:</p>
+<ul>
+<li><p><strong>Root-specific gravity eigenvector (<code>Root PC6</code>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>42.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R^2 = 42.6\%</annotation></semantics></math>
+Gravity Regime):</strong> Unsupervised SVD of 110 intact root samples
+isolated a dedicated gravity-regime axis whose top-10 aligned loci
+directly recover <em>WAV3</em> (<em>WAVY GROWTH 3</em>, an E3 ubiquitin
+ligase required for normal root gravitropism and surface waving <span
+class="citation" data-cites="sakai2012wav3">(Sakai et al. 2012)</span>),
+the tryptophan–auxin regulator <em>AtATR1</em>/<em>MYB34</em>, the
+plastid-division ring component <em>PDV1</em> (linking
+amyloplast/plastid biogenesis directly to gravity sensing), cell-wall
+invertase <em>ATBFRUCT1</em>, and the core morning circadian oscillator
+<em>LHY</em>. Remarkably, five of the top six loci on
+<code>Root PC6</code> exhibit their strongest single-cell perturbation
+inside the <strong>quiescent center (QC)</strong>, independently
+confirming the QC as the primary transcriptional nexus of
+altered-gravity root sensing.</p></li>
+<li><p><strong>Non-canonical and canonical auxin switches
+(<em>TMK1</em>, <em>TPL</em>, <em>SAUR32</em>,
+<em>PICALM10a</em>):</strong> Alongside our
+<code>CellChat_4_plants</code> <em>PIN2</em>–<em>AUX1</em>/<em>AFB1</em>
+circuit, unsupervised PCA and WGCNA surfaced three complementary tiers
+of auxin control: the plasma-membrane Transmembrane Kinase <em>TMK1</em>
+(a top-10 driver of <code>Root PC2</code> alongside
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mtext mathvariant="normal">Ca</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup><annotation encoding="application/x-tex">\text{Ca}^{2+}</annotation></semantics></math>-ATPase
+<em>ACA8</em> and transporter <em>ABCG35</em>), which mediates
+cell-surface auxin signaling to regulate differential growth <span
+class="citation" data-cites="cao2019tmk1">(Cao et al. 2019)</span>; the
+master nuclear AUX/IAA transcriptional co-repressor <em>TOPLESS</em>
+(<em>TPL</em> <span class="citation"
+data-cites="szemenyei2008topless">(Szemenyei et al. 2008)</span>, top-10
+on <code>Full PC3</code> paired with xyloglucan synthase
+<em>ATCSLC05</em>); and the WGCNA <code>M3</code> auxin–endocytosis hubs
+<em>SAUR32</em> and clathrin-trafficking adaptor
+<em>PICALM10a</em>.</p></li>
+<li><p><strong>Root skewing,
+GABA/<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mtext mathvariant="normal">Ca</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup><annotation encoding="application/x-tex">\text{Ca}^{2+}</annotation></semantics></math>
+metabolism, and microtubule cytoskeleton (<em>KAI2</em>,
+<em>AtGAD1</em>, <em>TUB5</em>, <em>AGP30</em>):</strong> The
+light/flavonoid/ISS-repressed module <code>M8</code>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>−</mi><msup><mn>0.88</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">r = -0.88^{***}</annotation></semantics></math>
+Dark,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msup><mn>0.32</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">-0.32^{***}</annotation></semantics></math>
+ISS Flight) is anchored by the karrikin receptor <em>KAI2</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mtext mathvariant="normal">ME</mtext></msub><mo>=</mo><mn>0.95</mn></mrow><annotation encoding="application/x-tex">k_{\text{ME}} = 0.95</annotation></semantics></math>),
+which genetically regulates <em>Arabidopsis</em> root skewing and
+epidermal hair development <span class="citation"
+data-cites="swarbreck2019kai2">(Swarbreck et al. 2019)</span>—connecting
+orbital light/skewing phenotypes <span class="citation"
+data-cites="califar2020skewing">(Califar et al. 2020)</span> to a
+discrete 38-gene co-expression module. Likewise, <code>M1</code>’s top
+hub <em>AtGAD1</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mtext mathvariant="normal">ME</mtext></msub><mo>=</mo><mn>0.98</mn></mrow><annotation encoding="application/x-tex">k_{\text{ME}} = 0.98</annotation></semantics></math>,
+calmodulin-regulated glutamate decarboxylase driving the root GABA
+shunt) and <code>Root PC4</code>’s top drivers <em>TUB5</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>-tubulin
+5) and <em>AGP30</em> (root arabinogalactan protein) tie cytoskeletal
+orientation, extracellular matrix anisotropy, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mtext mathvariant="normal">Ca</mtext><mrow><mn>2</mn><mo>+</mo></mrow></msup><annotation encoding="application/x-tex">\text{Ca}^{2+}</annotation></semantics></math>/GABA
+signaling directly into the root microgravity network, while
+<code>M7</code>’s sharp QC peak
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>1.79</mn></mrow><annotation encoding="application/x-tex">+1.79</annotation></semantics></math>)
+confirms localized cell-cycle/kinesin-motor activation inside the
+stem-cell niche.</p></li>
+</ul>
+</section>
+<section
 id="physiological-and-behavioral-consequences-directional-disorganization-light-gated-redox-homeostasis-and-refutation-of-radial-swelling"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-16-physiological-and-behavioral-consequence">Physiological and behavioral consequences:
+<h2 class="unnumbered" id="sec-19-physiological-and-behavioral-consequence">Physiological and behavioral consequences:
 directional disorganization, light-gated redox homeostasis, and
 refutation of radial swelling</h2>
 <p>Translating these molecular and intercellular networks to whole-root
@@ -3112,7 +3637,7 @@ while buffering microgravity boundary-layer oxidative stress.</p>
 <section
 id="ground-analogues-versus-orbital-spaceflight-a-mechanistic-fidelity-matrix"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-17-ground-analogues-versus-orbital-spacefli">Ground analogues versus orbital spaceflight: a
+<h2 class="unnumbered" id="sec-20-ground-analogues-versus-orbital-spacefli">Ground analogues versus orbital spaceflight: a
 mechanistic fidelity matrix</h2>
 <p>Table <a href="#tab:fidelity" data-reference-type="ref"
 data-reference="tab:fidelity">[tab:fidelity]</a> synthesizes which
@@ -3227,7 +3752,7 @@ immune/ROS</td>
 <section
 id="experimental-design-rules-and-translational-levers-for-lunar-and-martian-space-agronomy"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-18-experimental-design-rules-and-translatio">Experimental design rules and translational
+<h2 class="unnumbered" id="sec-21-experimental-design-rules-and-translatio">Experimental design rules and translational
 levers for lunar and Martian space agronomy</h2>
 <p>Our cross-study synthesis yields four concrete design rules for
 future ground and orbital campaigns:</p>
@@ -3321,7 +3846,7 @@ Artemis and Mars greenhouse crops.</p>
 </section>
 <section id="methodological-boundaries-and-future-directions"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-19-methodological-boundaries-and-future-dir">Methodological boundaries and future
+<h2 class="unnumbered" id="sec-22-methodological-boundaries-and-future-dir">Methodological boundaries and future
 directions</h2>
 <p>Several transparent boundaries define priorities for next-generation
 studies: rice <code>DRA013338</code> and <em>Arabidopsis</em>
@@ -3345,10 +3870,10 @@ clinorotation and fractional-gravity flight.</p>
 </section>
 </section>
 <section id="methods" class="level1 unnumbered">
-<h1 class="unnumbered" id="sec-20-methods">Methods</h1>
+<h1 class="unnumbered" id="sec-23-methods">Methods</h1>
 <section id="reprocessing-of-rice-dra013338-and-ortholog-mapping"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-21-reprocessing-of-rice-dra013338-and-ortho">Reprocessing of rice <code>DRA013338</code> and
+<h2 class="unnumbered" id="sec-24-reprocessing-of-rice-dra013338-and-ortho">Reprocessing of rice <code>DRA013338</code> and
 ortholog mapping</h2>
 <p>All 25 paired-end Illumina NovaSeq 6000 runs of
 <code>DRA013338</code> (<em>qsor1</em>-NIL,
@@ -3387,7 +3912,7 @@ Plants release-59 Compara 112
 </section>
 <section id="standardization-meta-analysis-and-scrna-seq-integration"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-22-standardization-meta-analysis-and-scrna-">Standardization, meta-analysis, and scRNA-seq
+<h2 class="unnumbered" id="sec-25-standardization-meta-analysis-and-scrna-">Standardization, meta-analysis, and scRNA-seq
 integration</h2>
 <p>NASA OSDR contrasts (<code>OSD-120</code>, <code>OSD-193</code>,
 <code>OSD-208</code>, <code>OSD-251</code>, <code>OSD-565</code>) and
@@ -3443,7 +3968,7 @@ previously established pipelines archived in the repository.</p>
 <section
 id="spatial-anatomical-mapping-ggplantmap-and-cellcell-communication-cellchat_4_plants"
 class="level2 unnumbered">
-<h2 class="unnumbered" id="sec-23-spatial-anatomical-mapping-ggplantmap-an">Spatial anatomical mapping
+<h2 class="unnumbered" id="sec-26-spatial-anatomical-mapping-ggplantmap-an">Spatial anatomical mapping
 (<code>ggPlantmap</code>) and cell–cell communication
 (<code>CellChat_4_plants</code>)</h2>
 <p>Gene-Venn and GO:BP Pathway-Venn clusters were projected onto
@@ -3511,9 +4036,101 @@ class="citation" data-cites="barker2026plantosdrmcp">(Barker
 2026d)</span> alongside interactive Cytoscape.js, SVG Sankey, and
 <code>nf-metro</code> HTML explorers on GitHub Pages.</p>
 </section>
+<section
+id="tissue--and-cell-type-specific-go-and-kegg-over-representation-analysis"
+class="level2 unnumbered">
+<h2 class="unnumbered" id="sec-27-tissue-and-cell-type-specific-go-and-keg">Tissue- and cell-type-specific GO and KEGG
+over-representation analysis</h2>
+<p>Gene Ontology (<code>GO:BP</code>, <code>GO:MF</code>,
+<code>GO:CC</code>) and KEGG pathway over-representation analyses
+(<code>integration/20_tissue_go_kegg_enrichment.R</code>) were performed
+using <code>clusterProfiler</code> v4 <span class="citation"
+data-cites="wu2021clusterprofiler">(Wu et al. 2021)</span> and
+<code>org.At.tair.db</code> (universe = study-expressed TAIR10 loci; BH
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">p_{\text{adj}} &lt; 0.05</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>&lt;</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">q &lt; 0.25</annotation></semantics></math>,
+gene-set size 5–500). Official <em>Arabidopsis thaliana</em> KEGG
+pathway annotations (<code>ath</code>: 163 pathways across
+6<span>,</span>577 TAIR10 loci, 14<span>,</span>774 gene–pathway links
+<span class="citation" data-cites="kanehisa2023kegg">(Kanehisa et al.
+2023)</span>) were retrieved via <code>KEGGREST</code> and frozen
+locally in <code>integration/resources/kegg_ath_pathways.tsv</code> for
+deterministic reproducibility. Up- and down-regulated DEGs were tested
+separately across ten standardized bulk tissue contrasts (BH
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mtext mathvariant="normal">adj</mtext></msub><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">p_{\text{adj}} &lt; 0.05</annotation></semantics></math>,
+with documented nominal
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">p &lt; 0.05</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mtext mathvariant="normal">FC</mtext><mo stretchy="false" form="prefix">|</mo><mo>≥</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">|\log_2\text{FC}| \ge 0.5</annotation></semantics></math>
+sensitivity tier for <code>OSD-251</code>) and all nine
+<code>CRA032965</code> root-tip cell types
+(<code>p_val_adj &lt; 0.05</code>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mtext mathvariant="normal">avg_</mtext><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mtext mathvariant="normal">FC</mtext><mo stretchy="false" form="prefix">|</mo><mo>≥</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">|\text{avg\_}\log_2\text{FC}| \ge 0.25</annotation></semantics></math>;
+Tables S30–S32).</p>
+</section>
+<section
+id="full-matrix-signed-wgcna-and-pca-eigenvector-loading-decomposition"
+class="level2 unnumbered">
+<h2 class="unnumbered" id="sec-28-full-matrix-signed-wgcna-and-pca-eigenve">Full-matrix signed WGCNA and PCA eigenvector
+loading decomposition</h2>
+<p>All 145 intact <em>Arabidopsis</em> bulk RNA-seq samples across
+<code>OSD-120</code> (36), <code>OSD-193</code> (32),
+<code>OSD-208</code> (6), <code>OSD-251</code> (20),
+<code>OSD-565</code> (45; annotated via
+<code>GLDS-558_rna_seq_SampleTable.csv</code>), and
+<code>CRA028515</code> (6) were merged on their intersection of
+19<span>,</span>314 shared expressed TAIR10 loci
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mo stretchy="false" form="prefix">[</mo><mtext mathvariant="normal">DESeq2_norm</mtext><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">\log_2[\text{DESeq2\_norm} + 1]</annotation></semantics></math>,
+mean
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&gt;</mo><mn>1.0</mn></mrow><annotation encoding="application/x-tex">&gt; 1.0</annotation></semantics></math>,
+SD
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&gt;</mo><mn>0.15</mn></mrow><annotation encoding="application/x-tex">&gt; 0.15</annotation></semantics></math>;
+<code>integration/21_wgcna_and_pca_eigenvectors.R</code>). Study-level
+batch offsets were removed with <code>limma::removeBatchEffect</code>
+using a full-rank biological design
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∼</mo><mtext mathvariant="normal">is_leaf</mtext><mo>+</mo><mtext mathvariant="normal">gravity_regime</mtext><mo>+</mo><mtext mathvariant="normal">light_regime</mtext></mrow><annotation encoding="application/x-tex">\sim \text{is\_leaf} + \text{gravity\_regime} + \text{light\_regime}</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>145</mn></mrow><annotation encoding="application/x-tex">N = 145</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∼</mo><mtext mathvariant="normal">gravity_regime</mtext><mo>+</mo><mtext mathvariant="normal">light_regime</mtext></mrow><annotation encoding="application/x-tex">\sim \text{gravity\_regime} + \text{light\_regime}</annotation></semantics></math>
+for the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>110</mn></mrow><annotation encoding="application/x-tex">N = 110</annotation></semantics></math>
+root-only subset), retaining the unadjusted matrix for
+variance-attribution diagnostics. Signed WGCNA <span class="citation"
+data-cites="langfelder2008wgcna">(Langfelder and Horvath 2008)</span>
+was run in a single exact block on the top 8<span>,</span>000 most
+variable genes (<code>networkType = "signed"</code>,
+<code>TOMType = "signed"</code>, soft-threshold
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">\beta = 12</annotation></semantics></math>
+per Langfelder–Horvath signed-network guidelines for multi-organ
+matrices, <code>minModuleSize = 35</code>,
+<code>mergeCutHeight = 0.15</code>, <code>deepSplit = 4</code>).
+Within-module eigengene variance was taken from
+<code>moduleEigengenes$varExplained</code>, and cumulative full-matrix
+variance across <code>ME1</code>–<code>ME8</code> was computed by
+sequential orthonormal QR projection of scaled expression onto
+<code>ME[, 1:k]</code>. Module–trait Pearson correlations used Student
+asymptotic
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>-values
+(BH-adjusted), intramodular hub genes were ranked by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mtext mathvariant="normal">ME</mtext></msub><mo>=</mo><mtext mathvariant="normal">cor</mtext><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><msub><mtext mathvariant="normal">ME</mtext><mi>m</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">k_{\text{ME}} = \text{cor}(x_i, \text{ME}_m)</annotation></semantics></math>,
+and each module was spatially projected onto all nine
+<code>CRA032965</code> cell types via mean cell-type
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mtext mathvariant="normal">FC</mtext></mrow><annotation encoding="application/x-tex">\log_2\text{FC}</annotation></semantics></math>
+(Tables S33–S34). Full SVD/PCA
+(<code>prcomp(center = TRUE, scale. = TRUE)</code>) across all
+19<span>,</span>314 genes quantified eigenvalues, Broken-Stick null
+thresholds
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>b</mi><mi>k</mi></msub><mo>=</mo><mfrac><mn>100</mn><mi>p</mi></mfrac><msubsup><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mi>k</mi></mrow><mi>p</mi></msubsup><mfrac><mn>1</mn><mi>j</mi></mfrac></mrow><annotation encoding="application/x-tex">b_k = \frac{100}{p}\sum_{j=k}^p \frac{1}{j}</annotation></semantics></math>),
+per-PC covariate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>
+via linear models, and the top 10 absolute, positive, and negative
+rotation-loading loci for <code>PC1</code>–<code>PC10</code> annotated
+with <code>org.At.tair.db</code> symbols, WGCNA modules, and
+<code>CRA032965</code> peak cell types (Tables S35–S36).</p>
+</section>
 </section>
 <section id="data-availability" class="level1 unnumbered">
-<h1 class="unnumbered" id="sec-24-data-availability">Data availability</h1>
+<h1 class="unnumbered" id="sec-29-data-availability">Data availability</h1>
 <p>All raw sequencing accessions are publicly available under DDBJ
 <code>DRA013338</code>, NGDC GSA <code>CRA028515</code>,
 <code>CRA028542</code>, and <code>CRA032965</code>, and NASA OSDR
@@ -3525,7 +4142,7 @@ standardized contrasts, meta-analysis outputs, and SHA-256 checksums
 <code>RPM_omics</code> repository.</p>
 </section>
 <section id="code-availability" class="level1 unnumbered">
-<h1 class="unnumbered" id="sec-25-code-availability">Code availability</h1>
+<h1 class="unnumbered" id="sec-30-code-availability">Code availability</h1>
 <p>All pipeline scripts, R/Python environments, and figure generators
 (<code>integration/09_npj_synthesis_figures.R</code>) are available
 under the MIT License at <a
@@ -3536,15 +4153,15 @@ href="https://dr-richard-barker.github.io/RPM_omics/"
 class="uri">https://dr-richard-barker.github.io/RPM_omics/</a>).</p>
 </section>
 <section id="acknowledgements" class="level1 unnumbered">
-<h1 class="unnumbered" id="sec-26-acknowledgements">Acknowledgements</h1>
+<h1 class="unnumbered" id="sec-31-acknowledgements">Acknowledgements</h1>
 <p>[Insert acknowledgements and funding sources.]</p>
 </section>
 <section id="author-contributions" class="level1 unnumbered">
-<h1 class="unnumbered" id="sec-27-author-contributions">Author contributions</h1>
+<h1 class="unnumbered" id="sec-32-author-contributions">Author contributions</h1>
 <p>[Insert CRediT author contributions.]</p>
 </section>
 <section id="competing-interests" class="level1 unnumbered">
-<h1 class="unnumbered" id="sec-28-competing-interests">Competing interests</h1>
+<h1 class="unnumbered" id="sec-33-competing-interests">Competing interests</h1>
 <p>R.J.B. is the founder of Collaborative Science Environment (CoSE),
 which develops the SciSpinner hardware platform.</p>
 <h1 id="sec-references">References</h1>
@@ -3615,6 +4232,13 @@ Robert J. Ferl. 2020. <span>“Root Skewing-Associated Genes Impact the
 Spaceflight Response of <span>Arabidopsis</span> Thaliana.”</span>
 <em>Frontiers in Plant Science</em> 11: 239. <a
 href="https://doi.org/10.3389/fpls.2020.00239">https://doi.org/10.3389/fpls.2020.00239</a>.
+</div>
+<div id="ref-cao2019tmk1" class="csl-entry" role="listitem">
+Cao, Min, Rong Chen, Pan Li, et al. 2019.
+<span>“<span>TMK1</span>-Mediated Auxin Signalling Regulates
+Differential Growth of the Apical Hook.”</span> <em>Nature</em> 568
+(7751): 240–43. <a
+href="https://doi.org/10.1038/s41586-019-1069-7">https://doi.org/10.1038/s41586-019-1069-7</a>.
 </div>
 <div id="ref-chehab2012thigmo" class="csl-entry" role="listitem">
 Chehab, E. Wassim, Chen Yao, Zachary Henderson, Se Kim, and Janet Braam.
@@ -3847,6 +4471,13 @@ class="nocase">RNA-seq</span> Data.”</span> <em>bioRxiv</em>, ahead of
 print. <a
 href="https://doi.org/10.1101/2021.05.05.442755">https://doi.org/10.1101/2021.05.05.442755</a>.
 </div>
+<div id="ref-kanehisa2023kegg" class="csl-entry" role="listitem">
+Kanehisa, Minoru, Miho Furumichi, Yoko Sato, Masayuki Kawashima, and
+Mari Ishiguro-Watanabe. 2023. <span>“<span>KEGG</span> for
+Taxonomy-Based Analysis of Pathways and Genomes.”</span> <em>Nucleic
+Acids Research</em> 51 (D1): D587–92. <a
+href="https://doi.org/10.1093/nar/gkac963">https://doi.org/10.1093/nar/gkac963</a>.
+</div>
 <div id="ref-karpinski1999apx2" class="csl-entry" role="listitem">
 Karpiński, Stanisław Mariusz, Helen Reynolds, Barbara Karpińska, Gunnar
 Wingsle, Gary P. Creissen, and Philip M. Mullineaux. 1999.
@@ -3891,6 +4522,12 @@ Uga. 2023. <span>“Transcriptome Profiles of Rice Roots Under Simulated
 Microgravity Conditions and Following Gravistimulation.”</span>
 <em>Frontiers in Plant Science</em> 14: 1193042. <a
 href="https://doi.org/10.3389/fpls.2023.1193042">https://doi.org/10.3389/fpls.2023.1193042</a>.
+</div>
+<div id="ref-langfelder2008wgcna" class="csl-entry" role="listitem">
+Langfelder, Peter, and Steve Horvath. 2008. <span>“<span>WGCNA</span>:
+An <span>R</span> Package for Weighted Correlation Network
+Analysis.”</span> <em>BMC Bioinformatics</em> 9: 559. <a
+href="https://doi.org/10.1186/1471-2105-9-559">https://doi.org/10.1186/1471-2105-9-559</a>.
 </div>
 <div id="ref-lee2018rootclock" class="csl-entry" role="listitem">
 Lee, Hong Gil, and Pil Joon Seo. 2018. <span>“Dependence and
@@ -4031,6 +4668,14 @@ Standards for Space Omics Processing.”</span> <em>Patterns</em> 1 (9):
 100148. <a
 href="https://doi.org/10.1016/j.patter.2020.100148">https://doi.org/10.1016/j.patter.2020.100148</a>.
 </div>
+<div id="ref-sakai2012wav3" class="csl-entry" role="listitem">
+Sakai, Tatsuya, Satoshi Mochizuki, Ken Haga, et al. 2012.
+<span>“<span>WAVY GROWTH 3</span> Encodes a <span>E3</span> Ubiquitin
+Ligase That Controls Root Gravitropism in
+<span>Arabidopsis</span>.”</span> <em>The Plant Journal</em> 70 (2):
+303–14. <a
+href="https://doi.org/10.1111/j.1365-313X.2011.04870.x">https://doi.org/10.1111/j.1365-313X.2011.04870.x</a>.
+</div>
 <div id="ref-sarkar2007wox5" class="csl-entry" role="listitem">
 Sarkar, Ananda Kumar, Marijn Luijten, Shunsuke Miyashima, et al. 2007.
 <span>“Conserved Factors Regulate Signalling in <span>Arabidopsis</span>
@@ -4119,12 +4764,26 @@ Activity and Potential to Regulate Cell-to-Cell Trafficking.”</span>
 <em>The Plant Cell</em> 21 (2): 581–94. <a
 href="https://doi.org/10.1105/tpc.108.060145">https://doi.org/10.1105/tpc.108.060145</a>.
 </div>
+<div id="ref-swarbreck2019kai2" class="csl-entry" role="listitem">
+Swarbreck, Stéphanie M., Yannick Guerringue, Elsa Matthus, Fiona J. C.
+Jamieson, and Julia M. Davies. 2019. <span>“<span>KAI2</span> Signaling
+Regulates Root Skewing in <span>Arabidopsis</span> Thaliana.”</span>
+<em>The Plant Journal</em> 98 (5): 880–92. <a
+href="https://doi.org/10.1111/tpj.14233">https://doi.org/10.1111/tpj.14233</a>.
+</div>
 <div id="ref-swarup2005aux1" class="csl-entry" role="listitem">
 Swarup, Ranjan, Eric M. Kramer, Paula Jay Perry, et al. 2005.
 <span>“Root Gravitropism Requires Lateral Root Cap and Epidermal Cells
 for Transport and Response to a Mobile Auxin Signal.”</span> <em>Nature
 Cell Biology</em> 7 (11): 1057–65. <a
 href="https://doi.org/10.1038/ncb1316">https://doi.org/10.1038/ncb1316</a>.
+</div>
+<div id="ref-szemenyei2008topless" class="csl-entry" role="listitem">
+Szemenyei, Heidi, Mike Hannon, and Jeff A. Long. 2008.
+<span>“<span>TOPLESS</span> Mediates Auxin-Dependent Transcriptional
+Repression During <span>Arabidopsis</span> Embryogenesis.”</span>
+<em>Science</em> 319 (5868): 1384–86. <a
+href="https://doi.org/10.1126/science.1151461">https://doi.org/10.1126/science.1151461</a>.
 </div>
 <div id="ref-taniguchi2017lazy1" class="csl-entry" role="listitem">
 <span class="nocase">Taniguchi, Masatoshi, Masahiko Furutani, Takeshi
@@ -4189,6 +4848,13 @@ al.</span> 2020. <span>“Hydrogen Peroxide Sensor <span>HPCA1</span> Is
 an <span>LRR</span> Receptor Kinase in <span>Arabidopsis</span>.”</span>
 <em>Nature</em> 578 (7796): 577–81. <a
 href="https://doi.org/10.1038/s41586-020-2032-3">https://doi.org/10.1038/s41586-020-2032-3</a>.
+</div>
+<div id="ref-wu2021clusterprofiler" class="csl-entry" role="listitem">
+Wu, Tianzhi, Erqiang Hu, Shuangbin Xu, et al. 2021. <span>“<span
+class="nocase">clusterProfiler</span> 4.0: A Universal Enrichment Tool
+for Interpreting Omics Data.”</span> <em>The Innovation</em> 2 (3):
+100141. <a
+href="https://doi.org/10.1016/j.xinn.2021.100141">https://doi.org/10.1016/j.xinn.2021.100141</a>.
 </div>
 <div id="ref-wudick2015aquaporin" class="csl-entry" role="listitem">
 Wudick, Michael M., Xiaojuan Li, Valeria Valentini, et al. 2015.

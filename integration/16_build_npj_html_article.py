@@ -32,6 +32,8 @@ FIG_PATH_MAP = {
     "figures/fig_cellchat_root_communication.png": "assets/fig20_cellchat_root_communication.png",
     "figures/fig_ppa_cellchat_spatial.png": "assets/fig21_ppa_cellchat_spatial.png",
     "figures/fig_systems_synthesis_montage.png": "assets/fig22_systems_synthesis_montage.png",
+    "figures/fig_tissue_go_kegg_rpm_vs_iss.png": "assets/fig14_tissue_go_kegg_rpm_vs_iss.png",
+    "figures/fig_wgcna_pca_systems_overview.png": "assets/fig15_wgcna_pca_systems_overview.png",
 }
 
 

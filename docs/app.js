@@ -96,6 +96,20 @@ const MAIN_FIGURES = [
     src: "assets/fig22_systems_synthesis_montage.png",
     title: "Figure 13. Systems-Level Synthesis Montage (Sankey, SPOKE KG & nf-metro Map)",
     caption: "a, Quantitative 5-stage Sankey diagram tracing flows from gravity regimes through conserved/buffered filters, ggPlantmap spatial niches, and CellChat/PPA signaling axes to BLSS space agronomy outcomes. b, Five-layer SPOKE-Plant-GeneLab Knowledge Graph (67 nodes, 87 ontology edges conforming to Plant_OSDR_Model_Context_Protocol_-MCP-) uniting Factor (PECO), Study (OSDR/GSA/DDBJ), Anatomy (PO), Arabidopsis Gene (TAIR10), and rice MGene (RAP-DB, including qSOR1). c, Six-line nf-metro transit pipeline map. Interactive web explorers are linked directly above."
+  },
+  {
+    badge: "Main Fig. 14",
+    isMain: true,
+    src: "assets/fig14_tissue_go_kegg_rpm_vs_iss.png",
+    title: "Figure 14. Tissue-Specific GO:BP & KEGG Pathway Enrichment (ISS vs. RPM / Clinostat)",
+    caption: "Diverging lollipop (a, GO:BP) and bar-lollipop (b, official Arabidopsis KEGG ath pathways) plots comparing induced (vermilion) and repressed (blue) DEGs across ten tissue contrasts spanning ISS spaceflight (OSD-120 Dark/Light root tip, OSD-193 8d root, OSD-251 seedling) and ground clinostats (CRA028515 RNA, CRA028542 Ribo, OSD-565 root & leaf, rice DRA013338 0h & 3h). Captures root-specific Ribosome (ath03010) induction, the rice 0h->3h ER-processing (ath04141) vs. ribosome-biogenesis (ath03008) flip, ISS photosystem/light repression, and organ-divergent phenylpropanoid (ath00940) remodeling (Tables S30-S31)."
+  },
+  {
+    badge: "Main Fig. 15",
+    isMain: true,
+    src: "assets/fig15_wgcna_pca_systems_overview.png",
+    title: "Figure 15. Full-Matrix Signed WGCNA Co-Expression Modules & PCA Top-10 Driver Loci",
+    caption: "a, Signed WGCNA (beta = 12, N = 145 study-harmonized intact Arabidopsis samples, 8,000 variable genes) module-trait correlations across 8 modules (M1-M8; 48-69% within-module variance). b, Eigenvector dimensionality showing 8 WGCNA Module Eigengenes capture 68.0% of total variance alongside 7 Broken-Stick-significant PCs (50% in 3 PCs, 80% in 29 PCs). c-d, Full (N = 145) and Root-only (N = 110) harmonized PCA ordinations. e, Top 10 rotation-loading loci aligned with Full PC1 (AtGAD1 vs. leaf plastids), Full PC2, Root PC2 (TMK1, ACA8, ABCG35), and gravity-axis Root PC6 (R2 = 42.6%: WAV3, AtATR1, PDV1, LHY; Tables S33-S36)."
   }
 ];
 
@@ -239,6 +253,20 @@ const SUPP_FIGURES = [
     src: "assets/supplementary/fig3c_confinement_curve.png",
     title: "Figure S20. Auxin Confinement Sensitivity Curve & Hypoxic-Root Growth Coupling",
     caption: "Biophysical sensitivity curve quantifying QC auxin retention as a function of PIN3/PIN7 efflux scaling (pin37 from 0.2 to 1.0), demonstrating that the empirically observed repression in both CARA bulk flight (0.59) and CRA032965 Columella (0.52) sits on the steep shoulder of auxin confinement. Companion plots: Virtual Root hypoxic-root response (fig4_hypoxic_root.png) and growth-coupling model (fig5_growth_coupling.png) are archived in docs/assets/."
+  },
+  {
+    badge: "Figure S21",
+    category: "scrna",
+    src: "assets/figS21_scrna_celltype_go_kegg_lollipop.png",
+    title: "Figure S21. Single-Cell 9-Cell-Type Root-Tip GO:BP & KEGG Lollipop Atlas (CRA032965)",
+    caption: "Diverging GO:BP (a) and official KEGG ath pathway (b) enrichment across all 9 CRA032965 root cell types (3D Clinostat vs. 1g; Table S32). Highlights the exact 180-degree Atrichoblast vs. Trichoblast mirror split (Ribosome/Spliceosome vs. Oxidative phosphorylation ath00190), Columella vacuolar acidification (ath04142), Cortex circadian/flavonoid induction (ath04712/ath00941), Endodermis sulfur metabolism (ath00920), and Vascular phosphatidylinositol signaling (ath04070/ath00562)."
+  },
+  {
+    badge: "Figure S22",
+    category: "cross-species",
+    src: "assets/figS22_wgcna_pca_diagnostics_top10.png",
+    title: "Figure S22. WGCNA Soft-Threshold Diagnostics, 9-Cell-Type Projection, & Root PCA Top-10 Loci",
+    caption: "a-b, Signed WGCNA soft-threshold scale-free R2 and mean connectivity (beta = 12). c, Spatial projection of WGCNA modules M1-M8 onto all 9 CRA032965 root cell types (M7 cell-cycle/kinesin QC surge +1.79; M5 hypoxia outer-layer LRC/Atrichoblast inversion vs. neutral QC; M8 KAI2/flavonoid cortex induction). d, Per-PC covariate R2 attribution comparing unadjusted vs. study-harmonized N = 145 matrices. e, Expanded Root-only (N = 110) PCA Top-10 driver loci across PC1-PC4 and gravity-axis PC6 (Tables S33-S36)."
   }
 ];
 

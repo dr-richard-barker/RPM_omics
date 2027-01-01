@@ -1,0 +1,81 @@
+module_id,module_color,rank,TAIR,symbol,kME,description,peak_celltype,peak_sc_lfc
+M1,turquoise,1,AT5G17330,AtGAD1,0.9787605058127903,Encodes one of two isoforms of glutamate decarboxylase.,Trichoblast,0.699
+M1,turquoise,2,AT3G05920,AtHMP24,0.9766400894040245,,Atrichoblast,-1.78
+M1,turquoise,3,AT1G33800,AtGXMT1,0.9729406507769829,,Pericycle,-1.645
+M1,turquoise,4,AT2G35270,AHL21,0.970443582495715,Direct target of AGAMOUS. Regulates patterning  and differentiation of reproductive organs.,Atrichoblast,-0.933
+M1,turquoise,5,AT4G14465,AHL20,0.9700314669802619,,Trichoblast,-0.644
+M1,turquoise,6,AT3G01513,AT3G01513,0.9682390648322967,,Atrichoblast,1.625
+M1,turquoise,7,AT3G21180,ACA9,0.9674999929441298,one of the type IIB calcium pump isoforms. encodes an autoinhibited Ca(2+)-ATPase that contains an N-terminal calmodulin binding autoinhibitory domain.,Atrichoblast,-1.724
+M1,turquoise,8,AT5G36180,scpl1,0.9673746558946834,,Vascular,-0.606
+M1,turquoise,9,AT5G51060,ATRBOHC,0.9671844246696301,RHD2 (along with RHD3 and RHD4) is required for normal root hair elongation. Has NADPH oxidase activity. Gene is expressed in the elongation and differention zone in trichoblasts and elongating root hairs. RDH2 is localized to the growing tips of root hair cells. It is required for the production of reactive oxygen species in response to extracellular ATP stimulus. The increase in ROS production stimulates Ca2+ influx.,Atrichoblast,-1.574
+M1,turquoise,10,AT3G23180,AT3G23180,0.9659148550428127,,Vascular,-0.9
+M2,blue,1,AT3G54210,bL17c,0.98877183464487,,QC,0.597
+M2,blue,2,AT5G14320,EMB3137,0.9872752517411557,,LRC,1.181
+M2,blue,3,AT2G20890,PSB29,0.9868519714040089,Chloroplast-localized Thylakoid formation1 gene product involved in vesicle-mediated formation of thylakoid membranes.  Thf1 antisense lines contain abnormal chloroplasts early in leaf development (chloroplasts have loosely stacked thylakoid membranes). Expression was induced in the light and decreased under dark conditions. G-alpha interaction partner that functions downstream of the plasma membranedelimited heterotrimeric G-protein (GPA1) in a D-glucose signaling pathway. Localized to both the outer plastid membrane and the stroma. Probably involved in the metabolic pathway that controls the assembly of the PS II complex.,Columella,-0.723
+M2,blue,4,AT2G33800,EMB3113,0.986827900893612,,QC,2.029
+M2,blue,5,AT2G43030,PRPL3,0.9855160610325775,,QC,1.931
+M2,blue,6,AT4G32260,PDE334,0.9854794911107787,,Atrichoblast,0.539
+M2,blue,7,AT1G48350,EMB3105,0.9850633805055126,,QC,1.083
+M2,blue,8,AT1G64510,bS6c,0.98487660703883,,Trichoblast,-1.211
+M2,blue,9,AT1G75350,bL31c,0.9840254372477637,,Atrichoblast,0.418
+M2,blue,10,AT1G67700,HHL1,0.9837775296420667,,Pericycle,0.255
+M3,brown,1,AT2G46690,SAUR32,0.9408209120458199,,Pericycle,1.339
+M3,brown,2,AT2G27310,AT2G27310,0.9349722852253922,,Columella,-0.851
+M3,brown,3,AT4G40080,PICALM10a,0.9349386411560535,,Trichoblast,-1.14
+M3,brown,4,AT2G40110,AT2G40110,0.9317767621627591,,Atrichoblast,-1.981
+M3,brown,5,AT4G20860,AtBBE22,0.930284522679867,,Atrichoblast,-2.28
+M3,brown,6,AT5G08240,AT5G08240,0.9222151658732748,,Vascular,-1.67
+M3,brown,7,AT5G19230,AT5G19230,0.9202050684263001,,Vascular,-1.186
+M3,brown,8,AT3G61430,ATPIP1,0.918392495808045,a member of the plasma membrane intrinsic protein subfamily PIP1. localizes to the plasma membrane and exhibits water transport activity in Xenopus oocyte. expressed ubiquitously and protein level decreases slightly during leaf development.,Atrichoblast,-1.89
+M3,brown,9,AT1G71697,ATCK1,0.9151736066409285,Encodes choline kinase.  mRNA levels are increased in response to wounding.,Cortex,-0.622
+M3,brown,10,AT1G76180,ERD14,0.9149113610142328,"Encodes a dehydrin protein whose expression is induced early on in response to dehydration stress. This gene's expression to cold occurs in two waves, with early induction occurring within 1 h and secondary induction occurring 5 h after the beginning of cold stress.  Expression is also induced in response to ABA but not in response to 2,4-D, BA, and GA3.  ERD14 protein is capable of binding Ca2+, especially when the protein is phosphorylated.",Atrichoblast,-0.885
+M4,yellow,1,AT2G31270,ATCDT1A,0.9373749203547181,Encodes a cyclin-dependent protein kinase. Involved in nuclear DNA replication and plastid division. Located in nucleus and chloroplast.,,
+M4,yellow,2,AT1G22960,AT1G22960,0.9361696755681502,,,
+M4,yellow,3,AT1G80170,AT1G80170,0.9360161553070808,,,
+M4,yellow,4,AT3G49660,AtWDR5a,0.9332451630354108,,,
+M4,yellow,5,AT4G21900,PRORP3,0.9290528964783146,,,
+M4,yellow,6,AT2G17900,ASHR1,0.9217634557925223,Homology Subgroup S-ET - Protein containing an interrupted SET domain.,,
+M4,yellow,7,AT4G24710,PCH2,0.9214016238847526,,Columella,-1.003
+M4,yellow,8,AT3G24495,ATMSH7,0.918053235895621,"encodes a DNA mismatch repair homolog of human MutS gene, MSH6. There are four MutS genes in Arabidopsis, MSH2, MSH3, MSH6, and MSH7, which all act as heterodimers and bind to 51-mer duplexes. MSH2*MSH7 exhibit moderate affinity for a (T/G) substrate and weak binding of (+T), suggesting MSH2*MSH7 may be specialized for lesions/base mispairs not tested or for (T/G) mispairs in special contexts.",,
+M4,yellow,9,AT3G66652,AT3G66652,0.9180263204993121,,,
+M4,yellow,10,AT3G49730,AT3G49730,0.9180103155901264,,,
+M5,green,1,AT1G80180,MASS1,0.9649693623490304,,Vascular,-1.568
+M5,green,2,AT2G27830,AT2G27830,0.9420952329728178,,Vascular,-0.786
+M5,green,3,AT1G27290,TMPU,0.9366723708888677,,Columella,-0.351
+M5,green,4,AT5G58800,AT5G58800,0.9344464499993435,,Trichoblast,-0.961
+M5,green,5,AT1G53560,AT1G53560,0.9134753914401356,,Atrichoblast,-1.561
+M5,green,6,AT1G19660,AtBBD2,0.9036387484394066,,Vascular,-1.927
+M5,green,7,AT5G54940,AT5G54940,0.9018246270765902,,QC,-1.131
+M5,green,8,AT5G01750,AT5G01750,0.8961584526594437,,Cortex,-1.36
+M5,green,9,AT5G66040,STR16,0.8952215695843276,"Encodes a protein with thiosulfate sulfurtransferase/rhodanese activity  in vitro, however, it is likely to use a substrate other than thiosulfate or 3-mercaptopyruvate in vivo.",Atrichoblast,-2.42
+M5,green,10,AT3G51730,AT3G51730,0.8949728067907501,,Pericycle,-0.83
+M6,red,1,AT5G23410,AT5G23410,0.9902649884052758,,,
+M6,red,2,AT4G14905,AT4G14905,0.9855282871699387,,Atrichoblast,0.74
+M6,red,3,AT5G51620,AT5G51620,0.9851713246750196,,,
+M6,red,4,AT2G41440,AT2G41440,0.98458350907042,,LRC,-0.556
+M6,red,5,AT1G23960,AT1G23960,0.9820845488510369,,Columella,-0.358
+M6,red,6,AT4G36140,SADR1-Paired,0.9789308262600369,,Pericycle,0.656
+M6,red,7,AT1G25211,AT1G25211,0.975892581828275,,,
+M6,red,8,AT1G60525,AT1G60525,0.9737694589705671,,,
+M6,red,9,AT1G73490,AT1G73490,0.9722681469830581,,QC,1.053
+M6,red,10,AT4G12990,AT4G12990,0.9701260614595025,,,
+M7,black,1,AT3G51280,AT3G51280,0.9524665568780364,,,
+M7,black,2,AT3G02640,AT3G02640,0.9439343772405756,,Atrichoblast,-1.443
+M7,black,3,AT5G56120,AT5G56120,0.9373641884752486,,,
+M7,black,4,AT2G22610,MDKIN2,0.9371566975706261,,,
+M7,black,5,AT2G25060,AtENODL14,0.9334944983142829,,,
+M7,black,6,AT4G31840,AtENODL15,0.9328591907552044,,,
+M7,black,7,AT1G16630,AT1G16630,0.9314680819739268,,,
+M7,black,8,AT4G23800,3xHMG-box2,0.9279953752129471,,,
+M7,black,9,AT1G18370,ATNACK1,0.9266339503346429,Encodes a kinesin HINKEL. Required for cytokinesis in pollen. Mutant has cytokinesis defects; seedling lethal.,,
+M7,black,10,AT5G15510,TPXL5,0.9217165093027275,,,
+M8,pink,1,AT4G13010,CeQORH,0.9546150007174529,,Trichoblast,-0.562
+M8,pink,2,AT4G37470,KAI2,0.9522837767184492,,Atrichoblast,-1.753
+M8,pink,3,AT2G37970,AtHBP2,0.9516858651005708,,Vascular,-0.851
+M8,pink,4,AT5G43630,TZP,0.9389522577533915,Encodes a zinc knuckle protein that negatively regulates morning specific growth. The role of TZP in hypocotyl elongation was established through a QTL analysis of BayXSha RIL populations. The Bay-0 allele contains a deletion causing a frameshift mutation. TZP is under circadian control and acts to regulate morning-specific hypocotyl growth.,Trichoblast,-0.751
+M8,pink,5,AT4G26850,GGP,0.9332037955094948,"Encodes a novel protein involved in ascorbate biosynthesis, which was shown to catalyze the transfer of GMP from GDP-galactose to a variety of hexose-1-phosphate acceptors. Recessive mutation has a reduced amount of vitamin C, lower level of non-photochemical quenching, and reduced rate of conversion of violaxanthin to zeaxanthin in high light.",,
+M8,pink,6,AT1G22750,AT1G22750,0.9052467544847135,,Vascular,-0.996
+M8,pink,7,AT1G47530,DTX33,0.9036245715061633,,Vascular,-1.112
+M8,pink,8,AT1G06040,BBX24,0.8975164143480557,Encodes salt tolerance protein (STO) which confers salt tolerance to yeast cells. Fully complements calcineurin deficient yeast but does not encode a phosphoprotein phosphatase. Sequence has similarities to CONSTANS. STO co-localizes with COP1 and plays a role in light signaling.,Endodermis,0.714
+M8,pink,9,AT5G52250,EFO1,0.8972973827487083,Encodes a transducin protein whose gene expression is induced by UV-B. This induction is reduced in hy5 mutant and may be a target of HY5 during UV-B response.,Trichoblast,1.028
+M8,pink,10,AT2G28550,RAP2.7,0.896496852758364,,Trichoblast,-0.461

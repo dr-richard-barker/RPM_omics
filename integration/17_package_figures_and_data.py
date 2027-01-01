@@ -126,6 +126,12 @@ def package_figures() -> list[dict[str, object]]:
         ("Main", "Figure_13_systems_synthesis_montage", "Systems-Level Synthesis Montage (Sankey, SPOKE KG & nf-metro)",
          "latex_npj_microgravity/figures/fig_systems_synthesis_montage.png",
          "latex_npj_microgravity/figures/fig_systems_synthesis_montage.svg"),
+        ("Main", "Figure_14_tissue_go_kegg_rpm_vs_iss", "Tissue-Specific GO:BP & KEGG Pathway Enrichment (ISS vs. RPM / Clinostat)",
+         "latex_npj_microgravity/figures/fig_tissue_go_kegg_rpm_vs_iss.png",
+         "latex_npj_microgravity/figures/fig_tissue_go_kegg_rpm_vs_iss.svg"),
+        ("Main", "Figure_15_wgcna_pca_systems_overview", "Full-Matrix Signed WGCNA Co-Expression Modules & PCA Top-10 Driver Loci",
+         "latex_npj_microgravity/figures/fig_wgcna_pca_systems_overview.png",
+         "latex_npj_microgravity/figures/fig_wgcna_pca_systems_overview.svg"),
 
         # Supplementary Figures S01..S20
         ("Supplementary", "Figure_S01_dra013338_rice_pca", "Rice DRA013338 Root-Tip VST PCA (25 Runs)",
@@ -168,6 +174,12 @@ def package_figures() -> list[dict[str, object]]:
          "docs/assets/fig3_model_ground_vs_flight.png", None),
         ("Supplementary", "Figure_S20_virtual_root_confinement_curve", "Auxin Confinement Sensitivity Curve",
          "docs/assets/supplementary/fig3c_confinement_curve.png", None),
+        ("Supplementary", "Figure_S21_scrna_celltype_go_kegg_lollipop", "Single-Cell 9-Cell-Type Root-Tip GO:BP & KEGG Lollipop Atlas (CRA032965)",
+         "latex_npj_microgravity/figures/fig_scrna_celltype_go_kegg_lollipop.png",
+         "latex_npj_microgravity/figures/fig_scrna_celltype_go_kegg_lollipop.svg"),
+        ("Supplementary", "Figure_S22_wgcna_pca_diagnostics_top10", "WGCNA Soft-Thresholding, 9-Cell-Type Projection, & Root PCA PC1-PC6 Top-10 Loci",
+         "latex_npj_microgravity/figures/fig_wgcna_pca_diagnostics_top10.png",
+         "latex_npj_microgravity/figures/fig_wgcna_pca_diagnostics_top10.svg"),
     ]
 
     # Add all 11 Plant Pathway Atlas SVGs + TIFFs
@@ -346,6 +358,27 @@ def package_data() -> list[dict[str, object]]:
         ("supplementary_tables", "Table_S29_sankey_multiscale_flows.csv",
          "data/supplementary_tables/Table_S29_sankey_multiscale_flows.csv",
          "Quantitative 5-stage multi-scale Sankey flows linking gravity regimes to spatial niches, CellChat/PPA axes, and space agronomy outcomes."),
+        ("supplementary_tables", "Table_S30_tissue_go_enrichment_rpm_vs_iss.csv",
+         "data/supplementary_tables/Table_S30_tissue_go_enrichment_rpm_vs_iss.csv",
+         "Tissue-specific GO (BP/MF/CC) over-representation results across 10 bulk ISS flight and ground RPM/clinostat contrasts."),
+        ("supplementary_tables", "Table_S31_tissue_kegg_enrichment_rpm_vs_iss.csv",
+         "data/supplementary_tables/Table_S31_tissue_kegg_enrichment_rpm_vs_iss.csv",
+         "Tissue-specific official Arabidopsis KEGG (ath) pathway enrichment across 10 bulk ISS flight and ground RPM/clinostat contrasts."),
+        ("supplementary_tables", "Table_S32_scrnaseq_9celltypes_go_kegg_enrichment.csv",
+         "data/supplementary_tables/Table_S32_scrnaseq_9celltypes_go_kegg_enrichment.csv",
+         "Single-cell root-tip GO and KEGG pathway over-representation across all 9 CRA032965 cell types (3D Clinostat vs. 1g)."),
+        ("supplementary_tables", "Table_S33_wgcna_modules_eigengenes_variance.csv",
+         "data/supplementary_tables/Table_S33_wgcna_modules_eigengenes_variance.csv",
+         "Signed WGCNA co-expression modules (beta = 12, N = 145 harmonized samples): module sizes, eigengene variance explained, GO/KEGG identity, top hubs, and trait correlations."),
+        ("supplementary_tables", "Table_S34_wgcna_top10_hub_loci_per_module.csv",
+         "data/supplementary_tables/Table_S34_wgcna_top10_hub_loci_per_module.csv",
+         "Top 10 intramodular hub loci (kME) for every signed WGCNA module annotated with TAIR10 symbols, descriptions, and CRA032965 peak root cell types."),
+        ("supplementary_tables", "Table_S35_pca_variance_and_covariate_r2.csv",
+         "data/supplementary_tables/Table_S35_pca_variance_and_covariate_r2.csv",
+         "Full SVD/PCA eigenvalues, % variance, cumulative variance, Broken-Stick null expectations, and Tissue/Gravity/Light/Study R2 across PC1-PC20 (Full Harmonized, Unadjusted, and Root-Only)."),
+        ("supplementary_tables", "Table_S36_pca_top10_loci_per_eigenvector.csv",
+         "data/supplementary_tables/Table_S36_pca_top10_loci_per_eigenvector.csv",
+         "Top 10 absolute, positive, and negative rotation-loading loci aligned with PC1-PC10 in both Full Multi-Tissue (N = 145) and Root-Only (N = 110) harmonized PCA."),
     ]
 
     dict_rows: list[dict[str, object]] = []

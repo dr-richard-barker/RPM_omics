@@ -1,0 +1,11 @@
+context	regime	tissue	n_up	n_down	n_universe	deg_threshold
+ISS Root Tip (Dark)	ISS Flight	Root Tip	52	17	24710	BH padj < 0.05
+ISS Root Tip (Light)	ISS Flight	Root Tip	71	208	24710	BH padj < 0.05
+ISS Seedling Root (8d)	ISS Flight	Whole Root	124	391	24723	BH padj < 0.05
+ISS Seedling (uG vs 1g)	ISS Flight	Seedling	496	450	24041	p < 0.05, |LFC| >= 0.5 (sensitivity)
+3D-Clino Root (RNA)	RPM/Clinostat	Whole Root	2881	2610	21431	BH padj < 0.05
+3D-Clino Root (Ribo)	RPM/Clinostat	Whole Root	736	229	19739	BH padj < 0.05
+2D-Clino Root	RPM/Clinostat	Whole Root	177	99	25544	BH padj < 0.05
+2D-Clino Leaf	RPM/Clinostat	Leaf	268	406	25544	BH padj < 0.05
+3D-Clino Rice Tip (0h)	RPM/Clinostat	Rice Tip	629	936	4233	BH padj < 0.05
+3D-Clino Rice Tip (3h)	RPM/Clinostat	Rice Tip	516	325	4233	BH padj < 0.05
