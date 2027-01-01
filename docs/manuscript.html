@@ -469,98 +469,117 @@
     </aside>
 
     <article class="article-body">
-<figure id="fig:graphical_abstract" data-latex-placement="t!">
-<img fetchpriority="high" decoding="async" class="article-fig-img" src="assets/graphical_abstract_npj.png" />
+<figure id="fig:graphical_abstract" data-latex-placement="p">
+<img fetchpriority="high" decoding="async" class="article-fig-img" src="assets/graphical_abstract_npj.png" style="height:68.0%" />
 <figcaption><strong>Tissue-specific multi-scale model of plant root
 adaptation to simulated and orbital microgravity.</strong> <strong>Left
-(1–3), Gravity regimes and physical inputs:</strong> Ground Random
-Positioning Machines (RPMs) and 3D clinostats nullify the time-averaged
-gravity vector
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>g</mi><mo stretchy="false" form="postfix">⟩</mo><mo>≤</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup><mspace width="0.167em"></mspace><mi>g</mi></mrow><annotation encoding="application/x-tex">\langle g \rangle \le 10^{-3}\,g</annotation></semantics></math>)
-while preserving convective gas exchange, reproducing the core root
-transcriptional program
+(1–3), Gravity regimes and physical inputs:</strong> Terrestrial
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>g</mi></mrow><annotation encoding="application/x-tex">1g</annotation></semantics></math>
+controls (<strong>1</strong>) polarize statocyte
+<em>LZY</em>–<em>RLD</em>–<em>PIN3</em>/<em>PIN7</em> auxin asymmetry
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>36</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">36\%</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>45.3</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">45.3^\circ</annotation></semantics></math>
+dispersion; <code>Redox_decoder</code> CVAE error
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.131</mn></mrow><annotation encoding="application/x-tex">= 0.131</annotation></semantics></math>).
+Ground RPMs and 3D clinostats (<strong>2</strong>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>g</mi><mo stretchy="false" form="postfix">⟩</mo><mo>≤</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup><mspace width="0.167em"></mspace><mi>g</mi></mrow><annotation encoding="application/x-tex">\langle g \rangle \le 10^{-3}\,g</annotation></semantics></math>)
+preserve convective gas exchange, reproduce the root-tip core
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mi>+</mi><mn>0.320</mn></mrow><annotation encoding="application/x-tex">\rho = +0.320</annotation></semantics></math>
-in uniformly reprocessed <code>CRA028515</code> and
+in uniformly reprocessed <code>CRA028515</code>;
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.316</mn></mrow><annotation encoding="application/x-tex">+0.316</annotation></semantics></math>
-in <code>OSD-565</code> vs. <code>CRA032965</code> scRNA-seq) and
-revealing a monotonic post-clinorotation recovery flip in rice
-(<code>DRA013338</code>: <code>0 h</code>
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mi>−</mi><mn>0.205</mn><mo>→</mo></mrow><annotation encoding="application/x-tex">\rho = -0.205 \rightarrow</annotation></semantics></math>
-<code>1.5 h</code>
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.076</mn><mo>→</mo></mrow><annotation encoding="application/x-tex">+0.076 \rightarrow</annotation></semantics></math>
+in <code>OSD-565</code>), induce
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>71</mn><annotation encoding="application/x-tex">71</annotation></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>74</mn><annotation encoding="application/x-tex">74</annotation></semantics></math>
+thigmomorphogenetic jasmonate/fatty-acid pathways, and reveal a
+monotonic rice recovery flip (<code>DRA013338</code>: <code>0 h</code>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.205</mn><mo>→</mo></mrow><annotation encoding="application/x-tex">-0.205 \rightarrow</annotation></semantics></math>
 <code>3 h</code>
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.159</mn></mrow><annotation encoding="application/x-tex">+0.159</annotation></semantics></math>;
-accelerated to
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.204</mn></mrow><annotation encoding="application/x-tex">+0.204</annotation></semantics></math>
-in <em>qsor1</em>-NIL). Orbital spaceflight on the International Space
-Station (ISS) yields the strongest root match (<code>OSD-193</code>,
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mi>+</mi><mn>0.347</mn></mrow><annotation encoding="application/x-tex">\rho = +0.347</annotation></semantics></math>)
-but imposes a microgravity boundary-layer redox burden
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.9</mn><mo>×</mo></mrow><annotation encoding="application/x-tex">2.9\times</annotation></semantics></math>
-elevated CVAE reconstruction error in <code>OSD-120</code> CARA;
-light-gated <em>APX2</em>
+<em>qsor1</em>-NIL
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.204</mn></mrow><annotation encoding="application/x-tex">+0.204</annotation></semantics></math>).
+Orbital spaceflight on the ISS (<strong>3</strong>) yields the strongest
+root match (<code>OSD-193</code>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mi>+</mi><mn>0.347</mn></mrow><annotation encoding="application/x-tex">\rho = +0.347</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>26</mn><mi>/</mi><mn>40</mn></mrow><annotation encoding="application/x-tex">26/40</annotation></semantics></math>
+rice pathways conserved 3-way) but adds a
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.9</mn><mo>×</mo></mrow><annotation encoding="application/x-tex">2.9\times</annotation></semantics></math>
+redox burden (<code>OSD-120</code> error
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.385</mn><annotation encoding="application/x-tex">0.385</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>192</mn><annotation encoding="application/x-tex">192</annotation></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>199</mn><annotation encoding="application/x-tex">199</annotation></semantics></math>
+ROS/immune pathways; light-gated <em>APX2</em>
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>4.8</mn></mrow><annotation encoding="application/x-tex">+4.8</annotation></semantics></math>
 Dark
 vs. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2.6</mn></mrow><annotation encoding="application/x-tex">-2.6</annotation></semantics></math>
-Light
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mtext mathvariant="normal">FC</mtext></mrow><annotation encoding="application/x-tex">\log_2\text{FC}</annotation></semantics></math>).
-<strong>Center, Tissue-specific root-tip atlas (<code>CRA032965</code>,
-27<span>,</span>653 cells, nine lineages):</strong> Adaptation
-concentrates in the quiescent center (QC, conserved module Up
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mi>+</mi><mn>0.130</mn></mrow><annotation encoding="application/x-tex">\Delta = +0.130</annotation></semantics></math>),
-lateral root cap (LRC,
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>19.7</mn><mi>%</mi><mo>→</mo><mn>32.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">19.7\% \rightarrow 32.8\%</annotation></semantics></math>,
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.050</mn></mrow><annotation encoding="application/x-tex">+0.050</annotation></semantics></math>),
+Light) and represses
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>389</mn><annotation encoding="application/x-tex">389</annotation></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>393</mn><annotation encoding="application/x-tex">393</annotation></semantics></math>
+DNA-repair (<em>RECA3</em>)/mitotic pathways. <strong>Center,
+Tissue-specific root anatomy (<code>ggPlantmap</code> +
+<code>CRA032965</code>, 27<span>,</span>653 cells, 9 lineages):</strong>
+Native <code>ggPlantmap</code> <span class="citation"
+data-cites="jo2024ggplantmap">(Jo and Kajala 2024)</span> longitudinal
+root-tip and maturation cross-section maps colored by empirical 3-way
+conserved induced
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>194</mn></mrow><annotation encoding="application/x-tex">n = 194</annotation></semantics></math>)
+module shift
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mtext mathvariant="normal">3D</mtext><mo>−</mo><mn>1</mn><mi>g</mi></mrow><annotation encoding="application/x-tex">\Delta = \text{3D} - 1g</annotation></semantics></math>,
+Okabe–Ito scale). Activation peaks in QC
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><msup><mn>0.136</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">+0.136^{***}</annotation></semantics></math>,
+<em>WOX5</em>/<em>ERF115</em> + ribosomes), LRC
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>19.7</mn><mi>%</mi><mo>→</mo><mn>32.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">19.7\% \rightarrow 32.8\%</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><msup><mn>0.094</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">+0.094^{***}</annotation></semantics></math>,
+repressed <em>IDA</em>–<em>HAE</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1.06</mn></mrow><annotation encoding="application/x-tex">-1.06</annotation></semantics></math>),
 and atrichoblasts
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8.3</mn><mi>%</mi><mo>→</mo><mn>16.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">8.3\% \rightarrow 16.9\%</annotation></semantics></math>,
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.048</mn></mrow><annotation encoding="application/x-tex">+0.048</annotation></semantics></math>),
-whereas trichoblasts contract fivefold
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>19.5</mn><mi>%</mi><mo>→</mo><mn>3.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">19.5\% \rightarrow 3.8\%</annotation></semantics></math>)
-and pericycle/vascular scores invert
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.002</mn></mrow><annotation encoding="application/x-tex">-0.002</annotation></semantics></math>
-to
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.005</mn></mrow><annotation encoding="application/x-tex">-0.005</annotation></semantics></math>).
-In columella statocytes
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.0</mn><mi>%</mi><mo>→</mo><mn>7.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">3.0\% \rightarrow 7.6\%</annotation></semantics></math>),
-<em>PIN3</em>/<em>PIN7</em> repression (<code>pin37</code>
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.52</mn></mrow><annotation encoding="application/x-tex">= 0.52</annotation></semantics></math>
-scRNA;
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.59</mn><annotation encoding="application/x-tex">0.59</annotation></semantics></math>
-CARA Dark) randomizes growth direction
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>51.2</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">51.2^\circ</annotation></semantics></math>
-vs. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>45.3</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">45.3^\circ</annotation></semantics></math>,
-<code>OSD-121</code>) without inducing radial swelling (thinner in 4/6
-RootNav conditions). Counterfactual partitioning (validated on
-<code>OSD-208</code>: Zone I
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">10.5\%</annotation></semantics></math>
-vs. Zone II
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.0\%</annotation></semantics></math>)
-assigns
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><msup><mn>0.128</mn><mrow><mi>*</mi><mo>*</mo><mi>*</mi></mrow></msup></mrow><annotation encoding="application/x-tex">+0.128^{***}</annotation></semantics></math>,
+<em>PDCB</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.39</mn></mrow><annotation encoding="application/x-tex">+0.39</annotation></semantics></math>,
+<em>RALF</em>–<em>FER</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.91</mn></mrow><annotation encoding="application/x-tex">-0.91</annotation></semantics></math>),
+opposing hair-forming trichoblasts
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>19.5</mn><mi>%</mi><mo>→</mo><mn>3.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">19.5\% \rightarrow 3.8\%</annotation></semantics></math>,
+<em>ATEXP7</em> down, preserved <code>PPA-12</code>
+<em>TIP</em>/<em>PIP</em>/<em>AHA</em>) and insulated stele; columella
+statocytes
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.0</mn><mi>%</mi><mo>→</mo><mn>7.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">3.0\% \rightarrow 7.6\%</annotation></semantics></math>)
+pair <em>PIN3</em>/<em>PIN7</em> repression (<code>pin37</code>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.52</mn></mrow><annotation encoding="application/x-tex">= 0.52</annotation></semantics></math>)
+with <em>RBOHF</em>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>2.2</mn></mrow><annotation encoding="application/x-tex">+2.2</annotation></semantics></math>).
+Counterfactual partitioning assigns
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>75</mn><annotation encoding="application/x-tex">75</annotation></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>83</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">83\%</annotation></semantics></math>
-of bulk changes to cell-intrinsic reprogramming and
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>17</mn><annotation encoding="application/x-tex">17</annotation></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">25\%</annotation></semantics></math>
-to lineage expansion; enzymatic protoplasting inverts
-<em>HSP17</em>/hypoxia polarity relative to intact
-CARA/<code>OSD-193</code> roots. <strong>Right (4–6), Molecular core,
-ribosome filter, and space agronomy:</strong> A conserved 143-gene
-monocot–eudicot core unites circadian suppression (<em>CIR1</em>,
-<em>CCA1</em>, <em>RVE1</em>), cell-wall remodeling (<em>XTH31</em>,
-<em>EXO</em>), RNA control (<em>GRP7</em>, <em>ECT8</em>), and
-proteostasis (<em>HSP70-9</em>); paired Ribo-seq
-(<code>CRA028542</code>,
-<code>STAR</code>+<code>DESeq2</code>/<code>DeltaTE</code>) buffers
-acute clock/wall mRNAs
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>:</mo><mi>+</mi><mn>0.320</mn><mo>→</mo><mi>+</mi><mn>0.087</mn></mrow><annotation encoding="application/x-tex">\rho: +0.320 \rightarrow +0.087</annotation></semantics></math>;
-586 significantly buffered loci) while amplifying <code>AT2G25735</code>
-and <code>AT1G50740</code>, nominating <em>DRO1</em>/<em>qSOR1</em>
-root-angle alleles, directional spectral LEDs, chaperone/redox priming,
-and
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">&lt;2</annotation></semantics></math> min
-fixation for lunar
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.16</mn><mi>g</mi></mrow><annotation encoding="application/x-tex">0.16g</annotation></semantics></math>)
-and Martian
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.38</mn><mi>g</mi></mrow><annotation encoding="application/x-tex">0.38g</annotation></semantics></math>)
-agriculture.</figcaption>
+of DEGs to cell-intrinsic reprogramming
+vs. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>17</mn><annotation encoding="application/x-tex">17</annotation></semantics></math>–<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">25\%</annotation></semantics></math>
+to lineage plasticity (<code>OSD-208</code>), while protoplasting
+inverts <em>HSP17</em>/hypoxia and <code>OSD-565</code> shows a Leaf
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.16</mn></mrow><annotation encoding="application/x-tex">+0.16</annotation></semantics></math>)
+vs. Root
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.10</mn></mrow><annotation encoding="application/x-tex">-0.10</annotation></semantics></math>)
+hypoxia flip. <strong>Right (4–7), Multi-scale mechanisms and space
+agronomy:</strong> The conserved 143-gene core (<strong>4</strong>:
+<em>CIR1</em>/<em>CCA1</em>/<em>RVE1</em>, <em>XTH31</em>/<em>EXO</em>,
+<em>GRP7</em>/<em>ECT8</em>, <em>HSP70-9</em>) is filtered by
+<code>STAR</code>+<code>DeltaTE</code> Ribo-seq (<strong>5</strong>:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>86.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">86.6\%</annotation></semantics></math>
+RNA DEGs buffered;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>586</mn><annotation encoding="application/x-tex">586</annotation></semantics></math>
+sig. <code>DeltaTE</code> loci;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>208</mn><annotation encoding="application/x-tex">208</annotation></semantics></math>
+exclusive) and coordinated via <code>CellChat_4_plants</code> and
+<code>PPA-16</code>/<code>PPA-17</code> (<strong>6</strong>:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>52.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">+52.0\%</annotation></semantics></math>
+L–R surge at <code>LRC</code>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>↔</mo><annotation encoding="application/x-tex">\leftrightarrow</annotation></semantics></math>
+<code>Atrichoblast</code>; <em>PIN2</em>–<em>AUX1</em>/<em>AFB1</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.28</mn><mo>×</mo></mrow><annotation encoding="application/x-tex">4.28\times</annotation></semantics></math>,
+<code>BR</code>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>23.8</mn><mo>×</mo></mrow><annotation encoding="application/x-tex">23.8\times</annotation></semantics></math>,
+<code>PEP_DAMP</code>, <code>ROS_eATP</code>), linking partial-gravity
+phenomics (lost direction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>51.2</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">51.2^\circ</annotation></semantics></math>
+vs. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>45.3</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">45.3^\circ</annotation></semantics></math>,
+no radial swelling) to lunar/Martian BLSS levers and the
+<code>SPOKE-Plant-GeneLab</code> MCP graph
+(<strong>7</strong>).</figcaption>
 </figure>
 <section id="introduction" class="level1 unnumbered">
 <h1 class="unnumbered" id="sec-1-introduction">Introduction</h1>

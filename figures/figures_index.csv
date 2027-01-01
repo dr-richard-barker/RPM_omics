@@ -1,5 +1,5 @@
 category,figure_id,title,svg_path,tiff_path,svg_type,width_px,height_px
-Main,Graphical_Abstract,Tissue-Specific Multi-Scale Model of Plant Root Adaptation,Figures/Main/Graphical_Abstract.svg,Figures/Main/Graphical_Abstract.tiff,native_vector,3547,1965
+Main,Graphical_Abstract,Tissue-Specific Multi-Scale Model of Plant Root Adaptation,Figures/Main/Graphical_Abstract.svg,Figures/Main/Graphical_Abstract.tiff,native_vector,4050,4800
 Main,Figure_01_rice_kinetics_and_buffering,Cross-Species Rice Recovery Kinetics & Translational Buffering,Figures/Main/Figure_01_rice_kinetics_and_buffering.svg,Figures/Main/Figure_01_rice_kinetics_and_buffering.tiff,embedded_raster_svg,3600,1560
 Main,Figure_02_arabidopsis_root_atlas,"Integrated Arabidopsis Root-Tip Single-Cell Atlas (27,653 Cells)",Figures/Main/Figure_02_arabidopsis_root_atlas.svg,Figures/Main/Figure_02_arabidopsis_root_atlas.tiff,embedded_raster_svg,3450,2850
 Main,Figure_03a_conserved_module_scores,Conserved 127-Gene Meta-Signature Localization Across Root Cell Types,Figures/Main/Figure_03a_conserved_module_scores.svg,Figures/Main/Figure_03a_conserved_module_scores.tiff,embedded_raster_svg,1600,1000

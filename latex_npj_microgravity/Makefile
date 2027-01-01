@@ -1,12 +1,12 @@
 all: main.pdf main.docx
 
-main.pdf: main.tex references.bib
+main.pdf: main.tex references.bib $(wildcard figures/*.pdf)
 	pdflatex -interaction=nonstopmode main.tex
 	bibtex main
 	pdflatex -interaction=nonstopmode main.tex
 	pdflatex -interaction=nonstopmode main.tex
 
-main.docx: main.tex references.bib pdf_to_png.lua
+main.docx: main.tex references.bib pdf_to_png.lua $(wildcard figures/*.png)
 	pandoc main.tex \
 		--from=latex \
 		--to=docx \

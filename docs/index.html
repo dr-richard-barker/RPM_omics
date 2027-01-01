@@ -86,7 +86,7 @@
         <img id="ga-spotlight-img" src="assets/graphical_abstract_npj.png" alt="Graphical Abstract: Tissue-specific multi-scale model of plant root adaptation to RPM, simulated microgravity, and orbital spaceflight" fetchpriority="high" decoding="async">
         <p class="ga-legend">
           <strong>Graphical Abstract. Tissue-specific multi-scale model of plant root adaptation to simulated and orbital microgravity.</strong>
-          Integrates ground 1<em>g</em> baseline, 2D/3D clinostat &amp; RPM analogues, and ISS orbital spaceflight across molecular, cellular, and physical scales: (i) conserved monocot--eudicot core (127 concordant meta-genes; 24 shared induced GO:BP pathways led by ribosome/rRNA biogenesis) anchored in the QC, LRC, and atrichoblast niche with epidermal trichoblast divergence; (ii) reciprocal LRC&harr;Atrichoblast <em>PIN2</em>--<em>AUX1</em>, brassinosteroid, and DAMP signaling surge (<code>CellChat_4_plants</code>); (iii) monotonic rice <code>DRA013338</code> 0&thinsp;h&rarr;3&thinsp;h recovery flip accelerated by <em>qSOR1</em>; (iv) &gt;80% Ribo-seq translational buffering (<code>CRA028542</code>); and (v) orbital-exclusive oxidative/immune and DNA-repair burdens guiding future lunar/Martian BLSS crop engineering.
+          Built directly with <code>ggPlantmap</code> anatomical root-tip longitudinal and maturation cross-section maps colored by the empirical 3-Way Conserved Up (<em>n</em> = 194) module shift (&Delta;) across all nine labeled root cell types. Integrates: (1) cross-platform gravity regimes (1<em>g</em>, 2D/3D clinostat &amp; RPM, ISS); (2) conserved monocot&ndash;eudicot core (143 meta-genes; 26/40 induced rice pathways; 194 Up / 160 Down 3-way orthologs) with circadian decoupling (<em>CCA1</em>, <em>RVE1</em>, <em>CIR1</em>) and cell-wall anisotropy (<em>XTH31</em>, <em>EXO</em>); (3) <code>STAR + DeltaTE</code> translational buffering (<code>CRA028515</code>/<code>CRA028542</code>: 86.6% of RNA DEGs buffered; 586 <code>DeltaTE</code>-buffered loci); (4) <code>CellChat_4_plants</code> reciprocal LRC&harr;Atrichoblast signaling hub (+52.0% surge: <em>PIN2</em>&ndash;<em>AUX1</em>, BR 23.8&times;, DAMP/ROS) and <code>PPA-12/16/17</code> hydraulic&ndash;symplastic gating; (5) monotonic rice <code>DRA013338</code> 0&thinsp;h&rarr;3&thinsp;h recovery flip accelerated by <em>qSOR1</em>; (6) orbital-exclusive oxidative/immune, DNA-repair, and <code>OSD-565</code> leaf-vs.-root hypoxia burdens; and (7) BLSS space agronomy engineering levers and <code>SPOKE-Plant-GeneLab</code> MCP.
         </p>
       </div>
     </section>
@@ -117,7 +117,7 @@
         </article>
         <article class="card">
           <h3>6. Cross-Species Rice Flip &amp; Buffering</h3>
-          <p>Reprocessed rice <code>DRA013338</code> (25/25 runs, 87.8&ndash;94.3% mapped) flips monotonically vs. <code>CRA032965</code> from <code>0h</code> (&rho; = &minus;0.205) to <code>3h</code> (&rho; = +0.159; <em>qsor1</em>-NIL +0.204, 76.1% same-dir). <strong>127 concordant meta-genes</strong> highlight clock suppression (<em>CIR1</em>, <em>CCA1</em>, <em>RVE1</em>), <em>XTH31</em>, and <em>HSP70-9</em>, with marked RNA vs. Ribo-seq buffering (<code>CRA028542</code> &rho; = +0.089).</p>
+          <p>Reprocessed rice <code>DRA013338</code> (25/25 runs, 87.8&ndash;94.3% mapped) flips monotonically vs. <code>CRA032965</code> from <code>0h</code> (&rho; = &minus;0.205) to <code>3h</code> (&rho; = +0.159; <em>qsor1</em>-NIL +0.204, 76.1% same-dir). <strong>143 concordant meta-genes</strong> highlight clock suppression (<em>CIR1</em>, <em>CCA1</em>, <em>RVE1</em>), <em>XTH31</em>, and <em>HSP70-9</em>, with marked RNA vs. Ribo-seq buffering (reprocessed <code>CRA028515</code>/<code>CRA028542</code> <code>STAR+DeltaTE</code>: 586 buffered loci; 86.6% of RNA DEGs buffered; &rho; = +0.320 vs. <code>CRA032965</code>).</p>
         </article>
       </div>
     </section>
@@ -252,13 +252,13 @@
       <figure style="margin:0 0 1.25rem 0;">
         <img src="assets/graphical_abstract_npj.png" alt="Tissue-Specific Multi-Scale Adaptation of Plant Roots to Simulated and Orbital Microgravity" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border, #cbd5e1);">
         <figcaption style="font-size:0.86rem;color:var(--muted, #4b5563);margin-top:0.45rem;">
-          <strong>Graphical Abstract (<em>npj Microgravity</em>):</strong> Multi-scale tissue-specific model linking gravity regimes (1<em>g</em>, RPM/clinostat, ISS) to root-tip niche localization (QC, LRC, atrichoblasts, columella <em>PIN3</em>/<em>PIN7</em>), the 127-gene monocot&ndash;eudicot core, ribosome buffering (<code>CRA028542</code>), and space agronomy levers.
+          <strong>Graphical Abstract (<em>npj Microgravity</em>):</strong> Full-page <code>ggPlantmap</code> tissue-specific model linking gravity regimes (1<em>g</em>, RPM/clinostat, ISS) to all nine labeled root-tip cell types (QC, LRC, atrichoblasts, trichoblasts, columella <em>PIN3</em>/<em>PIN7</em>, stele), the 143-gene monocot&ndash;eudicot core, <code>STAR+DeltaTE</code> ribosome buffering (<code>CRA028542</code>), <code>CellChat_4_plants</code> LRC&harr;Atrichoblast hub, and space agronomy levers.
         </figcaption>
       </figure>
       <div class="kpi-grid" style="margin-bottom:1.25rem;">
         <div class="kpi-card"><div class="kpi-value">25 / 25</div><div class="kpi-label">DRA013338 Rice Runs Reprocessed</div></div>
         <div class="kpi-card"><div class="kpi-value">4,554</div><div class="kpi-label">Strict 1:1 Rice&ndash;Arabidopsis Orthologs</div></div>
-        <div class="kpi-card"><div class="kpi-value">127</div><div class="kpi-label">Concordant Root Meta-Genes</div></div>
+        <div class="kpi-card"><div class="kpi-value">143</div><div class="kpi-label">Concordant Root Meta-Genes</div></div>
         <div class="kpi-card"><div class="kpi-value">&minus;0.205 &rarr; +0.204</div><div class="kpi-label">Rice 0h &rarr; 3h Recovery Flip (&rho;)</div></div>
       </div>
       <div tabindex="0" role="region" aria-labelledby="meta-caption" class="table-wrapper">
